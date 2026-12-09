@@ -1,0 +1,63 @@
+{
+  "run_id": 48236023577,
+  "provenance": "Selected structured records from authenticated original CI logs, not independently signed attestations",
+  "rows": [
+    {
+      "job_id": 148071203602,
+      "product": "sales-agent",
+      "origin": "https://sales-agent.noetfield.com",
+      "release": "398826c0178eff7b55f790a4536a16163954f5f3",
+      "status": "LIVE_VERIFIED",
+      "exercised_tools": [
+        "classify_reply",
+        "prepare_inquiry_reply",
+        "prepare_proposal",
+        "recommend_from_signal",
+        "recommend_offer",
+        "record_transition"
+      ],
+      "operation_failures": [],
+      "missing_tools": [],
+      "browser": {
+        "product": "sales-agent",
+        "release": "398826c0178eff7b55f790a4536a16163954f5f3",
+        "route_viewports": 15,
+        "live_read_only_operation": true,
+        "external_dispatch": false
+      },
+      "synthetic": true
+    },
+    {
+      "job_id": 148071204015,
+      "product": "lead-agent",
+      "origin": "https://lead-agent.noetfield.com",
+      "release": "9ea6942b31496ec6af2c46e2db85e13bf7a24296",
+      "status": "LIVE_VERIFIED",
+      "exercised_tools": [
+        "assess_opportunity",
+        "company_intelligence_scanner",
+        "discover_companies",
+        "discover_demand",
+        "discover_economic_signals",
+        "discover_opportunities",
+        "discover_repository_signals",
+        "discover_stuck_signals",
+        "hiring_intelligence",
+        "rank_opportunities",
+        "research_company",
+        "resolve_business_identity",
+        "understand_company"
+      ],
+      "operation_failures": [],
+      "missing_tools": [],
+      "browser": {
+        "product": "lead-agent",
+        "release": "9ea6942b31496ec6af2c46e2db85e13bf7a24296",
+        "route_viewports": 15,
+        "live_read_only_operation": true,
+        "external_dispatch": false
+      },
+      "synthetic": true
+    }
+  ]
+}

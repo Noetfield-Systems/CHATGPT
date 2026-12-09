@@ -1,0 +1,24 @@
+name: Public transaction remediation regression
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'benchmarks/live_transaction_remediation.py'
+      - '.github/workflows/transaction-remediation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 benchmarks/live_transaction_remediation.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: transaction-remediation-live
+          path: transaction-remediation-live.json
