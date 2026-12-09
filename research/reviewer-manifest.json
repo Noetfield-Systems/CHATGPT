@@ -1,0 +1,33 @@
+{
+  "source_repository": "Noetfield-Systems/CHATGPT",
+  "source_commit": "bb5cd5fe9d29e0fe3e0c06dae75e5e867585b39d",
+  "files": [
+    {
+      "path": "research/02-objective-failure-analysis.md",
+      "git_blob_sha": "765dc06f00705d7ef85ddfbfa0ebfebd13355496",
+      "characters": 15239
+    },
+    {
+      "path": "research/03-founder-testimony-and-history.md",
+      "git_blob_sha": "aafc723756a9f26960894697fd2ba6e8e3647318",
+      "characters": 7875
+    },
+    {
+      "path": "research/04-alternative-agent-comparison.md",
+      "git_blob_sha": "e02bb3b2a3adb75dd542a8ffeaca74933f756d1b",
+      "characters": 6311
+    },
+    {
+      "path": "research/05-personal-agent-runtime.md",
+      "git_blob_sha": "b4edb2bfb2f20bfd3012ca05e7c895b13e233d46",
+      "characters": 7410
+    },
+    {
+      "path": "benchmarks/OBJECTIVE-STABILITY.md",
+      "git_blob_sha": "656dd97b16dd06623507cb5c7d1ba9407e0b0f08",
+      "characters": 4693
+    }
+  ],
+  "packet": "RESEARCHER-PACKET.md",
+  "originals_preserved": true
+}
