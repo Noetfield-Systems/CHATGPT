@@ -1,0 +1,94 @@
+{
+  "schema": "noetfield.discovery-economic-continuation-receipt.v1",
+  "observed_on": "2026-12-08 America/Vancouver",
+  "production": {
+    "discovery": {
+      "revision": "65d76f92ea471926ca03f369e10ebaa46f53979f",
+      "pull_request": 1064,
+      "run": 48237590861,
+      "deploy_job": "SUCCESS",
+      "overall_workflow": "FAILURE_ECONOMIC_NATIVE_REPLAY",
+      "official_feed": {
+        "rows_scanned": 976,
+        "distinct_open_future_events": 860,
+        "external_procurement_demand": 400,
+        "research_signals": 460,
+        "expired_rows": 104,
+        "legacy_service_shortlist": 2,
+        "funding_verified": 0
+      },
+      "native_research": {
+        "dispatched": 13,
+        "verified": 13,
+        "result_state": "SOURCE_ACTION_OBSERVED",
+        "task_status": "NEEDS_REVIEW",
+        "external_messages": 0
+      },
+      "crm": {
+        "observations_verified": 7,
+        "qualified_buyers": 0,
+        "deals_created": 0,
+        "emails_sent": 0
+      },
+      "duplicate_analysis": {
+        "example": "named-source prior extraction reused with zero model calls",
+        "causal_cost_savings_verified": false
+      }
+    },
+    "lead": {
+      "revision": "b40c795e3eb4a3f7f658009255d2e01c5254ff46",
+      "pull_request": 26,
+      "central_release_run": 48238304290,
+      "advertised_operations_exercised": 13,
+      "market_research_handoff": 16,
+      "production_state": "LIVE_VERIFIED",
+      "browser_route_viewports": 15
+    },
+    "sales": {
+      "revision": "0069730767d5ba3fcdd63f7c9423bce2dda573ef",
+      "pull_request": 12,
+      "central_release_run": 48238304290,
+      "advertised_operations_exercised": 6,
+      "production_state": "LIVE_VERIFIED",
+      "browser_route_viewports": 15,
+      "benchmark": {
+        "scope": "11 synthetic cases exercised on actual deployed runtime; not held-out population accuracy",
+        "passed": 11,
+        "buyer_FP": 0,
+        "buyer_FN": 0,
+        "vendor_FP": 0,
+        "vendor_FN": 0,
+        "channel_FP": 0,
+        "channel_FN": 0
+      },
+      "out_of_catalog_clarification": "PASS",
+      "classifier": "Bounded textual rule baseline, not independently verified semantic inference"
+    }
+  },
+  "market_actions": [
+    {
+      "source": "https://startnetwork.org/about/jobs/rfp-ai-enabled-rapid-humanitarian-analysis-platform",
+      "classification": "EXTERNAL_PROCUREMENT_DEMAND",
+      "clarification_deadline": "2026-12-11T17:00:00Z",
+      "proposal_deadline": "2026-12-18T17:00:00Z",
+      "funding": null,
+      "budget": null,
+      "action": "Existing CRM observation verified; internal procurement execution issue 1068 created",
+      "external_submission": false
+    },
+    {
+      "source": "https://www.elrha.org/current-openings/call-for-proposals-gdpr-consultant",
+      "classification": "IRRELEVANT_OR_EXPIRED_EVENT",
+      "counterevidence": "Buyer page explicitly says the job is closed",
+      "repair": "PR 1067 adds source-specific closure override and preserved evidence; not deployed at receipt creation"
+    }
+  ],
+  "limitations": [
+    "Native economic replay failed HTTP/operation-contract assertion, exact response not logged; PR 1067 adds diagnostics only.",
+    "No verified live end-to-end financial settlement or net contribution attribution.",
+    "No comprehensive semantic classification or held-out benchmark.",
+    "Public procurement funding/eligibility not established.",
+    "Full Founder-decision, acquisition, licensing, internal procurement and Payable integration acceptance unfinished."
+  ],
+  "actual_cash": null
+}
