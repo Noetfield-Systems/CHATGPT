@@ -1,0 +1,17 @@
+{
+  "buildCommand": "node scripts/build-public-review.mjs",
+  "outputDirectory": "public-review",
+  "installCommand": "npm --version",
+  "framework": null,
+  "headers": [
+    {
+      "source": "/source/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    }
+  ]
+}
