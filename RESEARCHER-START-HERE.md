@@ -51,3 +51,7 @@ Audit objective substitution, alternative causal hypotheses, evidence quality, b
 ## Research distribution and independent review
 
 [Versioned releases](https://github.com/Noetfield-Systems/CHATGPT/releases) · [Synthetic dataset](https://noetfield-chatgpt-research.vercel.app/datasets/paired-dialogues.jsonl) · [Dataset card](datasets/README.md) · [Reuse terms](LICENSE.md) · [Changelog](CHANGELOG.md) · [Submit independent review](https://github.com/Noetfield-Systems/CHATGPT/issues/new?template=independent-review.yml). Read-only Streamable HTTP MCP: `https://noetfield-chatgpt-research.vercel.app/api/mcp` (2025-11-25 compatibility). Zenodo metadata is prepared; a DOI is not claimed unless issued. Hugging Face-ready dataset is not represented as a published Hub listing.
+
+## Commercial Transaction Intelligence follow-up
+
+[Independent follow-up and targeted remediation](research/11-commercial-transaction-intelligence.md). Source-level changes, test status, proposed shared transaction contract and remaining limitations.
