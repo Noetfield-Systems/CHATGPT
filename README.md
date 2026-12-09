@@ -52,3 +52,7 @@ Run reference tests: `python -m unittest discover -s tests -v` (Python 3.10+, st
 ## Advisor review and qualification experiment
 
 [Advisor review: BANT, economic direction and prompt-only limitations](research/08-advisor-review-and-qualification.md) · [Reference mapper](src/qualification.py) · [Regression tests](tests/test_qualification.py). Research-only; not deployed. The original evidence and packet are unchanged.
+
+## Discovery Agent definition
+
+[Principal-aligned product-blind discovery directive and algorithm](research/09-discovery-agent-definition.md) · [Reference implementation](src/discovery.py) · [Tests](tests/test_discovery.py). Normalized-evidence experiment, not a live deployment.
