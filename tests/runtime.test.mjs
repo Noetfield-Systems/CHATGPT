@@ -34,7 +34,7 @@ test('private objective, durable decision, correction and outcome journey',async
 });
 test('provider adapter with stub transport, no fabricated network results',async()=>{
  const b={id:'remote',objective_version:2,counterparty:'New buyer',transcript:buyer,provider:'deepseek'};
- let r=await call('/evaluate','POST',b,'owner-test',async(url,opts)=>{assert.equal(url,'https://api.deepseek.com/chat/completions');assert.equal(opts.headers.authorization,'Bearer mock-key');return Response.json({model:'mock-model',choices:[{message:{content:JSON.stringify({claims:[{kind:'buyer',quote:buyer}]})}}]})});
+ let r=await call('/evaluate','POST',b,'owner-test',async(url,opts)=>{assert.equal(url,'https://api.deepseek.com/chat/completions');assert.equal(opts.headers.authorization,'Bearer mock-key');const body=JSON.parse(opts.body);assert.deepEqual(body.thinking,{type:'disabled'});assert.deepEqual(body.response_format,{type:'json_object'});return Response.json({model:'mock-model',choices:[{message:{content:JSON.stringify({claims:[{kind:'buyer',quote:buyer}]})}}]})});
  assert.equal(r.data.classification,'QUALIFIED_BUYER');assert.equal(r.data.inference.model,'mock-model');
  r=await call('/evaluate','POST',{...b,id:'402'},'owner-test',async()=>new Response('',{status:402}));assert.equal(r.status,503);assert.equal(r.data.decision,null);
  r=await call('/evaluate','POST',{...b,id:'invalid'},'owner-test',async()=>Response.json({choices:[{message:{content:'no json'}}]}));assert.equal(r.status,503);

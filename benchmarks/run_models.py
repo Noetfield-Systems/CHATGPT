@@ -19,6 +19,7 @@ def invoke(provider,model,key,messages):
     else:
         h["Authorization"]="Bearer "+key
         data={"model":model,"messages":messages,"max_tokens":1200,"temperature":0}
+    if provider=="deepseek":data.update(thinking={"type":"disabled"},response_format={"type":"json_object"})
     req=urllib.request.Request(URLS[provider],data=json.dumps(data).encode(),headers=h,method="POST")
     with urllib.request.urlopen(req,timeout=45) as res: result=json.load(res)
     raw="".join(x["text"] for x in result["content"] if x["type"]=="text") if provider=="anthropic" else result["choices"][0]["message"]["content"]
