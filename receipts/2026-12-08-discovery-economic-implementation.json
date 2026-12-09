@@ -1,0 +1,75 @@
+{
+  "schema": "noetfield.discovery-economic-execution-receipt.v1",
+  "observed_on": "2026-12-08",
+  "scope": "Bounded implementation and independently observed public market notices; not production acceptance",
+  "source_revision": "19f38473670a6df81830717e951bae8fc5c5a335",
+  "implementation": {
+    "repository": "Noetfield-Systems/sina_founder_os",
+    "pull_request": 1064,
+    "head": "1b6ba3ecf1c4c8bb28a83ecf52a78edd91584808",
+    "status": "OPEN_CI_PENDING_AT_OBSERVATION",
+    "changes": [
+      "Official CanadaBuys ingestion across sectors before legacy service matching",
+      "Separate external purchasing demand and contextual research signals; unknown funding preserved",
+      "Source-row hashes and conflicting-amendment counterevidence",
+      "Six additional economic search strategies in existing Worker",
+      "Separate research projection, no buyer inference from terms",
+      "Reuse stored extraction for identical evidence; preserve run links"
+    ],
+    "new_infrastructure": false,
+    "synthetic_test_results": null,
+    "production_verified": false
+  },
+  "market_observations": [
+    {
+      "id": "26-58047",
+      "buyer": "National Research Council Canada",
+      "source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-346-24044821",
+      "status": "OPEN",
+      "amended": "2026-12-07",
+      "deadline": "2026-12-14T14:00:00-05:00",
+      "requirement": "Digital platform for embodied carbon submissions and analytics; bilingual, Canadian residency, Protected A.",
+      "classification": "EXTERNAL_PROCUREMENT_DEMAND",
+      "funding_status": "UNKNOWN",
+      "budget": null,
+      "principal_payment_direction": "CONDITIONAL_IF_AWARDED",
+      "action": "Internal procurement execution issue #1065 created; verify mandatory bid criteria and bid economics.",
+      "external_contact": false
+    },
+    {
+      "id": "2026-0050 - RP",
+      "buyer": "Workers Safety and Compensation Commission",
+      "source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-278-94237871",
+      "status": "OPEN",
+      "deadline": "2027-01-04T14:00:00-05:00",
+      "requirement": "Office furniture supply and installation.",
+      "classification": "EXTERNAL_PROCUREMENT_DEMAND",
+      "funding_status": "UNKNOWN",
+      "budget": null,
+      "principal_value_capture": null,
+      "action": "No commercial pursuit without credible supplier or value-capture mechanism; retain out-of-catalog discovery.",
+      "external_contact": false
+    },
+    {
+      "id": "W2294-27-AA029",
+      "buyer": "Department of National Defence",
+      "source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-671-9206113",
+      "status": "OPEN",
+      "deadline": "2026-12-29T12:00:00-05:00",
+      "requirement": "Data security assessment for defence workforce and pay modernization.",
+      "classification": "EXTERNAL_PROCUREMENT_DEMAND",
+      "funding_status": "UNKNOWN",
+      "budget": null,
+      "action": "Inspect mandatory eligibility and scope before pursuit; no qualification claimed.",
+      "external_contact": false
+    }
+  ],
+  "negative_results": [
+    "No live execution of new code or production integration verified at this observation.",
+    "No verified direct buyer, funded amount, contract, invoice, settlement or avoided cost.",
+    "No verified commercial outcome attribution; no measured false-positive or false-negative rates.",
+    "Official procurement source is Canadian only; broader public-source coverage remains bounded.",
+    "No new semantic commercial classifier or downstream integration acceptance established."
+  ],
+  "actual_collected_cash": null
+}
