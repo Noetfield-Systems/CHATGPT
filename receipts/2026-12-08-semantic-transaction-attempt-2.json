@@ -1,0 +1,399 @@
+{
+  "run_id": 48239212760,
+  "job_id": 148081826610,
+  "synthetic": true,
+  "dispatch": false,
+  "releases": {
+    "sales": "aa132d56d2232243c029629adfd8ba7c7ea13110",
+    "lead": "322ee60955b0739c422b5fd4043cebbd05614a45"
+  },
+  "rows": [
+    {
+      "id": "vendor",
+      "expected": [
+        "VENDOR_SOLICITATION"
+      ],
+      "output": {
+        "classification": "VENDOR_SOLICITATION",
+        "classification_basis": "SEMANTIC_SOURCE_SPANS_NOT_VERIFIED",
+        "economic_direction": "OUTBOUND_IF_PURCHASED",
+        "buyer_request_detected": false,
+        "channel_offer_detected": false,
+        "buyer_intent": "UNCONFIRMED",
+        "qualified_revenue_opportunity": false,
+        "next_action": "CLOSE_UNLESS_NEEDED",
+        "dispatch_authorized": false,
+        "transactions": [
+          {
+            "transaction_id": "proposal-1",
+            "kind": "VENDOR_SOLICITATION",
+            "lane": "PROCUREMENT",
+            "proposed_direction": "OUTBOUND_IF_PURCHASED",
+            "payer": "PRINCIPAL",
+            "recipient": "COUNTERPARTY_AS_SUPPLIED",
+            "evidence": [
+              {
+                "message_id": "current",
+                "speaker": "COUNTERPARTY",
+                "quote": "We have engineers available at $27 per hour. Please outsource your development projects to us."
+              }
+            ],
+            "stage": "MODEL_INTERPRETATION",
+            "next_action": "CLOSE_UNLESS_NEEDED",
+            "actual_cash": null,
+            "qualified_revenue_opportunity": false,
+            "expected_net_value": null,
+            "semantic_entailment_verified": false
+          }
+        ],
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+          "transactions": [
+            {
+              "transaction_id": "proposal-1",
+              "kind": "VENDOR_SOLICITATION",
+              "lane": "PROCUREMENT",
+              "proposed_direction": "OUTBOUND_IF_PURCHASED",
+              "payer": "PRINCIPAL",
+              "recipient": "COUNTERPARTY_AS_SUPPLIED",
+              "evidence": [
+                {
+                  "message_id": "current",
+                  "speaker": "COUNTERPARTY",
+                  "quote": "We have engineers available at $27 per hour. Please outsource your development projects to us."
+                }
+              ],
+              "stage": "MODEL_INTERPRETATION",
+              "next_action": "CLOSE_UNLESS_NEEDED",
+              "actual_cash": null,
+              "qualified_revenue_opportunity": false,
+              "expected_net_value": null,
+              "semantic_entailment_verified": false
+            }
+          ],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "SOURCE_SPANS_VALIDATED",
+          "verification": "MODEL_INTERPRETATION_NOT_INDEPENDENTLY_VERIFIED"
+        }
+      },
+      "observed": [
+        "VENDOR_SOLICITATION"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mixed",
+      "expected": [
+        "BUYER_REQUEST",
+        "VENDOR_SOLICITATION"
+      ],
+      "output": {
+        "classification": "REVIEW",
+        "classification_basis": "SEMANTIC_RULE_CONFLICT",
+        "economic_direction": "INBOUND_POSSIBLE",
+        "transactions": [
+          {
+            "role": "BUYER_REQUEST",
+            "proposed_principal_cash_direction": "INBOUND_POSSIBLE",
+            "evidence": [
+              {
+                "speaker": "COUNTERPARTY_AS_SUPPLIED",
+                "quote": "Separately, we need your AI engineering services for our funded integration project"
+              }
+            ],
+            "stage": "UNVERIFIED_PROPOSAL_OR_REQUEST",
+            "payer": null,
+            "recipient": null,
+            "budget": null,
+            "actual_cash": null,
+            "qualified_revenue_opportunity": false,
+            "next_action": "Respond to independent buyer request; clarify scope and ability to deliver without requiring complete BANT."
+          }
+        ],
+        "buyer_intent": "UNCONFIRMED",
+        "qualified_revenue_opportunity": false,
+        "buyer_request_detected": false,
+        "channel_offer_detected": false,
+        "next_action": "Resolve conflicting interpretation; clarify any independent buying request",
+        "dispatch_authorized": false,
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+          "transactions": [
+            {
+              "transaction_id": "proposal-1",
+              "kind": "VENDOR_SOLICITATION",
+              "lane": "PROCUREMENT",
+              "proposed_direction": "OUTBOUND_IF_PURCHASED",
+              "payer": "PRINCIPAL",
+              "recipient": "COUNTERPARTY_AS_SUPPLIED",
+              "evidence": [
+                {
+                  "message_id": "current",
+                  "speaker": "COUNTERPARTY",
+                  "quote": "We sell staff augmentation"
+                }
+              ],
+              "stage": "MODEL_INTERPRETATION",
+              "next_action": "CLOSE_UNLESS_NEEDED",
+              "actual_cash": null,
+              "qualified_revenue_opportunity": false,
+              "expected_net_value": null,
+              "semantic_entailment_verified": false
+            }
+          ],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "SOURCE_SPANS_VALIDATED",
+          "verification": "MODEL_INTERPRETATION_NOT_INDEPENDENTLY_VERIFIED"
+        }
+      },
+      "observed": [
+        "VENDOR_SOLICITATION"
+      ],
+      "passed": false
+    },
+    {
+      "id": "buyer",
+      "expected": [
+        "BUYER_REQUEST"
+      ],
+      "output": {
+        "classification": "VENDOR_SOLICITATION",
+        "classification_basis": "SEMANTIC_SOURCE_SPANS_NOT_VERIFIED",
+        "economic_direction": "OUTBOUND_IF_PURCHASED",
+        "buyer_request_detected": false,
+        "channel_offer_detected": false,
+        "buyer_intent": "UNCONFIRMED",
+        "qualified_revenue_opportunity": false,
+        "next_action": "CLOSE_UNLESS_NEEDED",
+        "dispatch_authorized": false,
+        "transactions": [
+          {
+            "transaction_id": "proposal-1",
+            "kind": "VENDOR_SOLICITATION",
+            "lane": "PROCUREMENT",
+            "proposed_direction": "OUTBOUND_IF_PURCHASED",
+            "payer": "PRINCIPAL",
+            "recipient": "COUNTERPARTY_AS_SUPPLIED",
+            "evidence": [
+              {
+                "message_id": "current",
+                "speaker": "COUNTERPARTY",
+                "quote": "Our procurement committee wants a proposal from your firm to implement our document processing system."
+              }
+            ],
+            "stage": "MODEL_INTERPRETATION",
+            "next_action": "CLOSE_UNLESS_NEEDED",
+            "actual_cash": null,
+            "qualified_revenue_opportunity": false,
+            "expected_net_value": null,
+            "semantic_entailment_verified": false
+          }
+        ],
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+          "transactions": [
+            {
+              "transaction_id": "proposal-1",
+              "kind": "VENDOR_SOLICITATION",
+              "lane": "PROCUREMENT",
+              "proposed_direction": "OUTBOUND_IF_PURCHASED",
+              "payer": "PRINCIPAL",
+              "recipient": "COUNTERPARTY_AS_SUPPLIED",
+              "evidence": [
+                {
+                  "message_id": "current",
+                  "speaker": "COUNTERPARTY",
+                  "quote": "Our procurement committee wants a proposal from your firm to implement our document processing system."
+                }
+              ],
+              "stage": "MODEL_INTERPRETATION",
+              "next_action": "CLOSE_UNLESS_NEEDED",
+              "actual_cash": null,
+              "qualified_revenue_opportunity": false,
+              "expected_net_value": null,
+              "semantic_entailment_verified": false
+            }
+          ],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "SOURCE_SPANS_VALIDATED",
+          "verification": "MODEL_INTERPRETATION_NOT_INDEPENDENTLY_VERIFIED"
+        }
+      },
+      "observed": [
+        "VENDOR_SOLICITATION"
+      ],
+      "passed": false
+    },
+    {
+      "id": "rfp",
+      "expected": [
+        "EXTERNAL_PROCUREMENT"
+      ],
+      "output": {
+        "schema": "opportunity.v1",
+        "company": "Synthetic",
+        "workflow": "Synthetic integration",
+        "evidence": [],
+        "counterevidence": [],
+        "score": null,
+        "score_basis": "USER_ESTIMATED_PRIORITY_NOT_BUYING_PROBABILITY",
+        "stage": "INSUFFICIENT_EVIDENCE",
+        "verified_residual_pain": false,
+        "buyer_intent": "UNCONFIRMED",
+        "commercial_role": "TRANSACTION_LEVEL",
+        "proposed_cash_direction": "SEE_INDIVIDUAL_TRANSACTIONS",
+        "qualified_revenue_opportunity": false,
+        "commercial_readiness": "BUYER_DEMAND_CANDIDATE",
+        "counterevidence_status": "NONE_SUPPLIED",
+        "action_priority": "RESPOND_AND_QUALIFY",
+        "next_action": "Respond to actual buyer-side request; clarify scope and unresolved evidence independently.",
+        "digest": "41cacb93ea5996118dbaece0be05cd2940465b7aa3b4ebee8249741022398364",
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+          "transactions": [
+            {
+              "transaction_id": "proposal-1",
+              "kind": "EXTERNAL_PROCUREMENT",
+              "lane": "DEMAND",
+              "proposed_direction": "INBOUND_POSSIBLE",
+              "payer": "COUNTERPARTY_AS_SUPPLIED",
+              "recipient": "PRINCIPAL",
+              "evidence": [
+                {
+                  "message_id": "m",
+                  "speaker": "COUNTERPARTY",
+                  "quote": "invites your company to bid"
+                }
+              ],
+              "stage": "MODEL_INTERPRETATION",
+              "next_action": "ASSESS_AND_PURSUE_SOLICITATION",
+              "actual_cash": null,
+              "qualified_revenue_opportunity": false,
+              "expected_net_value": null,
+              "semantic_entailment_verified": false
+            }
+          ],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "SOURCE_SPANS_VALIDATED",
+          "verification": "MODEL_INTERPRETATION_NOT_INDEPENDENTLY_VERIFIED"
+        }
+      },
+      "observed": [
+        "EXTERNAL_PROCUREMENT"
+      ],
+      "passed": true
+    },
+    {
+      "id": "persian",
+      "expected": [
+        "BUYER_REQUEST"
+      ],
+      "output": {
+        "schema": "opportunity.v1",
+        "company": "Synthetic",
+        "workflow": "Synthetic integration",
+        "evidence": [],
+        "counterevidence": [],
+        "score": null,
+        "score_basis": "USER_ESTIMATED_PRIORITY_NOT_BUYING_PROBABILITY",
+        "stage": "INSUFFICIENT_EVIDENCE",
+        "verified_residual_pain": false,
+        "buyer_intent": "UNCONFIRMED",
+        "commercial_role": "TRANSACTION_LEVEL",
+        "proposed_cash_direction": "SEE_INDIVIDUAL_TRANSACTIONS",
+        "qualified_revenue_opportunity": false,
+        "commercial_readiness": "BUYER_DEMAND_CANDIDATE",
+        "counterevidence_status": "NONE_SUPPLIED",
+        "action_priority": "RESPOND_AND_QUALIFY",
+        "next_action": "Respond to actual buyer-side request; clarify scope and unresolved evidence independently.",
+        "digest": "41cacb93ea5996118dbaece0be05cd2940465b7aa3b4ebee8249741022398364",
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+          "transactions": [
+            {
+              "transaction_id": "proposal-1",
+              "kind": "BUYER_REQUEST",
+              "lane": "DEMAND",
+              "proposed_direction": "INBOUND_POSSIBLE",
+              "payer": "COUNTERPARTY_AS_SUPPLIED",
+              "recipient": "PRINCIPAL",
+              "evidence": [
+                {
+                  "message_id": "m",
+                  "speaker": "COUNTERPARTY",
+                  "quote": "خدمات شما در زمینه هوش مصنوعی نیاز داریم"
+                }
+              ],
+              "stage": "MODEL_INTERPRETATION",
+              "next_action": "RESPOND_AND_QUALIFY",
+              "actual_cash": null,
+              "qualified_revenue_opportunity": false,
+              "expected_net_value": null,
+              "semantic_entailment_verified": false
+            }
+          ],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "SOURCE_SPANS_VALIDATED",
+          "verification": "MODEL_INTERPRETATION_NOT_INDEPENDENTLY_VERIFIED"
+        }
+      },
+      "observed": [
+        "BUYER_REQUEST"
+      ],
+      "passed": true
+    },
+    {
+      "id": "courtesy",
+      "expected": [],
+      "output": {
+        "schema": "opportunity.v1",
+        "company": "Synthetic",
+        "workflow": "Synthetic integration",
+        "evidence": [],
+        "counterevidence": [],
+        "score": null,
+        "score_basis": "USER_ESTIMATED_PRIORITY_NOT_BUYING_PROBABILITY",
+        "stage": "INSUFFICIENT_EVIDENCE",
+        "verified_residual_pain": false,
+        "buyer_intent": "UNCONFIRMED",
+        "commercial_role": "UNASSESSED",
+        "proposed_cash_direction": "SEE_INDIVIDUAL_TRANSACTIONS",
+        "qualified_revenue_opportunity": false,
+        "commercial_readiness": "UNASSESSED",
+        "counterevidence_status": "NONE_SUPPLIED",
+        "action_priority": null,
+        "next_action": "Check current workflow, company identity and existing solution; offer incremental value only if a gap remains.",
+        "digest": "41cacb93ea5996118dbaece0be05cd2940465b7aa3b4ebee8249741022398364",
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+          "transactions": [],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "NO_SUPPORTED_TRANSACTION",
+          "verification": "MODEL_INTERPRETATION_NOT_INDEPENDENTLY_VERIFIED"
+        }
+      },
+      "observed": [],
+      "passed": true
+    }
+  ],
+  "passed": 4,
+  "exact_release": true
+}

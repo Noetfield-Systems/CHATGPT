@@ -11,3 +11,5 @@ test('no offers preserves uncertainty',async()=>assert.equal((await analyzeComme
 test('OpenAI compatible envelope is parsed',async()=>{const r=await analyzeCommercial(m,async()=>({choices:[{message:{content:JSON.stringify(raw)}}]}));assert.equal(r.status,'SOURCE_SPANS_VALIDATED')});
 test('fenced provider output is parsed without relaxing evidence requirements',async()=>{const r=await analyzeCommercial(m,async()=>({response:'Here is the answer:\n\x60\x60\x60json\n'+JSON.stringify(raw)+'\n\x60\x60\x60'}));assert.equal(r.status,'SOURCE_SPANS_VALIDATED')});
 test('failure type separates inference and output contract',async()=>{assert.equal((await analyzeCommercial(m,async()=>({response:'bad'}))).failure_kind,'OUTPUT_SHAPE_INVALID');assert.equal((await analyzeCommercial(m,async()=>{throw Error('timeout')})).failure_kind,'INFERENCE_FAILED')});
+
+test('existing consumer role and direction fields preserved',()=>{const r=validate(m,raw);assert.equal(r[0].role,r[0].kind);assert.equal(r[0].proposed_principal_cash_direction,r[0].proposed_direction)});
