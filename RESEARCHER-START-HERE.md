@@ -34,3 +34,7 @@ No external API credentials are required for these commands. The [review-access 
 ## Independent review mandate
 
 Audit objective substitution, alternative causal hypotheses, evidence quality, benchmark labels and pairs, false positives/negatives, model comparisons, proposed runtime, and negative results. Challenge unsupported claims. Distinguish measured findings from founder testimony. File findings and questions in this repository, not in a separate private repository.
+
+## Advisor review and qualification experiment
+
+[Advisor review: BANT, economic direction and prompt-only limitations](research/08-advisor-review-and-qualification.md) · [Reference mapper](src/qualification.py) · [Regression tests](tests/test_qualification.py). Research-only; not deployed. The original evidence and packet are unchanged.

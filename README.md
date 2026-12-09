@@ -48,3 +48,7 @@ Run reference tests: `python -m unittest discover -s tests -v` (Python 3.10+, st
 - [Historical evidence supplement](research/06-historical-evidence-supplement.md).
 
 [Implementation and measured results](research/07-implementation-and-results.md) — actual production Sales/Lead release checks, paired inference trials, preserved negative results and private runtime qualification. Local tests are not external settlement evidence.
+
+## Advisor review and qualification experiment
+
+[Advisor review: BANT, economic direction and prompt-only limitations](research/08-advisor-review-and-qualification.md) · [Reference mapper](src/qualification.py) · [Regression tests](tests/test_qualification.py). Research-only; not deployed. The original evidence and packet are unchanged.
