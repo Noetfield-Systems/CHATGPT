@@ -38,7 +38,7 @@ jobs:
               except Exception as e:row.update(passed=False,error=type(e).__name__+':'+str(e)[:120])
               receipt['rows'].append(row)
           receipt['passed']=sum(r['passed'] for r in receipt['rows'])
-          receipt['exact_release']=receipt['releases']=={'sales':'948acc01e713f46d4f159b326637548590399a35','lead':'ee20380342b3395d550f5c3574881d96596ee04e'}
+          receipt['exact_release']=receipt['releases']=={'sales':'aa132d56d2232243c029629adfd8ba7c7ea13110','lead':'322ee60955b0739c422b5fd4043cebbd05614a45'}
           pathlib.Path('semantic-live.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2))
           print('SEMANTIC_LIVE '+json.dumps(receipt,ensure_ascii=False))
           assert receipt['exact_release'] and receipt['passed']==len(cases)
