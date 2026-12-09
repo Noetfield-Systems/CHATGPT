@@ -4,6 +4,9 @@
 
 All material needed to review the research is in this repository. No access to private Noetfield repositories, provider credentials, or internal systems is required.
 
+
+**Download without GitHub:** [ZIP archive](https://noetfield-chatgpt-research.vercel.app/CHATGPT-research-review.zip) · [Archive SHA-256](https://noetfield-chatgpt-research.vercel.app/archive.sha256) · [Full plain-text research corpus](https://noetfield-chatgpt-research.vercel.app/llms-full.txt) · [Citation metadata](CITATION.cff). Cite the exact source commit in the [manifest](https://noetfield-chatgpt-research.vercel.app/manifest.json); this archive is not a peer-reviewed publication.
+
 ## Requested original documents
 
 - [02 — Objective failure analysis](research/02-objective-failure-analysis.md)

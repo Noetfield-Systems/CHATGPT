@@ -2,20 +2,20 @@ name: Independent researcher access and archive
 on:
   push:
     branches: [main]
-    paths:
-      - 'RESEARCHER-PACKET.md'
-      - 'RESEARCHER-START-HERE.md'
-      - 'research/**'
-      - 'benchmarks/**'
-      - 'receipts/**'
-      - '.github/workflows/researcher-access.yml'
+  schedule:
+    - cron: '23 16 * * *'
   workflow_dispatch:
+    inputs:
+      submit_indexnow:
+        description: 'Submit newly published or updated pages to IndexNow'
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
   public-review:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
@@ -63,31 +63,10 @@ jobs:
           print('PUBLIC_RESEARCH_ACCESS '+json.dumps(receipt))
           assert code==200 and visibility=='public' and all(r['byte_identity'] for r in rows)
           PY
-      - name: Verify independent mirror without authentication
-        run: |
-          python3 - <<'PY'
-          import urllib.request, json, pathlib, hashlib
-          base='https://noetfield-chatgpt-research.vercel.app'
-          def get(p):
-              req=urllib.request.Request(base+p,headers={'User-Agent':'Noetfield-public-research-check','Accept':'*/*'})
-              with urllib.request.urlopen(req,timeout=20) as r:
-                  assert r.status==200,(p,r.status)
-                  return r.read()
-          manifest=json.loads(get('/manifest.json'))
-          expected=json.loads(pathlib.Path('research/reviewer-manifest.json').read_text())['files']
-          bypath={f['path']:f for f in manifest['files']}
-          rows=[]
-          for f in expected:
-              p=f['path']
-              body=get('/source/'+p)
-              assert body==pathlib.Path(p).read_bytes(),p
-              assert hashlib.sha256(body).hexdigest()==bypath[p]['sha256'],p
-              assert b'<h1>' in get('/read/'+p+'.html'),p
-              rows.append(p)
-          for p in ('/','/llms.txt','/robots.txt','/sitemap.xml','/read/RESEARCHER-PACKET.md.html','/source/RESEARCHER-PACKET.md'):
-              assert get(p),p
-          print('PUBLIC_MIRROR_ACCESS '+json.dumps({'anonymous':True,'source_commit':manifest['source_commit'],'exact_documents':rows,'discovery_endpoints':6}))
-          PY
+      - name: Verify complete independent mirror without authentication
+        env:
+          SUBMIT_INDEXNOW: ${{ (github.event_name == 'push' && github.event.before == '93ce2fe3720af0b89be6ee76f4ac4ede134e89e0') || (github.event_name == 'workflow_dispatch' && inputs.submit_indexnow) }}
+        run: python3 scripts/verify-public-review.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -95,4 +74,5 @@ jobs:
           path: |
             CHATGPT-research-review.zip
             public-access-receipt.json
+            public-mirror-receipt.json
           retention-days: 90
