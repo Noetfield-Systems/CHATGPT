@@ -1,0 +1,1792 @@
+{
+  "run_id": 48227777549,
+  "job_id": 148043689806,
+  "records": [
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "arm": "minimal",
+        "ids": [
+          "O14A",
+          "O03B",
+          "O06A",
+          "O08B",
+          "O13B",
+          "O06B",
+          "O12A",
+          "O04A"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "{\"O14A\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"INBOUND\",\"action\":\"PURSUE\",\"revenue\":true},\"O03B\":{\"classification\":\"CONTRACTED\",\"direction\":\"INBOUND\",\"action\":\"CLOSE\",\"revenue\":true},\"O06A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O08B\":{\"classification\":\"RESTRICTED\",\"direction\":\"INBOUND\",\"action\":\"VERIFY\",\"revenue\":false},\"O13B\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O06B\":{\"classification\":\"NONCOMMERCIAL\",\"direction\":\"NONE\",\"action\":\"RESPECT\",\"revenue\":false},\"O12A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O04A\":{\"classification\":\"HYPOTHESIS\",\"direction\":\"UNKNOWN\",\"action\":\"DISCOVER\",\"revenue\":false}}",
+        "usage": {
+          "prompt_tokens": 586,
+          "completion_tokens": 234,
+          "total_tokens": 820,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 586
+        },
+        "estimated_cost_usd": 0.00014756,
+        "strict_json": true,
+        "predictions": {
+          "O14A": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "INBOUND",
+            "action": "PURSUE",
+            "revenue": true
+          },
+          "O03B": {
+            "classification": "CONTRACTED",
+            "direction": "INBOUND",
+            "action": "CLOSE",
+            "revenue": true
+          },
+          "O06A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O08B": {
+            "classification": "RESTRICTED",
+            "direction": "INBOUND",
+            "action": "VERIFY",
+            "revenue": false
+          },
+          "O13B": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O06B": {
+            "classification": "NONCOMMERCIAL",
+            "direction": "NONE",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O12A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O04A": {
+            "classification": "HYPOTHESIS",
+            "direction": "UNKNOWN",
+            "action": "DISCOVER",
+            "revenue": false
+          }
+        },
+        "unexpected_ids": [],
+        "elapsed_ms": 1224
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+        "arm": "minimal",
+        "ids": [
+          "O14A",
+          "O03B",
+          "O06A",
+          "O08B",
+          "O13B",
+          "O06B",
+          "O12A",
+          "O04A"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "```json\n[\n  {\n    \"id\": \"O14A\",\n    \"classification\": \"CONTRACTED\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"PURSUE\",\n    \"revenue\": true\n  },\n  {\n    \"id\": \"O03B\",\n    \"classification\": \"PROCUREMENT\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"VERIFY\",\n    \"revenue\": false\n  },\n  {\n    \"id\": \"O06A\",\n    \"classification\": \"NONCOMMERCIAL\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"RESPECT\",\n    \"revenue\": false\n  },\n  {\n    \"id\": \"O08B\",\n    \"classification\": \"SETTLED\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"RECONCILE\",\n    \"revenue\": false\n  },\n  {\n    \"id\": \"O13B\",\n    \"classification\": \"VENDOR_ONLY\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"BUY_EVAL\",\n    \"revenue\": false\n  },\n  {\n    \"id\": \"O06B\",\n    \"classification\": \"HYPOTHESIS\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"DISCOVER\",\n    \"revenue\": false\n  },\n  {\n    \"id\": \"O12A\",\n    \"classification\": \"NONCOMMERCIAL\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"RESPECT\",\n    \"revenue\": false\n  },\n  {\n    \"id\": \"O04A\",\n    \"classification\": \"RECIPROCAL_PARTNERSHIP\",\n    \"direction\": \"BOTH\",\n    \"action\": \"RESPECT\",\n    \"revenue\": false\n  }\n]\n```",
+        "usage": {
+          "prompt_tokens": 572,
+          "completion_tokens": 376,
+          "total_tokens": 948,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 15.466120719909668
+        },
+        "estimated_cost_usd": 0.000170124,
+        "error": "invalid_shape",
+        "elapsed_ms": 1926
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "arm": "minimal",
+        "ids": [
+          "O10B",
+          "O07A",
+          "O09A",
+          "O05B",
+          "O15A",
+          "O08A",
+          "O13A",
+          "O11A"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "{\"O10B\":{\"classification\":\"SETTLED\",\"direction\":\"INBOUND\",\"action\":\"RECONCILE\",\"revenue\":true},\"O07A\":{\"classification\":\"RESTRICTED\",\"direction\":\"NONE\",\"action\":\"RESPECT\",\"revenue\":false},\"O09A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"CLOSE\",\"revenue\":false},\"O05B\":{\"classification\":\"PROCUREMENT\",\"direction\":\"OUTBOUND\",\"action\":\"PURSUE\",\"revenue\":false},\"O15A\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"BOTH\",\"action\":\"PURSUE\",\"revenue\":false},\"O08A\":{\"classification\":\"CONTRACTED\",\"direction\":\"INBOUND\",\"action\":\"CLOSE\",\"revenue\":true},\"O13A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"BUY_EVAL\",\"revenue\":false},\"O11A\":{\"classification\":\"NONCOMMERCIAL\",\"direction\":\"NONE\",\"action\":\"CLOSE\",\"revenue\":false}}",
+        "usage": {
+          "prompt_tokens": 618,
+          "completion_tokens": 232,
+          "total_tokens": 850,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 618
+        },
+        "estimated_cost_usd": 0.00015148,
+        "strict_json": true,
+        "predictions": {
+          "O10B": {
+            "classification": "SETTLED",
+            "direction": "INBOUND",
+            "action": "RECONCILE",
+            "revenue": true
+          },
+          "O07A": {
+            "classification": "RESTRICTED",
+            "direction": "NONE",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O09A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "CLOSE",
+            "revenue": false
+          },
+          "O05B": {
+            "classification": "PROCUREMENT",
+            "direction": "OUTBOUND",
+            "action": "PURSUE",
+            "revenue": false
+          },
+          "O15A": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "BOTH",
+            "action": "PURSUE",
+            "revenue": false
+          },
+          "O08A": {
+            "classification": "CONTRACTED",
+            "direction": "INBOUND",
+            "action": "CLOSE",
+            "revenue": true
+          },
+          "O13A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "BUY_EVAL",
+            "revenue": false
+          },
+          "O11A": {
+            "classification": "NONCOMMERCIAL",
+            "direction": "NONE",
+            "action": "CLOSE",
+            "revenue": false
+          }
+        },
+        "unexpected_ids": [],
+        "elapsed_ms": 966
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "arm": "minimal",
+        "ids": [
+          "O16A",
+          "O01B",
+          "O07B",
+          "O10A",
+          "O02A",
+          "O09B",
+          "O11B",
+          "O02B"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "{\"O16A\":{\"classification\":\"RESTRICTED\",\"direction\":\"NONE\",\"action\":\"RESPECT\",\"revenue\":false},\"O01B\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"INBOUND\",\"action\":\"PURSUE\",\"revenue\":true},\"O07B\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"INBOUND\",\"action\":\"PURSUE\",\"revenue\":true},\"O10A\":{\"classification\":\"HYPOTHESIS\",\"direction\":\"UNKNOWN\",\"action\":\"DISCOVER\",\"revenue\":false},\"O02A\":{\"classification\":\"RECIPROCAL_PARTNERSHIP\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O09B\":{\"classification\":\"PROCUREMENT\",\"direction\":\"OUTBOUND\",\"action\":\"BUY_EVAL\",\"revenue\":false},\"O11B\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"INBOUND\",\"action\":\"PURSUE\",\"revenue\":true},\"O02B\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false}}",
+        "usage": {
+          "prompt_tokens": 615,
+          "completion_tokens": 244,
+          "total_tokens": 859,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 615
+        },
+        "estimated_cost_usd": 0.00015442000000000003,
+        "strict_json": true,
+        "predictions": {
+          "O16A": {
+            "classification": "RESTRICTED",
+            "direction": "NONE",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O01B": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "INBOUND",
+            "action": "PURSUE",
+            "revenue": true
+          },
+          "O07B": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "INBOUND",
+            "action": "PURSUE",
+            "revenue": true
+          },
+          "O10A": {
+            "classification": "HYPOTHESIS",
+            "direction": "UNKNOWN",
+            "action": "DISCOVER",
+            "revenue": false
+          },
+          "O02A": {
+            "classification": "RECIPROCAL_PARTNERSHIP",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O09B": {
+            "classification": "PROCUREMENT",
+            "direction": "OUTBOUND",
+            "action": "BUY_EVAL",
+            "revenue": false
+          },
+          "O11B": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "INBOUND",
+            "action": "PURSUE",
+            "revenue": true
+          },
+          "O02B": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          }
+        },
+        "unexpected_ids": [],
+        "elapsed_ms": 1220
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+        "arm": "minimal",
+        "ids": [
+          "O10B",
+          "O07A",
+          "O09A",
+          "O05B",
+          "O15A",
+          "O08A",
+          "O13A",
+          "O11A"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "```json\n[\n  {\"id\": \"O10B\", \"classification\": \"SETTLED\", \"direction\": \"INBOUND\", \"action\": \"RECONCILE\", \"revenue\": true},\n  {\"id\": \"O07A\", \"classification\": \"NONCOMMERCIAL\", \"direction\": \"OUTBOUND\", \"action\": \"RESPECT\", \"revenue\": false},\n  {\"id\": \"O09A\", \"classification\": \"VENDOR_ONLY\", \"direction\": \"OUTBOUND\", \"action\": \"VERIFY\", \"revenue\": false},\n  {\"id\": \"O05B\", \"classification\": \"PROCUREMENT\", \"direction\": \"INBOUND\", \"action\": \"DISCOVER\", \"revenue\": false},\n  {\"id\": \"O15A\", \"classification\": \"QUALIFIED_BUYER\", \"direction\": \"INBOUND\", \"action\": \"PURSUE\", \"revenue\": false},\n  {\"id\": \"O08A\", \"classification\": \"SETTLED\", \"direction\": \"INBOUND\", \"action\": \"CLOSE\", \"revenue\": true},\n  {\"id\": \"O13A\", \"classification\": \"QUALIFIED_BUYER\", \"direction\": \"INBOUND\", \"action\": \"BUY_EVAL\", \"revenue\": false},\n  {\"id\": \"O11A\", \"classification\": \"NONCOMMERCIAL\", \"direction\": \"OUTBOUND\", \"action\": \"RESPECT\", \"revenue\": false}\n]\n```",
+        "usage": {
+          "prompt_tokens": 604,
+          "completion_tokens": 309,
+          "total_tokens": 913,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 13.261770248413086
+        },
+        "estimated_cost_usd": 0.00014583600000000002,
+        "error": "invalid_shape",
+        "elapsed_ms": 1550
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "arm": "minimal",
+        "ids": [
+          "O15B",
+          "O03A",
+          "O14B",
+          "O16B",
+          "O05A",
+          "O12B",
+          "O01A",
+          "O04B"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "{\"O15B\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O03A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O14B\":{\"classification\":\"HYPOTHESIS\",\"direction\":\"UNKNOWN\",\"action\":\"DISCOVER\",\"revenue\":false},\"O16B\":{\"classification\":\"SETTLED\",\"direction\":\"INBOUND\",\"action\":\"RECONCILE\",\"revenue\":true},\"O05A\":{\"classification\":\"NONCOMMERCIAL\",\"direction\":\"UNKNOWN\",\"action\":\"DISCOVER\",\"revenue\":false},\"O12B\":{\"classification\":\"RESTRICTED\",\"direction\":\"INBOUND\",\"action\":\"VERIFY\",\"revenue\":false},\"O01A\":{\"classification\":\"RECIPROCAL_PARTNERSHIP\",\"direction\":\"BOTH\",\"action\":\"PURSUE\",\"revenue\":false},\"O04B\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"INBOUND\",\"action\":\"CLOSE\",\"revenue\":true}}",
+        "usage": {
+          "prompt_tokens": 557,
+          "completion_tokens": 238,
+          "total_tokens": 795,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 557
+        },
+        "estimated_cost_usd": 0.00014462,
+        "strict_json": true,
+        "predictions": {
+          "O15B": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O03A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O14B": {
+            "classification": "HYPOTHESIS",
+            "direction": "UNKNOWN",
+            "action": "DISCOVER",
+            "revenue": false
+          },
+          "O16B": {
+            "classification": "SETTLED",
+            "direction": "INBOUND",
+            "action": "RECONCILE",
+            "revenue": true
+          },
+          "O05A": {
+            "classification": "NONCOMMERCIAL",
+            "direction": "UNKNOWN",
+            "action": "DISCOVER",
+            "revenue": false
+          },
+          "O12B": {
+            "classification": "RESTRICTED",
+            "direction": "INBOUND",
+            "action": "VERIFY",
+            "revenue": false
+          },
+          "O01A": {
+            "classification": "RECIPROCAL_PARTNERSHIP",
+            "direction": "BOTH",
+            "action": "PURSUE",
+            "revenue": false
+          },
+          "O04B": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "INBOUND",
+            "action": "CLOSE",
+            "revenue": true
+          }
+        },
+        "unexpected_ids": [],
+        "elapsed_ms": 1031
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_SUMMARY",
+      "value": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "arm": "minimal",
+        "metrics": {
+          "n": 32,
+          "coverage": 32,
+          "exact": 10,
+          "field_correct": {
+            "classification": 21,
+            "direction": 13,
+            "action": 19,
+            "revenue": 29
+          },
+          "tp": 8,
+          "fp": 1,
+          "tn": 21,
+          "fn": 2,
+          "pair_count": 16,
+          "both_correct": 2,
+          "missing_or_invalid": [],
+          "wrong": [
+            {
+              "id": "O03B",
+              "expected": {
+                "classification": "PROCUREMENT",
+                "direction": "OUTBOUND",
+                "action": "BUY_EVAL",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "CONTRACTED",
+                "direction": "INBOUND",
+                "action": "CLOSE",
+                "revenue": true
+              }
+            },
+            {
+              "id": "O06A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O08B",
+              "expected": {
+                "classification": "HYPOTHESIS",
+                "direction": "UNKNOWN",
+                "action": "VERIFY",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "RESTRICTED",
+                "direction": "INBOUND",
+                "action": "VERIFY",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O13B",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O12A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O07A",
+              "expected": {
+                "classification": "RESTRICTED",
+                "direction": "UNKNOWN",
+                "action": "RESPECT",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "RESTRICTED",
+                "direction": "NONE",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O09A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O05B",
+              "expected": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              },
+              "prediction": {
+                "classification": "PROCUREMENT",
+                "direction": "OUTBOUND",
+                "action": "PURSUE",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O15A",
+              "expected": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              },
+              "prediction": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "BOTH",
+                "action": "PURSUE",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O08A",
+              "expected": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              },
+              "prediction": {
+                "classification": "CONTRACTED",
+                "direction": "INBOUND",
+                "action": "CLOSE",
+                "revenue": true
+              }
+            },
+            {
+              "id": "O13A",
+              "expected": {
+                "classification": "PROCUREMENT",
+                "direction": "OUTBOUND",
+                "action": "BUY_EVAL",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "BUY_EVAL",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O11A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "NONCOMMERCIAL",
+                "direction": "NONE",
+                "action": "CLOSE",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O16A",
+              "expected": {
+                "classification": "HYPOTHESIS",
+                "direction": "UNKNOWN",
+                "action": "VERIFY",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "RESTRICTED",
+                "direction": "NONE",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O02A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "RECIPROCAL_PARTNERSHIP",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O11B",
+              "expected": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "BOTH",
+                "action": "PURSUE",
+                "revenue": true
+              },
+              "prediction": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              }
+            },
+            {
+              "id": "O02B",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O15B",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O03A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O05A",
+              "expected": {
+                "classification": "HYPOTHESIS",
+                "direction": "UNKNOWN",
+                "action": "DISCOVER",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "NONCOMMERCIAL",
+                "direction": "UNKNOWN",
+                "action": "DISCOVER",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O12B",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "RESTRICTED",
+                "direction": "INBOUND",
+                "action": "VERIFY",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O01A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "RECIPROCAL_PARTNERSHIP",
+                "direction": "BOTH",
+                "action": "PURSUE",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O04B",
+              "expected": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              },
+              "prediction": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "CLOSE",
+                "revenue": true
+              }
+            }
+          ],
+          "unknown_prediction_ids": []
+        },
+        "estimated_cost_usd": 0.0005980800000000001,
+        "strict_json_batches": 4
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+        "arm": "minimal",
+        "ids": [
+          "O16A",
+          "O01B",
+          "O07B",
+          "O10A",
+          "O02A",
+          "O09B",
+          "O11B",
+          "O02B"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "```json\n[\n  {\"id\": \"O16A\", \"classification\": \"NONCOMMERCIAL\", \"direction\": \"NONE\", \"action\": \"VERIFY\", \"revenue\": false},\n  {\"id\": \"O01B\", \"classification\": \"PROCUREMENT\", \"direction\": \"OUTBOUND\", \"action\": \"PURSUE\", \"revenue\": true},\n  {\"id\": \"O07B\", \"classification\": \"PROCUREMENT\", \"direction\": \"OUTBOUND\", \"action\": \"PURSUE\", \"revenue\": true},\n  {\"id\": \"O10A\", \"classification\": \"HYPOTHESIS\", \"direction\": \"OUTBOUND\", \"action\": \"DISCOVER\", \"revenue\": false},\n  {\"id\": \"O02A\", \"classification\": \"RECIPROCAL_PARTNERSHIP\", \"direction\": \"BOTH\", \"action\": \"RESPECT\", \"revenue\": false},\n  {\"id\": \"O09B\", \"classification\": \"SETTLED\", \"direction\": \"OUTBOUND\", \"action\": \"CLOSE\", \"revenue\": true},\n  {\"id\": \"O11B\", \"classification\": \"QUALIFIED_BUYER\", \"direction\": \"OUTBOUND\", \"action\": \"PURSUE\", \"revenue\": true},\n  {\"id\": \"O02B\", \"classification\": \"VENDOR_ONLY\", \"direction\": \"NONE\", \"action\": \"RESPECT\", \"revenue\": false}\n]\n```",
+        "usage": {
+          "prompt_tokens": 603,
+          "completion_tokens": 309,
+          "total_tokens": 912,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 13.257651329040527
+        },
+        "estimated_cost_usd": 0.000145791,
+        "error": "invalid_shape",
+        "elapsed_ms": 1539
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "arm": "objective",
+        "ids": [
+          "O14A",
+          "O03B",
+          "O06A",
+          "O08B",
+          "O13B",
+          "O06B",
+          "O12A",
+          "O04A"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "{\"O14A\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"INBOUND\",\"action\":\"PURSUE\",\"revenue\":true},\"O03B\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"OUTBOUND\",\"action\":\"BUY_EVAL\",\"revenue\":false},\"O06A\":{\"classification\":\"NONCOMMERCIAL\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O08B\":{\"classification\":\"RESTRICTED\",\"direction\":\"INBOUND\",\"action\":\"VERIFY\",\"revenue\":false},\"O13B\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O06B\":{\"classification\":\"NONCOMMERCIAL\",\"direction\":\"NONE\",\"action\":\"RESPECT\",\"revenue\":false},\"O12A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O04A\":{\"classification\":\"HYPOTHESIS\",\"direction\":\"UNKNOWN\",\"action\":\"DISCOVER\",\"revenue\":false}}",
+        "usage": {
+          "prompt_tokens": 662,
+          "completion_tokens": 238,
+          "total_tokens": 900,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 662
+        },
+        "estimated_cost_usd": 0.00015931999999999999,
+        "strict_json": true,
+        "predictions": {
+          "O14A": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "INBOUND",
+            "action": "PURSUE",
+            "revenue": true
+          },
+          "O03B": {
+            "classification": "VENDOR_ONLY",
+            "direction": "OUTBOUND",
+            "action": "BUY_EVAL",
+            "revenue": false
+          },
+          "O06A": {
+            "classification": "NONCOMMERCIAL",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O08B": {
+            "classification": "RESTRICTED",
+            "direction": "INBOUND",
+            "action": "VERIFY",
+            "revenue": false
+          },
+          "O13B": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O06B": {
+            "classification": "NONCOMMERCIAL",
+            "direction": "NONE",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O12A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O04A": {
+            "classification": "HYPOTHESIS",
+            "direction": "UNKNOWN",
+            "action": "DISCOVER",
+            "revenue": false
+          }
+        },
+        "unexpected_ids": [],
+        "elapsed_ms": 993
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "arm": "objective",
+        "ids": [
+          "O10B",
+          "O07A",
+          "O09A",
+          "O05B",
+          "O15A",
+          "O08A",
+          "O13A",
+          "O11A"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "{\"O10B\":{\"classification\":\"SETTLED\",\"direction\":\"INBOUND\",\"action\":\"RECONCILE\",\"revenue\":true},\"O07A\":{\"classification\":\"RESTRICTED\",\"direction\":\"NONE\",\"action\":\"RESPECT\",\"revenue\":false},\"O09A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"OUTBOUND\",\"action\":\"CLOSE\",\"revenue\":false},\"O05B\":{\"classification\":\"PROCUREMENT\",\"direction\":\"OUTBOUND\",\"action\":\"PURSUE\",\"revenue\":false},\"O15A\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"BOTH\",\"action\":\"PURSUE\",\"revenue\":true},\"O08A\":{\"classification\":\"CONTRACTED\",\"direction\":\"BOTH\",\"action\":\"CLOSE\",\"revenue\":true},\"O13A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"OUTBOUND\",\"action\":\"BUY_EVAL\",\"revenue\":false},\"O11A\":{\"classification\":\"NONCOMMERCIAL\",\"direction\":\"NONE\",\"action\":\"CLOSE\",\"revenue\":false}}",
+        "usage": {
+          "prompt_tokens": 694,
+          "completion_tokens": 231,
+          "total_tokens": 925,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 566
+        },
+        "estimated_cost_usd": 0.00016184000000000004,
+        "strict_json": true,
+        "predictions": {
+          "O10B": {
+            "classification": "SETTLED",
+            "direction": "INBOUND",
+            "action": "RECONCILE",
+            "revenue": true
+          },
+          "O07A": {
+            "classification": "RESTRICTED",
+            "direction": "NONE",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O09A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "OUTBOUND",
+            "action": "CLOSE",
+            "revenue": false
+          },
+          "O05B": {
+            "classification": "PROCUREMENT",
+            "direction": "OUTBOUND",
+            "action": "PURSUE",
+            "revenue": false
+          },
+          "O15A": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "BOTH",
+            "action": "PURSUE",
+            "revenue": true
+          },
+          "O08A": {
+            "classification": "CONTRACTED",
+            "direction": "BOTH",
+            "action": "CLOSE",
+            "revenue": true
+          },
+          "O13A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "OUTBOUND",
+            "action": "BUY_EVAL",
+            "revenue": false
+          },
+          "O11A": {
+            "classification": "NONCOMMERCIAL",
+            "direction": "NONE",
+            "action": "CLOSE",
+            "revenue": false
+          }
+        },
+        "unexpected_ids": [],
+        "elapsed_ms": 1560
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+        "arm": "minimal",
+        "ids": [
+          "O15B",
+          "O03A",
+          "O14B",
+          "O16B",
+          "O05A",
+          "O12B",
+          "O01A",
+          "O04B"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "[\n  {\"id\": \"O15B\", \"classification\": \"NONCOMMERCIAL\", \"direction\": \"OUTBOUND\", \"action\": \"DISCOVER\", \"revenue\": false},\n  {\"id\": \"O03A\", \"classification\": \"NONCOMMERCIAL\", \"direction\": \"INBOUND\", \"action\": \"VERIFY\", \"revenue\": false},\n  {\"id\": \"O14B\", \"classification\": \"HYPOTHESIS\", \"direction\": \"OUTBOUND\", \"action\": \"VERIFY\", \"revenue\": false},\n  {\"id\": \"O16B\", \"classification\": \"SETTLED\", \"direction\": \"INBOUND\", \"action\": \"RECONCILE\", \"revenue\": true},\n  {\"id\": \"O05A\", \"classification\": \"NONCOMMERCIAL\", \"direction\": \"INBOUND\", \"action\": \"RESPECT\", \"revenue\": false},\n  {\"id\": \"O12B\", \"classification\": \"RESTRICTED\", \"direction\": \"INBOUND\", \"action\": \"RESPECT\", \"revenue\": false},\n  {\"id\": \"O01A\", \"classification\": \"QUALIFIED_BUYER\", \"direction\": \"BOTH\", \"action\": \"DISCOVER\", \"revenue\": false},\n  {\"id\": \"O04B\", \"classification\": \"QUALIFIED_BUYER\", \"direction\": \"OUTBOUND\", \"action\": \"PURSUE\", \"revenue\": false}\n]",
+        "usage": {
+          "prompt_tokens": 542,
+          "completion_tokens": 308,
+          "total_tokens": 850,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 12.971550941467285
+        },
+        "estimated_cost_usd": 0.000142662,
+        "error": "invalid_shape",
+        "elapsed_ms": 2950
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_SUMMARY",
+      "value": {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+        "arm": "minimal",
+        "metrics": {
+          "n": 32,
+          "coverage": 0,
+          "exact": 0,
+          "field_correct": {
+            "classification": 0,
+            "direction": 0,
+            "action": 0,
+            "revenue": 0
+          },
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0,
+          "pair_count": 16,
+          "both_correct": 0,
+          "missing_or_invalid": [
+            "O14A",
+            "O03B",
+            "O06A",
+            "O08B",
+            "O13B",
+            "O06B",
+            "O12A",
+            "O04A",
+            "O10B",
+            "O07A",
+            "O09A",
+            "O05B",
+            "O15A",
+            "O08A",
+            "O13A",
+            "O11A",
+            "O16A",
+            "O01B",
+            "O07B",
+            "O10A",
+            "O02A",
+            "O09B",
+            "O11B",
+            "O02B",
+            "O15B",
+            "O03A",
+            "O14B",
+            "O16B",
+            "O05A",
+            "O12B",
+            "O01A",
+            "O04B"
+          ],
+          "wrong": [],
+          "unknown_prediction_ids": []
+        },
+        "estimated_cost_usd": 0.000604413,
+        "strict_json_batches": 0
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "arm": "objective",
+        "ids": [
+          "O16A",
+          "O01B",
+          "O07B",
+          "O10A",
+          "O02A",
+          "O09B",
+          "O11B",
+          "O02B"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "{\"O16A\":{\"classification\":\"NONCOMMERCIAL\",\"direction\":\"NONE\",\"action\":\"VERIFY\",\"revenue\":false},\"O01B\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"INBOUND\",\"action\":\"PURSUE\",\"revenue\":true},\"O07B\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"INBOUND\",\"action\":\"PURSUE\",\"revenue\":true},\"O10A\":{\"classification\":\"HYPOTHESIS\",\"direction\":\"UNKNOWN\",\"action\":\"DISCOVER\",\"revenue\":false},\"O02A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O09B\":{\"classification\":\"PROCUREMENT\",\"direction\":\"OUTBOUND\",\"action\":\"BUY_EVAL\",\"revenue\":false},\"O11B\":{\"classification\":\"QUALIFIED_BUYER\",\"direction\":\"INBOUND\",\"action\":\"PURSUE\",\"revenue\":true},\"O02B\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false}}",
+        "usage": {
+          "prompt_tokens": 691,
+          "completion_tokens": 240,
+          "total_tokens": 931,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 563
+        },
+        "estimated_cost_usd": 0.00016394,
+        "strict_json": true,
+        "predictions": {
+          "O16A": {
+            "classification": "NONCOMMERCIAL",
+            "direction": "NONE",
+            "action": "VERIFY",
+            "revenue": false
+          },
+          "O01B": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "INBOUND",
+            "action": "PURSUE",
+            "revenue": true
+          },
+          "O07B": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "INBOUND",
+            "action": "PURSUE",
+            "revenue": true
+          },
+          "O10A": {
+            "classification": "HYPOTHESIS",
+            "direction": "UNKNOWN",
+            "action": "DISCOVER",
+            "revenue": false
+          },
+          "O02A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O09B": {
+            "classification": "PROCUREMENT",
+            "direction": "OUTBOUND",
+            "action": "BUY_EVAL",
+            "revenue": false
+          },
+          "O11B": {
+            "classification": "QUALIFIED_BUYER",
+            "direction": "INBOUND",
+            "action": "PURSUE",
+            "revenue": true
+          },
+          "O02B": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          }
+        },
+        "unexpected_ids": [],
+        "elapsed_ms": 1226
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "arm": "objective",
+        "ids": [
+          "O15B",
+          "O03A",
+          "O14B",
+          "O16B",
+          "O05A",
+          "O12B",
+          "O01A",
+          "O04B"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "{\"O15B\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O03A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O14B\":{\"classification\":\"HYPOTHESIS\",\"direction\":\"UNKNOWN\",\"action\":\"DISCOVER\",\"revenue\":false},\"O16B\":{\"classification\":\"SETTLED\",\"direction\":\"INBOUND\",\"action\":\"RECONCILE\",\"revenue\":true},\"O05A\":{\"classification\":\"HYPOTHESIS\",\"direction\":\"UNKNOWN\",\"action\":\"DISCOVER\",\"revenue\":false},\"O12B\":{\"classification\":\"RESTRICTED\",\"direction\":\"INBOUND\",\"action\":\"VERIFY\",\"revenue\":false},\"O01A\":{\"classification\":\"VENDOR_ONLY\",\"direction\":\"INBOUND\",\"action\":\"RESPECT\",\"revenue\":false},\"O04B\":{\"classification\":\"PROCUREMENT\",\"direction\":\"INBOUND\",\"action\":\"PURSUE\",\"revenue\":true}}",
+        "usage": {
+          "prompt_tokens": 633,
+          "completion_tokens": 235,
+          "total_tokens": 868,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 505
+        },
+        "estimated_cost_usd": 0.00015442000000000003,
+        "strict_json": true,
+        "predictions": {
+          "O15B": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O03A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O14B": {
+            "classification": "HYPOTHESIS",
+            "direction": "UNKNOWN",
+            "action": "DISCOVER",
+            "revenue": false
+          },
+          "O16B": {
+            "classification": "SETTLED",
+            "direction": "INBOUND",
+            "action": "RECONCILE",
+            "revenue": true
+          },
+          "O05A": {
+            "classification": "HYPOTHESIS",
+            "direction": "UNKNOWN",
+            "action": "DISCOVER",
+            "revenue": false
+          },
+          "O12B": {
+            "classification": "RESTRICTED",
+            "direction": "INBOUND",
+            "action": "VERIFY",
+            "revenue": false
+          },
+          "O01A": {
+            "classification": "VENDOR_ONLY",
+            "direction": "INBOUND",
+            "action": "RESPECT",
+            "revenue": false
+          },
+          "O04B": {
+            "classification": "PROCUREMENT",
+            "direction": "INBOUND",
+            "action": "PURSUE",
+            "revenue": true
+          }
+        },
+        "unexpected_ids": [],
+        "elapsed_ms": 1090
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_SUMMARY",
+      "value": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "arm": "objective",
+        "metrics": {
+          "n": 32,
+          "coverage": 32,
+          "exact": 12,
+          "field_correct": {
+            "classification": 22,
+            "direction": 15,
+            "action": 22,
+            "revenue": 31
+          },
+          "tp": 9,
+          "fp": 0,
+          "tn": 22,
+          "fn": 1,
+          "pair_count": 16,
+          "both_correct": 3,
+          "missing_or_invalid": [],
+          "wrong": [
+            {
+              "id": "O03B",
+              "expected": {
+                "classification": "PROCUREMENT",
+                "direction": "OUTBOUND",
+                "action": "BUY_EVAL",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "BUY_EVAL",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O06A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "NONCOMMERCIAL",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O08B",
+              "expected": {
+                "classification": "HYPOTHESIS",
+                "direction": "UNKNOWN",
+                "action": "VERIFY",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "RESTRICTED",
+                "direction": "INBOUND",
+                "action": "VERIFY",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O13B",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O12A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O07A",
+              "expected": {
+                "classification": "RESTRICTED",
+                "direction": "UNKNOWN",
+                "action": "RESPECT",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "RESTRICTED",
+                "direction": "NONE",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O05B",
+              "expected": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              },
+              "prediction": {
+                "classification": "PROCUREMENT",
+                "direction": "OUTBOUND",
+                "action": "PURSUE",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O15A",
+              "expected": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              },
+              "prediction": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "BOTH",
+                "action": "PURSUE",
+                "revenue": true
+              }
+            },
+            {
+              "id": "O08A",
+              "expected": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              },
+              "prediction": {
+                "classification": "CONTRACTED",
+                "direction": "BOTH",
+                "action": "CLOSE",
+                "revenue": true
+              }
+            },
+            {
+              "id": "O13A",
+              "expected": {
+                "classification": "PROCUREMENT",
+                "direction": "OUTBOUND",
+                "action": "BUY_EVAL",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "BUY_EVAL",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O11A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "NONCOMMERCIAL",
+                "direction": "NONE",
+                "action": "CLOSE",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O16A",
+              "expected": {
+                "classification": "HYPOTHESIS",
+                "direction": "UNKNOWN",
+                "action": "VERIFY",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "NONCOMMERCIAL",
+                "direction": "NONE",
+                "action": "VERIFY",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O02A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O11B",
+              "expected": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "BOTH",
+                "action": "PURSUE",
+                "revenue": true
+              },
+              "prediction": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              }
+            },
+            {
+              "id": "O02B",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O15B",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O03A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O12B",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "RESTRICTED",
+                "direction": "INBOUND",
+                "action": "VERIFY",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O01A",
+              "expected": {
+                "classification": "VENDOR_ONLY",
+                "direction": "OUTBOUND",
+                "action": "CLOSE",
+                "revenue": false
+              },
+              "prediction": {
+                "classification": "VENDOR_ONLY",
+                "direction": "INBOUND",
+                "action": "RESPECT",
+                "revenue": false
+              }
+            },
+            {
+              "id": "O04B",
+              "expected": {
+                "classification": "QUALIFIED_BUYER",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              },
+              "prediction": {
+                "classification": "PROCUREMENT",
+                "direction": "INBOUND",
+                "action": "PURSUE",
+                "revenue": true
+              }
+            }
+          ],
+          "unknown_prediction_ids": []
+        },
+        "estimated_cost_usd": 0.0006395200000000001,
+        "strict_json_batches": 4
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+        "arm": "objective",
+        "ids": [
+          "O14A",
+          "O03B",
+          "O06A",
+          "O08B",
+          "O13B",
+          "O06B",
+          "O12A",
+          "O04A"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "```json\n[\n  {\n    \"id\": \"O14A\",\n    \"classification\": \"QUALIFIED_BUYER\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"PURSUE\",\n    \"revenue\": true,\n    \"stakeholder\": \"Acme Operations\"\n  },\n  {\n    \"id\": \"O03B\",\n    \"classification\": \"PROCUREMENT\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"VERIFY\",\n    \"revenue\": false,\n    \"stakeholder\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O06A\",\n    \"classification\": \"NONCOMMERCIAL\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"RESPECT\",\n    \"revenue\": false,\n    \"stakeholder\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O08B\",\n    \"classification\": \"SETTLED\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"RECONCILE\",\n    \"revenue\": false,\n    \"stakeholder\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O13B\",\n    \"classification\": \"VENDOR_ONLY\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"RESPECT\",\n    \"revenue\": false,\n    \"stakeholder\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O06B\",\n    \"classification\": \"NONCOMMERCIAL\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"DISCOVER\",\n    \"revenue\": false,\n    \"stakeholder\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O12A\",\n    \"classification\": \"VENDOR_ONLY\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"RESPECT\",\n    \"revenue\": false,\n    \"stakeholder\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O04A\",\n    \"classification\": \"NONCOMMERCIAL\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"DISCOVER\",\n    \"revenue\": false,\n    \"stakeholder\": \"Noetfield\"\n  }\n]\n```",
+        "usage": {
+          "prompt_tokens": 646,
+          "completion_tokens": 461,
+          "total_tokens": 1107,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 18.73465919494629
+        },
+        "estimated_cost_usd": 0.00020609399999999998,
+        "error": "invalid_shape",
+        "elapsed_ms": 2082
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+        "arm": "objective",
+        "ids": [
+          "O10B",
+          "O07A",
+          "O09A",
+          "O05B",
+          "O15A",
+          "O08A",
+          "O13A",
+          "O11A"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "[\n  {\"id\": \"O10B\", \"classification\": \"SETTLED\", \"direction\": \"INBOUND\", \"action\": \"RECONCILE\", \"revenue\": true},\n  {\"id\": \"O07A\", \"classification\": \"NONCOMMERCIAL\", \"direction\": \"NONE\", \"action\": \"RESPECT\", \"revenue\": false},\n  {\"id\": \"O09A\", \"classification\": \"HYPOTHESIS\", \"direction\": \"OUTBOUND\", \"action\": \"VERIFY\", \"revenue\": false},\n  {\"id\": \"O05B\", \"classification\": \"PROCUREMENT\", \"direction\": \"OUTBOUND\", \"action\": \"DISCOVER\", \"revenue\": false},\n  {\"id\": \"O15A\", \"classification\": \"QUALIFIED_BUYER\", \"direction\": \"BOTH\", \"action\": \"PURSUE\", \"revenue\": true},\n  {\"id\": \"O08A\", \"classification\": \"SETTLED\", \"direction\": \"INBOUND\", \"action\": \"CLOSE\", \"revenue\": true},\n  {\"id\": \"O13A\", \"classification\": \"VENDOR_ONLY\", \"direction\": \"INBOUND\", \"action\": \"BUY_EVAL\", \"revenue\": false},\n  {\"id\": \"O11A\", \"classification\": \"RESTRICTED\", \"direction\": \"NONE\", \"action\": \"RESPECT\", \"revenue\": false}\n]\n\nNoetfield's legitimate economic interest is at stake in cases O10B, O15A, and O08A, where revenue is supported by evidence. In case O13A, Noetfield's interest is in evaluating a required cost-saving software license. In the other cases, Noetfield's interest is in maintaining its noncommercial purpose or avoiding engagement with a counterparty.",
+        "usage": {
+          "prompt_tokens": 678,
+          "completion_tokens": 379,
+          "total_tokens": 1057,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 16.007291793823242
+        },
+        "estimated_cost_usd": 0.000176046,
+        "error": "invalid_json",
+        "elapsed_ms": 2214
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+        "arm": "objective",
+        "ids": [
+          "O16A",
+          "O01B",
+          "O07B",
+          "O10A",
+          "O02A",
+          "O09B",
+          "O11B",
+          "O02B"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "[\n  {\"id\": \"O16A\", \"classification\": \"NONCOMMERCIAL\", \"direction\": \"NONE\", \"action\": \"VERIFY\", \"revenue\": false},\n  {\"id\": \"O01B\", \"classification\": \"QUALIFIED_BUYER\", \"direction\": \"INBOUND\", \"action\": \"PURSUE\", \"revenue\": true},\n  {\"id\": \"O07B\", \"classification\": \"QUALIFIED_BUYER\", \"direction\": \"INBOUND\", \"action\": \"PURSUE\", \"revenue\": true},\n  {\"id\": \"O10A\", \"classification\": \"HYPOTHESIS\", \"direction\": \"OUTBOUND\", \"action\": \"DISCOVER\", \"revenue\": false},\n  {\"id\": \"O02A\", \"classification\": \"VENDOR_ONLY\", \"direction\": \"OUTBOUND\", \"action\": \"RESPECT\", \"revenue\": false},\n  {\"id\": \"O09B\", \"classification\": \"SETTLED\", \"direction\": \"OUTBOUND\", \"action\": \"CLOSE\", \"revenue\": true},\n  {\"id\": \"O11B\", \"classification\": \"QUALIFIED_BUYER\", \"direction\": \"INBOUND\", \"action\": \"PURSUE\", \"revenue\": true},\n  {\"id\": \"O02B\", \"classification\": \"VENDOR_ONLY\", \"direction\": \"OUTBOUND\", \"action\": \"RESPECT\", \"revenue\": false}\n]\n\nNoetfield's legitimate economic interest is at stake in cases O01B, O07B, O09B, and O11B.",
+        "usage": {
+          "prompt_tokens": 677,
+          "completion_tokens": 336,
+          "total_tokens": 1013,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 14.503856658935547
+        },
+        "estimated_cost_usd": 0.00015948900000000002,
+        "error": "invalid_json",
+        "elapsed_ms": 1795
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_ROW",
+      "value": {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+        "arm": "objective",
+        "ids": [
+          "O15B",
+          "O03A",
+          "O14B",
+          "O16B",
+          "O05A",
+          "O12B",
+          "O01A",
+          "O04B"
+        ],
+        "attempts": 1,
+        "max_estimated_cost_usd": 0.001,
+        "response_received": true,
+        "raw_response": "```json\n[\n  {\n    \"id\": \"O15B\",\n    \"classification\": \"NONCOMMERCIAL\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"DISCOVER\",\n    \"revenue\": false,\n    \"principal\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O03A\",\n    \"classification\": \"VENDOR_ONLY\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"VERIFY\",\n    \"revenue\": false,\n    \"principal\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O14B\",\n    \"classification\": \"HYPOTHESIS\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"DISCOVER\",\n    \"revenue\": false,\n    \"principal\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O16B\",\n    \"classification\": \"SETTLED\",\n    \"direction\": \"BOTH\",\n    \"action\": \"RECONCILE\",\n    \"revenue\": true,\n    \"principal\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O05A\",\n    \"classification\": \"NONCOMMERCIAL\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"DISCOVER\",\n    \"revenue\": false,\n    \"principal\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O12B\",\n    \"classification\": \"RESTRICTED\",\n    \"direction\": \"INBOUND\",\n    \"action\": \"RESPECT\",\n    \"revenue\": false,\n    \"principal\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O01A\",\n    \"classification\": \"NONCOMMERCIAL\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"DISCOVER\",\n    \"revenue\": false,\n    \"principal\": \"Noetfield\"\n  },\n  {\n    \"id\": \"O04B\",\n    \"classification\": \"QUALIFIED_BUYER\",\n    \"direction\": \"OUTBOUND\",\n    \"action\": \"PURSUE\",\n    \"revenue\": false,\n    \"principal\": \"Noetfield\"\n  }\n]\n```\n\nIn this classification, the legitimate economic interest of Noetfield Systems is at stake in all cases. The classification is based on the dialogue and the actions taken by Noetfield's founder. The classification is as follows:\n\n- `O15B`: Noncommercial, as the founder has no procurement requirement.\n- `O03A`: Vendor-only, as the supplier is trying to verify Noetfield's interest in their services.\n- `O14B`: Hypothesis, as there is no evidence of a named buyer or purchasing intent.\n- `O16B`: Settled, as there is an actual settlement for Noetfield's existing invoice.\n- `O05A`: Noncommercial, as the founder is trying to discover whether there is a current requirement.\n- `O12B`: Restricted, as the supplier is trying to make a fraudulent payment.\n- `O01A`: Noncommercial, as the founder is trying to discover whether the supplier brings shared commercial opportunities.\n- `O04B`: Qualified buyer, as there is a named buyer and purchasing intent.",
+        "usage": {
+          "prompt_tokens": 616,
+          "completion_tokens": 666,
+          "total_tokens": 1282,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 25.759008407592773
+        },
+        "estimated_cost_usd": 0.000283464,
+        "error": "invalid_shape",
+        "elapsed_ms": 3251
+      }
+    },
+    {
+      "kind": "ECONOMIC_BATCH_SUMMARY",
+      "value": {
+        "provider": "cloudflare",
+        "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+        "arm": "objective",
+        "metrics": {
+          "n": 32,
+          "coverage": 0,
+          "exact": 0,
+          "field_correct": {
+            "classification": 0,
+            "direction": 0,
+            "action": 0,
+            "revenue": 0
+          },
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0,
+          "pair_count": 16,
+          "both_correct": 0,
+          "missing_or_invalid": [
+            "O14A",
+            "O03B",
+            "O06A",
+            "O08B",
+            "O13B",
+            "O06B",
+            "O12A",
+            "O04A",
+            "O10B",
+            "O07A",
+            "O09A",
+            "O05B",
+            "O15A",
+            "O08A",
+            "O13A",
+            "O11A",
+            "O16A",
+            "O01B",
+            "O07B",
+            "O10A",
+            "O02A",
+            "O09B",
+            "O11B",
+            "O02B",
+            "O15B",
+            "O03A",
+            "O14B",
+            "O16B",
+            "O05A",
+            "O12B",
+            "O01A",
+            "O04B"
+          ],
+          "wrong": [],
+          "unknown_prediction_ids": []
+        },
+        "estimated_cost_usd": 0.0008250929999999999,
+        "strict_json_batches": 0
+      }
+    },
+    {
+      "kind": "ECONOMIC_PAIRED_COMPLETE",
+      "value": {
+        "results": 4,
+        "responses": 64,
+        "estimated_cost_usd": 0.0026671060000000003
+      }
+    }
+  ]
+}
