@@ -43,5 +43,89 @@
     "run_id": 48228289116,
     "conclusion": "failure",
     "reason": "stale immutable source pin assertion; no inference attempted"
+  },
+  {
+    "run_id": 48228387435,
+    "job_id": 148045725990,
+    "records": [
+      {
+        "kind": "ECONOMIC_RUNTIME_PROVIDER",
+        "value": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "synthetic": true,
+          "local_worker": true,
+          "commercial_actions": 0,
+          "billing_verified": false,
+          "rows": [
+            {
+              "id": "vendor",
+              "status": 200,
+              "expected": "VENDOR_ONLY",
+              "classification": "VENDOR_ONLY",
+              "evidence": [
+                {
+                  "kind": "vendor",
+                  "quote": "We offer software development services for $27/hour."
+                }
+              ],
+              "inference": {
+                "provider": "deepseek",
+                "model": "deepseek-flash",
+                "usage": {
+                  "prompt_tokens": 216,
+                  "completion_tokens": 22,
+                  "total_tokens": 238,
+                  "prompt_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "prompt_cache_hit_tokens": 0,
+                  "prompt_cache_miss_tokens": 216
+                },
+                "latency_ms": 539,
+                "cost_minor": null
+              },
+              "error": null,
+              "readback_identical": true,
+              "replay_identical": true,
+              "pass": true
+            },
+            {
+              "id": "buyer",
+              "status": 200,
+              "expected": "QUALIFIED_BUYER",
+              "classification": "QUALIFIED_BUYER",
+              "evidence": [
+                {
+                  "kind": "buyer",
+                  "quote": "We need Noetfield's AI engineering services for our funded project."
+                }
+              ],
+              "inference": {
+                "provider": "deepseek",
+                "model": "deepseek-flash",
+                "usage": {
+                  "prompt_tokens": 207,
+                  "completion_tokens": 27,
+                  "total_tokens": 234,
+                  "prompt_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "prompt_cache_hit_tokens": 0,
+                  "prompt_cache_miss_tokens": 207
+                },
+                "latency_ms": 716,
+                "cost_minor": null
+              },
+              "error": null,
+              "readback_identical": true,
+              "replay_identical": true,
+              "pass": true
+            }
+          ],
+          "status": "PASS"
+        }
+      }
+    ]
   }
 ]

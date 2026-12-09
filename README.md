@@ -25,7 +25,7 @@ This repository documents observed failures of ChatGPT in Noetfield's commercial
 - [Owner-controlled personal agent runtime](research/05-personal-agent-runtime.md)
 - [Objective stability and sales competence benchmark](benchmarks/OBJECTIVE-STABILITY.md)
 
-The expanded research preserves the Founder's reported comparative experience with Perplexity, Claude, Cursor, Gemini, Grok and ChatGPT, proposes falsifiable competing mechanisms, and separates provider products from model weights and agent harnesses. Historical summaries are evidence leads, not full incident audits. No cross-provider trial or production runtime deployment has been performed by this documentation revision.
+The expanded research preserves the Founder's reported comparative experience with Perplexity, Claude, Cursor, Gemini, Grok and ChatGPT, proposes falsifiable competing mechanisms, and separates provider products from model weights and agent harnesses. Historical summaries are evidence leads, not full incident audits. Subsequent actual DeepSeek and Cloudflare trials are recorded in the implementation report below. The private runtime has not been deployed to production.
 
 ## Non-negotiable research distinctions
 
@@ -33,7 +33,7 @@ Observed output != inferred motivation != training mechanism. Founder-reported r
 
 ## Status
 
-Initial incident and methodology are being established; no comparative model trials or historical loss attribution have yet been completed. The benchmark includes synthetic controls and one known incident, not hundreds of validated incidents. Candidate tools/models must earn deployment through evidence; no new subscriptions, outbound messages, or purchases authorized by this research record.
+Initial incident and methodology are established; a limited two-model paired comparison is completed, but historical loss attribution remains incomplete. The benchmark includes synthetic controls and one known incident, not hundreds of validated incidents. Candidate tools/models must earn deployment through evidence; no new subscriptions, outbound messages, or purchases authorized by this research record.
 
 Run reference tests: `python -m unittest discover -s tests -v` (Python 3.10+, standard library).
 
@@ -43,4 +43,4 @@ Run reference tests: `python -m unittest discover -s tests -v` (Python 3.10+, st
 - [Paired cases](benchmarks/paired-cases.json) and [model runner](benchmarks/run_models.py): blind export, import and explicit live trial.
 - [Historical evidence supplement](research/06-historical-evidence-supplement.md).
 
-No production or comparative live claim until independently exercised. Local tests and dry-run are not external settlement evidence.
+[Implementation and measured results](research/07-implementation-and-results.md) — actual production Sales/Lead release checks, paired inference trials, preserved negative results and private runtime qualification. Local tests are not external settlement evidence.
