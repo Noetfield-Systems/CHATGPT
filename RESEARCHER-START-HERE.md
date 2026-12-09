@@ -1,5 +1,7 @@
 # Independent review — start here
 
+**Independent public mirror:** [Research archive](https://noetfield-chatgpt-research.vercel.app/) · [Full packet](https://noetfield-chatgpt-research.vercel.app/read/RESEARCHER-PACKET.md.html) · [Raw packet](https://noetfield-chatgpt-research.vercel.app/source/RESEARCHER-PACKET.md) · [Agent index](https://noetfield-chatgpt-research.vercel.app/llms.txt) · [Source manifest](https://noetfield-chatgpt-research.vercel.app/manifest.json). No GitHub account or JavaScript required by design.
+
 All material needed to review the research is in this repository. No access to private Noetfield repositories, provider credentials, or internal systems is required.
 
 ## Requested original documents

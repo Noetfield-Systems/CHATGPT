@@ -7,6 +7,8 @@ This repository documents observed failures of ChatGPT in Noetfield's commercial
 
 ## Independent researchers
 
+**Independent public mirror:** [Research archive](https://noetfield-chatgpt-research.vercel.app/) · [Full packet](https://noetfield-chatgpt-research.vercel.app/read/RESEARCHER-PACKET.md.html) · [Raw packet](https://noetfield-chatgpt-research.vercel.app/source/RESEARCHER-PACKET.md) · [Agent index](https://noetfield-chatgpt-research.vercel.app/llms.txt) · [Source manifest](https://noetfield-chatgpt-research.vercel.app/manifest.json). No GitHub account or JavaScript required by design.
+
 **[START HERE — complete research and evidence index](RESEARCHER-START-HERE.md)** · [All five requested documents, verbatim](RESEARCHER-PACKET.md) · [Raw packet](https://raw.githubusercontent.com/Noetfield-Systems/CHATGPT/main/RESEARCHER-PACKET.md)
 
 ## Research record
