@@ -55,3 +55,7 @@ Audit objective substitution, alternative causal hypotheses, evidence quality, b
 ## Commercial Transaction Intelligence follow-up
 
 [Independent follow-up and targeted remediation](research/11-commercial-transaction-intelligence.md). Source-level changes, test status, proposed shared transaction contract and remaining limitations.
+
+## Shared semantic commercial engine
+
+[Implementation and limitations](research/12-shared-semantic-commercial-engine.md) · [Canonical shared module](runtime/commercial.mjs) · [Tests](tests/commercial.test.mjs).
