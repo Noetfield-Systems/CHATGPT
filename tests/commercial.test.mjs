@@ -13,3 +13,6 @@ test('fenced provider output is parsed without relaxing evidence requirements',a
 test('failure type separates inference and output contract',async()=>{assert.equal((await analyzeCommercial(m,async()=>({response:'bad'}))).failure_kind,'OUTPUT_SHAPE_INVALID');assert.equal((await analyzeCommercial(m,async()=>{throw Error('timeout')})).failure_kind,'INFERENCE_FAILED')});
 
 test('existing consumer role and direction fields preserved',()=>{const r=validate(m,raw);assert.equal(r[0].role,r[0].kind);assert.equal(r[0].proposed_principal_cash_direction,r[0].proposed_direction)});
+
+test('select server-generated source spans without transcribing text',async()=>{const r=await analyzeCommercial(m,async()=>({response:{transactions:[{kind:'VENDOR_SOLICITATION',evidence_ids:['s0']},{kind:'BUYER_REQUEST',evidence_ids:['s1']}]}}));assert.equal(r.status,'SOURCE_SPANS_VALIDATED');assert.equal(r.transactions[1].evidence[0].quote,'We need your AI integration');assert.equal(r.transactions[1].role,'BUYER_REQUEST')});
+test('unknown source ID rejected',()=>assert.throws(()=>validate(m,{transactions:[{kind:'BUYER_REQUEST',evidence_ids:['s999']}]})));
