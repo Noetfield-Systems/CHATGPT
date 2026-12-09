@@ -27,7 +27,7 @@ jobs:
               req=urllib.request.Request(url,data=None if body is None else json.dumps(body).encode(),headers={'Content-Type':'application/json','User-Agent':'Noetfield-Synthetic-Research'})
               with urllib.request.urlopen(req,timeout=35) as r:return json.load(r)
           import time
-          expected={'sales':'284ef1d72108ab12f3ce50662c5d81162b3f1a6e','lead':'f814f96695254f31227015bc8ed64291cf30d03d'}
+          expected={'sales':'7d7e9aa33a00f831deaf522bd8aa7bd8659105ab','lead':'547f7ac31c6f36ed7d2095ad2b367b3e20a82031'}
           for _ in range(12):
               releases={p:get(u+'/health')['release'] for p,u in hosts.items()}
               if releases==expected:break
@@ -44,7 +44,7 @@ jobs:
               except Exception as e:row.update(passed=False,error=type(e).__name__+':'+str(e)[:120])
               receipt['rows'].append(row)
           receipt['passed']=sum(r['passed'] for r in receipt['rows'])
-          receipt['exact_release']=receipt['releases']=={'sales':'284ef1d72108ab12f3ce50662c5d81162b3f1a6e','lead':'f814f96695254f31227015bc8ed64291cf30d03d'}
+          receipt['exact_release']=receipt['releases']=={'sales':'7d7e9aa33a00f831deaf522bd8aa7bd8659105ab','lead':'547f7ac31c6f36ed7d2095ad2b367b3e20a82031'}
           pathlib.Path('semantic-live.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2))
           print('SEMANTIC_LIVE '+json.dumps(receipt,ensure_ascii=False))
           assert receipt['exact_release'] and receipt['passed']==len(cases)
