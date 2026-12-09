@@ -22,7 +22,8 @@ else: raise AssertionError("Production has not converged to tested revision: "+S
 rows=m["files"]
 assert len(rows)>=48
 for f in rows:
-    body=get(f["url"])
+    try: body=get(f["url"])
+    except Exception as e: raise RuntimeError("Fetch failed: "+f["url"]) from e
     assert body==ROOT.joinpath(f["path"]).read_bytes(),f["path"]
     assert hashlib.sha256(body).hexdigest()==f["sha256"],f["path"]
     if f["html"]:
