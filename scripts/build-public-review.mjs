@@ -9,7 +9,7 @@ const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?
 const files=[...root,...dirs.flatMap(walk)].sort();
 const sha=process.env.VERCEL_GIT_COMMIT_SHA||execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim();
 const origin='https://noetfield-chatgpt-research.vercel.app';
-const indexNowKey=createHash('sha256').update(origin+'|public-indexnow-v1').digest('hex');
+const indexNowKey='f06f3c6267744fb6bae3a69da0a03d10';
 const source='https://github.com/Noetfield-Systems/CHATGPT';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function write(p,data){const f=path.join(out,p);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,data);}

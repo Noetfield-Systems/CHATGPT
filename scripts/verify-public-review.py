@@ -4,7 +4,7 @@ from urllib.parse import urlparse
 BASE="https://noetfield-chatgpt-research.vercel.app"
 ROOT=pathlib.Path(".")
 SHA=os.environ["GITHUB_SHA"]
-KEY=hashlib.sha256((BASE+"|public-indexnow-v1").encode()).hexdigest()
+KEY="f06f3c6267744fb6bae3a69da0a03d10"
 def fetch(p, ua="Noetfield-public-research-check"):
     req=urllib.request.Request(BASE+p,headers={"User-Agent":ua,"Accept":"*/*"})
     with urllib.request.urlopen(req,timeout=20) as res:
