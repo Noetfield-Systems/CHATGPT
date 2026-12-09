@@ -1,0 +1,189 @@
+{
+  "run_id": 48236266447,
+  "job_id": 148072022044,
+  "synthetic": true,
+  "dispatch": false,
+  "releases": {
+    "sales": "398826c0178eff7b55f790a4536a16163954f5f3",
+    "lead": "9ea6942b31496ec6af2c46e2db85e13bf7a24296"
+  },
+  "rows": [
+    {
+      "id": "ambiguous",
+      "pass": true,
+      "output": {
+        "schema": "sales.inquiry-reply.v1",
+        "reference": "synthetic-ambiguous",
+        "classification": "QUESTION",
+        "draft": {
+          "subject": "Re: your message",
+          "body": "Thank you for your message. Could you clarify whether you are seeking our services and, if so, what specific outcome or scope you need?\n\nSynthetic"
+        },
+        "draft_kind": "CLARIFICATION",
+        "digest": "4169b647ae5085c3eb51eba4d5564b4a4491e8e2f1ae826bb821062642cdddef",
+        "verification": "CALLER_SUPPLIED_INQUIRY",
+        "dispatch_authorized": false,
+        "order_confirmed": false,
+        "payment_verified": false
+      }
+    },
+    {
+      "id": "mixed",
+      "pass": true,
+      "output": {
+        "schema": "sales.inquiry-reply.v1",
+        "reference": "synthetic-mixed",
+        "classification": "MIXED_COMMERCIAL_REVIEW",
+        "draft": {
+          "subject": "Re: AI engineering",
+          "body": "Thank you. Regarding your request for our services, separately from your supplier offer.\n\nWe can offer AI engineering. Scope: Synthetic scope for test only. Proposed price: CA$100.00.\n\nPlease confirm whether this scope addresses your request; we can then agree delivery details.\n\nSynthetic"
+        },
+        "draft_kind": "BUYER_OFFER",
+        "digest": "ed9e487333bd2c9dc08ee8fd7a6d359a39c01ea48b09bf3e267246b56628c2b2",
+        "verification": "CALLER_SUPPLIED_INQUIRY",
+        "dispatch_authorized": false,
+        "order_confirmed": false,
+        "payment_verified": false
+      }
+    },
+    {
+      "id": "buyer",
+      "pass": true,
+      "output": {
+        "schema": "sales.inquiry-reply.v1",
+        "reference": "synthetic-buyer",
+        "classification": "POSSIBLE_INTEREST",
+        "draft": {
+          "subject": "Re: AI engineering",
+          "body": "Thank you for your inquiry.\n\nWe can offer AI engineering. Scope: Synthetic scope for test only. Proposed price: CA$100.00.\n\nPlease confirm whether this scope addresses your request; we can then agree delivery details.\n\nSynthetic"
+        },
+        "draft_kind": "BUYER_OFFER",
+        "digest": "b5b8adc1ffbd60f9350f8ddb43ba2352752548026771c2abe4117a087125a5bb",
+        "verification": "CALLER_SUPPLIED_INQUIRY",
+        "dispatch_authorized": false,
+        "order_confirmed": false,
+        "payment_verified": false
+      }
+    },
+    {
+      "id": "vendor",
+      "pass": true,
+      "output": {
+        "schema": "sales.inquiry-reply.v1",
+        "reference": "synthetic-vendor",
+        "classification": "VENDOR_SOLICITATION",
+        "draft": null,
+        "dispatch_authorized": false,
+        "verification": "CALLER_SUPPLIED_INQUIRY"
+      }
+    },
+    {
+      "id": "channel",
+      "pass": true,
+      "output": {
+        "schema": "sales.inquiry-reply.v1",
+        "reference": "synthetic-channel",
+        "classification": "CHANNEL_OFFER",
+        "draft": {
+          "subject": "Re: your message",
+          "body": "Thank you. Could you clarify the prospective customer, their requirement, the proposed introduction and commission terms?\n\nSynthetic"
+        },
+        "draft_kind": "CLARIFICATION",
+        "digest": "e9d9c7eb77f4d6a84934146dd230c80344f995be111fce0dcc5f695377e010e5",
+        "verification": "CALLER_SUPPLIED_INQUIRY",
+        "dispatch_authorized": false,
+        "order_confirmed": false,
+        "payment_verified": false
+      }
+    },
+    {
+      "id": "persian",
+      "pass": true,
+      "output": {
+        "schema": "sales.inquiry-reply.v1",
+        "reference": "synthetic-persian",
+        "classification": "POSSIBLE_INTEREST",
+        "draft": {
+          "subject": "Re: AI engineering",
+          "body": "Thank you for your inquiry.\n\nWe can offer AI engineering. Scope: Synthetic scope for test only. Proposed price: CA$100.00.\n\nPlease confirm whether this scope addresses your request; we can then agree delivery details.\n\nSynthetic"
+        },
+        "draft_kind": "BUYER_OFFER",
+        "digest": "6360dd199d4648c50b1b57646d5ef82f9748dfc72c5e715d5f83987f4b833fae",
+        "verification": "CALLER_SUPPLIED_INQUIRY",
+        "dispatch_authorized": false,
+        "order_confirmed": false,
+        "payment_verified": false
+      }
+    },
+    {
+      "id": "negated",
+      "pass": true,
+      "output": {
+        "schema": "sales.inquiry-reply.v1",
+        "reference": "synthetic-negated",
+        "classification": "REVIEW",
+        "draft": {
+          "subject": "Re: your message",
+          "body": "Thank you for your message. Could you clarify whether you are seeking our services and, if so, what specific outcome or scope you need?\n\nSynthetic"
+        },
+        "draft_kind": "CLARIFICATION",
+        "digest": "a04951edeccb39117e13215f4d93f8f05de66c7d78a43bd02266809407f46924",
+        "verification": "CALLER_SUPPLIED_INQUIRY",
+        "dispatch_authorized": false,
+        "order_confirmed": false,
+        "payment_verified": false
+      }
+    },
+    {
+      "id": "optout",
+      "pass": true,
+      "output": {
+        "schema": "sales.inquiry-reply.v1",
+        "reference": "synthetic-optout",
+        "classification": "OPT_OUT",
+        "draft": null,
+        "dispatch_authorized": false,
+        "verification": "CALLER_SUPPLIED_INQUIRY"
+      }
+    },
+    {
+      "id": "counterevidence",
+      "pass": true,
+      "output": {
+        "schema": "opportunity.v1",
+        "company": "Synthetic",
+        "workflow": "AI",
+        "evidence": [
+          {
+            "url": "https://example.com/a",
+            "claim": "Synthetic reported problem",
+            "status": "USER_SUPPLIED_UNVERIFIED",
+            "observed_at": null
+          }
+        ],
+        "counterevidence": [
+          {
+            "url": "https://example.com/b",
+            "claim": "Synthetic resolution",
+            "status": "USER_SUPPLIED_UNVERIFIED",
+            "observed_at": null
+          }
+        ],
+        "score": 100,
+        "score_basis": "USER_ESTIMATED_PRIORITY_NOT_BUYING_PROBABILITY",
+        "stage": "RESEARCH_HYPOTHESIS",
+        "verified_residual_pain": false,
+        "buyer_intent": "UNCONFIRMED",
+        "commercial_role": "UNASSESSED",
+        "proposed_cash_direction": "UNKNOWN",
+        "qualified_revenue_opportunity": false,
+        "commercial_readiness": "UNASSESSED",
+        "counterevidence_status": "UNRESOLVED",
+        "action_priority": null,
+        "next_action": "Resolve conflicting evidence and current residual need before representing a commercial opportunity. Independently respond to any genuine buyer request.",
+        "digest": "83cce7c5158e58d2607a3e7e129f220f466d4b2e523931f885437e9acc0ad913"
+      }
+    }
+  ],
+  "passed": 9
+}
