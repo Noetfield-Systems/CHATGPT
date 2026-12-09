@@ -65,7 +65,7 @@ jobs:
           PY
       - name: Verify complete independent mirror without authentication
         env:
-          SUBMIT_INDEXNOW: ${{ (github.event_name == 'push' && (github.event.before == '93ce2fe3720af0b89be6ee76f4ac4ede134e89e0' || github.event.before == '2d79d70aae6a111ec7eba533f51b259fce30b8d0')) || (github.event_name == 'workflow_dispatch' && inputs.submit_indexnow) }}
+          SUBMIT_INDEXNOW: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.submit_indexnow) }}
         run: python3 scripts/verify-public-review.py
       - uses: actions/upload-artifact@v4
         if: always()
@@ -76,3 +76,25 @@ jobs:
             public-access-receipt.json
             public-mirror-receipt.json
           retention-days: 90
+  release-initial:
+    needs: public-review
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish versioned source snapshot once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v0.1.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'Existing release preserved'
+            exit 0
+          fi
+          node scripts/build-public-review.mjs
+          gh release create v0.1.0 public-review/CHATGPT-research-review.zip public-review/archive.sha256 public-review/datasets/paired-dialogues.jsonl public-review/datasets/manifest.json public-review/datasets/README.md --target "$GITHUB_SHA" --title "Economic Intelligence Research v0.1.0" --notes-file CHANGELOG.md
+          gh release view v0.1.0 --json url,tagName,targetCommitish,assets

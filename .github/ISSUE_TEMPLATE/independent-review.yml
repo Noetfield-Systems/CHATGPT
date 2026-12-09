@@ -1,0 +1,29 @@
+name: Independent research review
+description: Reproduction, methodological critique, negative findings or factual correction
+title: "[Review]: "
+body:
+  - type: input
+    id: revision
+    attributes:
+      label: Source commit or release
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim or benchmark case reviewed
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, reproducibility steps, competing explanation
+      description: Use public non-confidential evidence. Include failures and uncertainty.
+    validations:
+      required: true
+  - type: textarea
+    id: conclusion
+    attributes:
+      label: Findings and limitations
+    validations:
+      required: true

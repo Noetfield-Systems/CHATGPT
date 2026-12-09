@@ -1,0 +1,24 @@
+{
+  "title": "CHATGPT — Economic Intelligence Failure Research",
+  "creators": [
+    {
+      "name": "Noetfield Systems"
+    }
+  ],
+  "description": "Versioned research archive on principal-aligned economic intelligence and objective fidelity. Includes benchmark protocol, reference code, observed outputs, testimony and negative results; not peer reviewed. Rights and exclusions are detailed in LICENSE.md.",
+  "upload_type": "other",
+  "access_right": "open",
+  "keywords": [
+    "agent evaluation",
+    "objective fidelity",
+    "economic intelligence",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Noetfield-Systems/CHATGPT",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

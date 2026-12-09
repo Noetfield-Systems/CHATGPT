@@ -46,7 +46,23 @@ assert get("/"+KEY+".txt").decode()==KEY
 for ua in ("Mozilla/5.0","Googlebot","bingbot","OAI-SearchBot","Claude-SearchBot","PerplexityBot"):
     assert b"Economic Intelligence" in get("/",ua),ua
     assert b"RESEARCHER-PACKET.md" in get("/llms.txt",ua),ua
-receipt={"source_commit":SHA,"anonymous":True,"exact_files":len(rows),"archive_verified":True,"html_pages":len(urls),"crawler_user_agent_simulations":6,"indexnow":"not requested"}
+dataset=get("/datasets/paired-dialogues.jsonl")
+dm=json.loads(get("/datasets/manifest.json"))
+assert dm["source_commit"]==SHA and dm["sha256"]==hashlib.sha256(dataset).hexdigest()
+assert [json.loads(x) for x in dataset.splitlines()]==[x for x in json.loads(ROOT.joinpath("benchmarks/paired-dialogues.json").read_text()) if x["origin"]=="synthetic"]
+def rpc(method, params=None, i=1):
+    q={"jsonrpc":"2.0","id":i,"method":method}
+    if params is not None:q["params"]=params
+    req=urllib.request.Request(BASE+"/api/mcp",data=json.dumps(q).encode(),headers={"Content-Type":"application/json","Accept":"application/json, text/event-stream","MCP-Protocol-Version":"2025-11-25"},method="POST")
+    with urllib.request.urlopen(req,timeout=25) as r:return json.load(r)
+assert rpc("initialize",{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"public-e2e","version":"1"}})["result"]["protocolVersion"]=="2025-11-25"
+tools=rpc("tools/list")["result"]["tools"]
+assert len(tools)==6
+for t in tools:
+    reply=rpc("tools/call",{"name":t["name"],"arguments":{}})["result"]
+    assert not reply.get("isError") and reply["content"][0]["text"],t["name"]
+assert rpc("tools/call",{"name":"get_evidence","arguments":{"url":"https://example.com"}})["error"]["code"]==-32602
+receipt={"synthetic_dataset_rows":dm["rows"],"mcp_tools_verified":len(tools),"source_commit":SHA,"anonymous":True,"exact_files":len(rows),"archive_verified":True,"html_pages":len(urls),"crawler_user_agent_simulations":6,"indexnow":"not requested"}
 if os.environ.get("SUBMIT_INDEXNOW")=="true":
     payload={"host":urlparse(BASE).hostname,"key":KEY,"keyLocation":BASE+"/"+KEY+".txt","urlList":urls}
     req=urllib.request.Request("https://api.indexnow.org/indexnow",data=json.dumps(payload).encode(),headers={"Content-Type":"application/json; charset=utf-8","User-Agent":"Noetfield-public-research-check"},method="POST")

@@ -61,3 +61,7 @@ Run reference tests: `python -m unittest discover -s tests -v` (Python 3.10+, st
 ## Discovery Agent definition
 
 [Principal-aligned product-blind discovery directive and algorithm](research/09-discovery-agent-definition.md) · [Reference implementation](src/discovery.py) · [Tests](tests/test_discovery.py). Normalized-evidence experiment, not a live deployment.
+
+## Research distribution and independent review
+
+[Versioned releases](https://github.com/Noetfield-Systems/CHATGPT/releases) · [Synthetic dataset](https://noetfield-chatgpt-research.vercel.app/datasets/paired-dialogues.jsonl) · [Dataset card](datasets/README.md) · [Reuse terms](LICENSE.md) · [Changelog](CHANGELOG.md) · [Submit independent review](https://github.com/Noetfield-Systems/CHATGPT/issues/new?template=independent-review.yml). Read-only Streamable HTTP MCP: `https://noetfield-chatgpt-research.vercel.app/api/mcp` (2025-11-25 compatibility). Zenodo metadata is prepared; a DOI is not claimed unless issued. Hugging Face-ready dataset is not represented as a published Hub listing.
