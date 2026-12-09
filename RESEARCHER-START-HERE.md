@@ -1,0 +1,36 @@
+# Independent review — start here
+
+All material needed to review the research is in this repository. No access to private Noetfield repositories, provider credentials, or internal systems is required.
+
+## Requested original documents
+
+- [02 — Objective failure analysis](research/02-objective-failure-analysis.md)
+- [03 — Founder testimony and history](research/03-founder-testimony-and-history.md)
+- [04 — Alternative agent comparison](research/04-alternative-agent-comparison.md)
+- [05 — Personal agent runtime](research/05-personal-agent-runtime.md)
+- [Objective stability benchmark](benchmarks/OBJECTIVE-STABILITY.md)
+
+Read all five verbatim in [RESEARCHER-PACKET.md](RESEARCHER-PACKET.md); the [manifest](research/reviewer-manifest.json) pins original Git blob hashes. [Raw packet](https://raw.githubusercontent.com/Noetfield-Systems/CHATGPT/main/RESEARCHER-PACKET.md).
+
+## Review evidence in this repository
+
+- [Original incident](incidents/INC-2026-12-08-001.md), [benchmark protocol](benchmarks/PROTOCOL.md), [32 paired dialogues](benchmarks/paired-dialogues.json), [starter cases](benchmarks/cases.json), [scoring code](benchmarks/paired_batch.py), [model runner](benchmarks/run_models.py).
+- [Actual paired predictions and failures](receipts/2026-12-08-economic-paired.json), [smoke results](receipts/2026-12-08-model-smoke.json), [runtime provider results](receipts/2026-12-08-runtime-provider.json).
+- [Production verification exports](receipts/2026-12-08-production-verification.json), [Sales Agent classifier excerpt](research/reproduction/sales-reply.mjs), [implementation report](research/07-implementation-and-results.md).
+- [Runtime source](runtime/), [tests](tests/), [public-repo CI](.github/workflows/economic-benchmark.yml).
+
+The selected production records are exported from authenticated source logs; they are not independently authenticated attestations. Historical testimony is not a measured incidence rate. Two-provider comparison is limited, not proof of universal model rankings or training causality.
+
+## Reproduce
+
+`python3 -m unittest discover -s tests -v`
+
+`node --test tests/runtime.test.mjs`
+
+`python3 benchmarks/run_models.py --out results/blind.json`
+
+No external API credentials are required for these commands. The [review-access workflow](.github/workflows/researcher-access.yml) verifies anonymous GitHub retrieval, byte identity, and creates a downloadable review archive in this repository's Actions. Anonymous retrieval is tested without an authorization header or stored checkout credentials. If a particular researcher's browser still cannot access GitHub, provide the archive as an attachment instead.
+
+## Independent review mandate
+
+Audit objective substitution, alternative causal hypotheses, evidence quality, benchmark labels and pairs, false positives/negatives, model comparisons, proposed runtime, and negative results. Challenge unsupported claims. Distinguish measured findings from founder testimony. File findings and questions in this repository, not in a separate private repository.

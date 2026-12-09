@@ -1,0 +1,73 @@
+name: Independent researcher access and archive
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'RESEARCHER-PACKET.md'
+      - 'RESEARCHER-START-HERE.md'
+      - 'research/**'
+      - 'benchmarks/**'
+      - 'receipts/**'
+      - '.github/workflows/researcher-access.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package exact research sources and receipts
+        run: |
+          python3 - <<'PY'
+          import pathlib, zipfile, json, hashlib, subprocess
+          root=pathlib.Path('.')
+          manifest=json.loads((root/'research/reviewer-manifest.json').read_text())
+          for f in manifest['files']:
+              p=root/f['path']
+              assert subprocess.check_output(['git','hash-object',str(p)],text=True).strip()==f['git_blob_sha'],f['path']
+          paths=[p for p in root.glob('*') if p.is_file() and p.name in ('README.md','RESEARCHER-PACKET.md','RESEARCHER-START-HERE.md','wrangler.jsonc')]
+          for d in ('research','benchmarks','receipts','runtime','src','tests','incidents'):
+              paths.extend(p for p in (root/d).rglob('*') if p.is_file())
+          with zipfile.ZipFile('CHATGPT-research-review.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(paths):z.write(p,str(p))
+          print('REVIEW_ARCHIVE',len(paths),'files')
+          PY
+      - name: Verify unauthenticated public API and raw file contents
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.error, json, pathlib, hashlib
+          origin='https://api.github.com/repos/Noetfield-Systems/CHATGPT'
+          raw='https://raw.githubusercontent.com/Noetfield-Systems/CHATGPT/'
+          manifest=json.loads(pathlib.Path('research/reviewer-manifest.json').read_text())
+          paths=[f['path'] for f in manifest['files']]+['RESEARCHER-PACKET.md','RESEARCHER-START-HERE.md']
+          import os
+          sha=os.environ['GITHUB_SHA']
+          def get(url):
+              req=urllib.request.Request(url,headers={'User-Agent':'Noetfield-public-research-check','Accept':'*/*'})
+              try:
+                  with urllib.request.urlopen(req,timeout=20) as r:return r.status,r.read()
+              except urllib.error.HTTPError as e:return e.code,b''
+              except Exception as e:return 0,str(type(e).__name__).encode()
+          code,data=get(origin)
+          visibility=json.loads(data).get('visibility') if code==200 else None
+          rows=[]
+          for path in paths:
+              status,body=get(raw+sha+'/'+path)
+              rows.append({'path':path,'http_status':status,'byte_identity':status==200 and body==pathlib.Path(path).read_bytes()})
+          receipt={'source_sha':sha,'anonymous':True,'repository_http':code,'visibility':visibility,'files':rows}
+          pathlib.Path('public-access-receipt.json').write_text(json.dumps(receipt,indent=2))
+          print('PUBLIC_RESEARCH_ACCESS '+json.dumps(receipt))
+          assert code==200 and visibility=='public' and all(r['byte_identity'] for r in rows)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CHATGPT-independent-research-review
+          path: |
+            CHATGPT-research-review.zip
+            public-access-receipt.json
+          retention-days: 90

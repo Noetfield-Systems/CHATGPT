@@ -5,6 +5,10 @@
 
 This repository documents observed failures of ChatGPT in Noetfield's commercial workflow, preserves the Founder's critique, and develops an empirically testable alternative. It is not a general allegation of fraud against counterparties, nor a claim about undisclosed model training objectives.
 
+## Independent researchers
+
+**[START HERE — complete research and evidence index](RESEARCHER-START-HERE.md)** · [All five requested documents, verbatim](RESEARCHER-PACKET.md) · [Raw packet](https://raw.githubusercontent.com/Noetfield-Systems/CHATGPT/main/RESEARCHER-PACKET.md)
+
 ## Research record
 
 - [INC-2026-12-08-001: Vendor-as-partner misclassification](incidents/INC-2026-12-08-001.md)
