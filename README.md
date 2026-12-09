@@ -17,6 +17,16 @@ This repository documents observed failures of ChatGPT in Noetfield's commercial
 - [Regression tests](tests/test_economic.py)
 - [Execution and remediation backlog](research/execution.md)
 
+## Expanded research — objective failure and personal agency
+
+- [Objective substitution and causal analysis](research/02-objective-failure-analysis.md)
+- [Founder testimony and historical evidence register](research/03-founder-testimony-and-history.md)
+- [Alternative agent and model comparison](research/04-alternative-agent-comparison.md)
+- [Owner-controlled personal agent runtime](research/05-personal-agent-runtime.md)
+- [Objective stability and sales competence benchmark](benchmarks/OBJECTIVE-STABILITY.md)
+
+The expanded research preserves the Founder's reported comparative experience with Perplexity, Claude, Cursor, Gemini, Grok and ChatGPT, proposes falsifiable competing mechanisms, and separates provider products from model weights and agent harnesses. Historical summaries are evidence leads, not full incident audits. No cross-provider trial or production runtime deployment has been performed by this documentation revision.
+
 ## Non-negotiable research distinctions
 
 Observed output != inferred motivation != training mechanism. Founder-reported recurrence != independently audited incidence rate. Seller's gain != principal's gain. Potential deal != qualified opportunity != contracted revenue != collected cash. An agent may propose reciprocal collaboration but must mark it hypothetical, and never score it as offered. A vendor may be valuable procurement when a genuine requirement exists; no blanket prohibition on suppliers. No unsupported fraud claims.
