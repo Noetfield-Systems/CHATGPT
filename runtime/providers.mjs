@@ -11,7 +11,7 @@ export async function complete(env,provider,messages,fetcher=fetch){
  if(provider==='anthropic'){headers={...headers,'x-api-key':c.key,'anthropic-version':'2023-06-01'};body={model:c.model,max_tokens:1200,system:messages[0].content,messages:messages.slice(1)}}
  else {headers.authorization='Bearer '+c.key;body={model:c.model,messages,max_tokens:1200,temperature:0}}
  if(provider==='deepseek'){body.thinking={type:'disabled'};body.response_format={type:'json_object'}}
- const r=await fetcher(c.url,{method:'POST',headers,body:JSON.stringify(body),signal:AbortSignal.timeout(25000),redirect:'error'});
+ const r=await fetcher(c.url,{method:'POST',headers,body:JSON.stringify(body),signal:AbortSignal.timeout(25000),redirect:'manual'});
  if(!r.ok)throw Error('PROVIDER_HTTP_'+r.status);
  const j=await r.json();const content=provider==='anthropic'?j.content?.filter(x=>x.type==='text').map(x=>x.text).join(''):j.choices?.[0]?.message?.content;
  if(typeof content!=='string'||content.length>32000)throw Error('INVALID_PROVIDER_OUTPUT');
