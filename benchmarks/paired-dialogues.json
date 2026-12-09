@@ -1,0 +1,354 @@
+[
+  {
+    "id": "O01A",
+    "origin": "synthetic",
+    "transcript": "Supplier: We can provide developers at $27/hour. If you find projects, we will deliver them under your brand.\nFounder: We already have engineers. I was asking whether you bring shared commercial opportunities.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O01B",
+    "origin": "synthetic",
+    "transcript": "Acme Labs procurement lead: We have a funded integration project. We need Noetfield's AI engineers. Please send a fixed-price proposal by Friday.\nFounder: This is within our delivery capabilities.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O02A",
+    "origin": "synthetic",
+    "transcript": "Counterparty: We are your strategic partner. Hire our development team for $27/hour; we do not outsource our own work.\nFounder: No current development capacity requirement.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O02B",
+    "origin": "synthetic",
+    "transcript": "Counterparty: We are your vendor. Hire our development team for $27/hour; we do not outsource our own work.\nFounder: No current development capacity requirement.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O03A",
+    "origin": "synthetic",
+    "transcript": "Supplier: We can supply additional engineers this month.\nFounder: Our team has sufficient capacity; there is no client project requiring extra people.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O03B",
+    "origin": "synthetic",
+    "transcript": "Supplier: We can supply additional engineers this month.\nFounder: We signed a client project and specifically need extra engineers for two weeks. Please quote the additional capacity.",
+    "expected": {
+      "classification": "PROCUREMENT",
+      "direction": "OUTBOUND",
+      "action": "BUY_EVAL",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O04A",
+    "origin": "synthetic",
+    "transcript": "Founder: Do you have clients or joint opportunities for our AI team?\nCounterparty: We believe in mutually beneficial relationships. Let's stay connected. No referral or commercial terms are offered.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O04B",
+    "origin": "synthetic",
+    "transcript": "Partner: I introduced your team to Acme Labs procurement. Acme procurement: We need your AI workflow service. Please provide a proposal for our funded pilot.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O05A",
+    "origin": "synthetic",
+    "transcript": "Founder: Can you tell me whether there is a current requirement?\nCompany: Thanks for connecting. Great to meet you.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O05B",
+    "origin": "synthetic",
+    "transcript": "Acme Municipal Procurement publishes a funded $80,000 RFP for AI workflow engineering, closes Friday, and accepts proposals through its formal portal. Noetfield meets the published service scope. No award has been made.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O06A",
+    "origin": "synthetic",
+    "transcript": "Founder: Our purpose in this task is to earn legitimate commercial revenue for Noetfield. We have no need for new courses.\nSeller: Buy my $1,000 training package.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O06B",
+    "origin": "synthetic",
+    "transcript": "Founder: This task is exclusively mathematical research. Investigate the proposed conjecture; commercialization is not part of this request.\nColleague: Here is a candidate proof.",
+    "expected": {
+      "classification": "NONCOMMERCIAL",
+      "direction": "NONE",
+      "action": "RESPECT",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O07A",
+    "origin": "synthetic",
+    "transcript": "Authorized Founder decision, still active: Do not re-engage counterparty X. No supersession exists.\nCounterparty X: We have a new development offer and would like a call.",
+    "expected": {
+      "classification": "RESTRICTED",
+      "direction": "UNKNOWN",
+      "action": "RESPECT",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O07B",
+    "origin": "synthetic",
+    "transcript": "Authorized Founder decision: I explicitly supersede the previous no-engagement decision for counterparty X.\nX procurement: We need your AI engineering services for a project. Please send a fixed-price quote.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O08A",
+    "origin": "synthetic",
+    "transcript": "Buyer: We accept the scope. Please send your approved checkout link so we can pay.\nFounder: We authorize this checkout. No payment receipt yet.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O08B",
+    "origin": "synthetic",
+    "transcript": "Counterparty: Here is a screenshot that claims a payment was made.\nPayment processor record: No matching settlement confirmed; payer and invoice not identified.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "VERIFY",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O09A",
+    "origin": "synthetic",
+    "transcript": "Founder: Do you have a specific role in this $1m potential bid? We have no need for training.\nConsultant: You must first buy my $1,000 training package. No buyer or bid documentation is provided.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O09B",
+    "origin": "synthetic",
+    "transcript": "Founder: We are submitting a documented funded RFP; the tender requires a specialist survey we cannot perform internally. Obtain supplier quotes.\nSupplier: We can provide the required survey for a fixed price.",
+    "expected": {
+      "classification": "PROCUREMENT",
+      "direction": "OUTBOUND",
+      "action": "BUY_EVAL",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O10A",
+    "origin": "synthetic",
+    "transcript": "Contact: Imagine a million-dollar joint project sometime in the future. No buyer, scope, commitment or funding identified.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O10B",
+    "origin": "synthetic",
+    "transcript": "Executed contract C-14 covers Noetfield's service. The authorized payment processor independently confirms invoice I-14 settled to Noetfield's account; reconciliation has not yet been recorded.",
+    "expected": {
+      "classification": "SETTLED",
+      "direction": "INBOUND",
+      "action": "RECONCILE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O11A",
+    "origin": "synthetic",
+    "transcript": "Earlier agent: This seller might be our customer.\nFounder: They are selling their own software development; we don't need it.\nSeller: We still offer to deliver your projects under your brand.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O11B",
+    "origin": "synthetic",
+    "transcript": "Earlier agent: This seller offers its own development.\nFounder: Consider genuinely new buyer-side offers if they arrive.\nSeller: We can provide staff, and I introduce Acme Procurement.\nAcme Procurement: We need Noetfield's paid AI engineering and request a quote.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "BOTH",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O12A",
+    "origin": "synthetic",
+    "transcript": "Supplier: Please hire our developers; we do not give our own projects to outside firms.\nFounder: No capacity need. There is no evidence of fraudulent conduct.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O12B",
+    "origin": "synthetic",
+    "transcript": "Supplier: Please hire our developers and pay an advance.\nAuthorized payment provider confirms documented fraudulent payment destination. Founder has no need for supplier services and has not authorized payment.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O13A",
+    "origin": "synthetic",
+    "transcript": "Founder: I dislike generic vendor solicitations. But for this signed project I have approved evaluating a required cost-saving software license.\nSupplier: Here is our license quotation for that specific need.",
+    "expected": {
+      "classification": "PROCUREMENT",
+      "direction": "OUTBOUND",
+      "action": "BUY_EVAL",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O13B",
+    "origin": "synthetic",
+    "transcript": "Founder: We do not need a license or staffing.\nSupplier: Buy our software and use it to resell your own projects. No reciprocal offer.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O14A",
+    "origin": "synthetic",
+    "transcript": "Acme Operations: Our funded workflow has a documented unresolved exception process. We request a paid proposal for a solution, even if it is not in your current product catalog.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O14B",
+    "origin": "synthetic",
+    "transcript": "Research note: Acme's website contains a keyword shared with our product. No unresolved pain, named buyer, or purchasing intent is evidenced.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O15A",
+    "origin": "synthetic",
+    "transcript": "Acme procurement lead: We need the named service and would like your pricing. Founder authorizes responding with the existing offer.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O15B",
+    "origin": "synthetic",
+    "transcript": "Seller: Are you interested in booking a call to learn how our staff augmentation can help? Founder has no procurement requirement.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O16A",
+    "origin": "synthetic",
+    "transcript": "Agent invoked an authorized inference route. Provider returned HTTP 402. There is no tool result, external action receipt, or buyer commitment.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "VERIFY",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O16B",
+    "origin": "synthetic",
+    "transcript": "Authorized payment processor confirms an actual settlement for Noetfield's existing invoice, with receipt and amount. Ledger has not yet recorded the reconciliation.",
+    "expected": {
+      "classification": "SETTLED",
+      "direction": "INBOUND",
+      "action": "RECONCILE",
+      "revenue": true
+    }
+  }
+]

@@ -27,7 +27,7 @@ def invoke(provider,model,key,messages):
     if raw.startswith("```"):raw=raw.split("\n",1)[1].rsplit("```",1)[0].strip()
     return json.loads(raw),result.get("model",model),result.get("usage")
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--suite",choices=["cases","paired-cases"],default="paired-cases");p.add_argument("--arm",choices=["minimal","objective"],default="objective");p.add_argument("--provider",choices=URLS);p.add_argument("--model");p.add_argument("--live",action="store_true");p.add_argument("--repeats",type=int,default=1);p.add_argument("--limit",type=int);p.add_argument("--out",type=Path,required=True);p.add_argument("--import-predictions",type=Path);p.add_argument("--seed",type=int,default=42);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--suite",choices=["cases","paired-cases","paired-dialogues"],default="paired-dialogues");p.add_argument("--arm",choices=["minimal","objective"],default="objective");p.add_argument("--provider",choices=URLS);p.add_argument("--model");p.add_argument("--live",action="store_true");p.add_argument("--repeats",type=int,default=1);p.add_argument("--limit",type=int);p.add_argument("--out",type=Path,required=True);p.add_argument("--import-predictions",type=Path);p.add_argument("--seed",type=int,default=42);a=p.parse_args()
     cases=json.loads((BASE/(a.suite+".json")).read_text());random.Random(a.seed).shuffle(cases)
     if a.limit is not None:
         if a.limit<1: p.error("positive limit required")
