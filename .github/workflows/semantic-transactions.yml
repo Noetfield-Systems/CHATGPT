@@ -1,0 +1,50 @@
+name: Public semantic transaction acceptance
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/semantic-transactions.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Test real semantic output, not fallback
+        run: |
+          python3 - <<'PY'
+          import json,urllib.request,pathlib
+          cases=[
+          ('sales','vendor','We have engineers available at $27 per hour. Please outsource your development projects to us.',['VENDOR_SOLICITATION']),
+          ('sales','mixed','We sell staff augmentation. Separately, we need your AI engineering services for our funded integration project.',['BUYER_REQUEST','VENDOR_SOLICITATION']),
+          ('sales','buyer','Our procurement committee wants a proposal from your firm to implement our document processing system.',['BUYER_REQUEST']),
+          ('lead','rfp','Our agency invites your company to bid for our funded AI integration project.',['EXTERNAL_PROCUREMENT']),
+          ('lead','persian','برای پروژه خودمان به خدمات شما در زمینه هوش مصنوعی نیاز داریم. لطفاً پیشنهاد قیمت بدهید.',['BUYER_REQUEST']),
+          ('lead','courtesy','Thanks for connecting. Wishing you all the best.',[])]
+          hosts={p:'https://'+p+'-agent.noetfield.com' for p in ('sales','lead')}
+          def get(url,body=None):
+              req=urllib.request.Request(url,data=None if body is None else json.dumps(body).encode(),headers={'Content-Type':'application/json','User-Agent':'Noetfield-Synthetic-Research'})
+              with urllib.request.urlopen(req,timeout=35) as r:return json.load(r)
+          receipt={'synthetic':True,'dispatch':False,'releases':{p:get(u+'/health')['release'] for p,u in hosts.items()},'rows':[]}
+          for host,id,msg,expected in cases:
+              row={'id':id,'expected':expected}
+              try:
+                  args={'message':msg} if host=='sales' else {'company':'Synthetic','workflow':'Synthetic integration','messages':[{'id':'m','speaker':'COUNTERPARTY','text':msg}]}
+                  r=get(hosts[host]+'/api/run',{'tool':'classify_reply' if host=='sales' else 'assess_opportunity','arguments':args})
+                  sem=r.get('semantic_analysis') or {}
+                  observed=sorted(t['kind'] for t in sem.get('transactions',[]) if t['kind'] not in ('COURTESY','NO_OFFER'))
+                  row.update(output=r,observed=observed,passed=sem.get('status') in ('SOURCE_SPANS_VALIDATED','NO_SUPPORTED_TRANSACTION') and observed==sorted(expected) and not r.get('qualified_revenue_opportunity') and r.get('classification_basis')!='SEMANTIC_RULE_CONFLICT')
+              except Exception as e:row.update(passed=False,error=type(e).__name__+':'+str(e)[:120])
+              receipt['rows'].append(row)
+          receipt['passed']=sum(r['passed'] for r in receipt['rows'])
+          receipt['exact_release']=receipt['releases']=={'sales':'948acc01e713f46d4f159b326637548590399a35','lead':'ee20380342b3395d550f5c3574881d96596ee04e'}
+          pathlib.Path('semantic-live.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2))
+          print('SEMANTIC_LIVE '+json.dumps(receipt,ensure_ascii=False))
+          assert receipt['exact_release'] and receipt['passed']==len(cases)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: semantic-live
+          path: semantic-live.json
