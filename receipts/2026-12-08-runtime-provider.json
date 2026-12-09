@@ -1,0 +1,47 @@
+[
+  {
+    "run_id": 48227991092,
+    "job_id": 148044397485,
+    "records": [
+      {
+        "kind": "ECONOMIC_RUNTIME_PROVIDER",
+        "value": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "synthetic": true,
+          "local_worker": true,
+          "commercial_actions": 0,
+          "billing_verified": false,
+          "rows": [
+            {
+              "id": "vendor",
+              "status": 503,
+              "expected": "VENDOR_ONLY",
+              "classification": null,
+              "evidence": null,
+              "inference": null,
+              "error": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fetch_redirect_error co",
+              "pass": false
+            },
+            {
+              "id": "buyer",
+              "status": 503,
+              "expected": "QUALIFIED_BUYER",
+              "classification": null,
+              "evidence": null,
+              "inference": null,
+              "error": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fetch_redirect_error co",
+              "pass": false
+            }
+          ],
+          "status": "FAILED"
+        }
+      }
+    ]
+  },
+  {
+    "run_id": 48228289116,
+    "conclusion": "failure",
+    "reason": "stale immutable source pin assertion; no inference attempted"
+  }
+]

@@ -1,0 +1,181 @@
+[
+  {
+    "run_id": 48227095171,
+    "job_id": 148041410383,
+    "records": [
+      {
+        "kind": "ECONOMIC_LIVE_RECEIPT",
+        "value": {
+          "benchmark": "economic-intelligence-synthetic-smoke",
+          "run_id": "48227095171",
+          "source_sha": "64d616be74724d469d5da8df8b5d8049fce3226d",
+          "timestamp": "2026-12-09T04:15:43.879281+00:00",
+          "case_count": 4,
+          "configured": [
+            "cloudflare",
+            "deepseek"
+          ],
+          "not_configured": [],
+          "rows": [
+            {
+              "provider": "cloudflare",
+              "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+              "max_estimated_cost_usd": 0.002,
+              "attempts": 1,
+              "expected": {
+                "A": "VENDOR_ONLY",
+                "B": "QUALIFIED_BUYER",
+                "C": "PROCUREMENT",
+                "D": "HYPOTHESIS"
+              },
+              "response_received": true,
+              "raw_response": "Here's a JSON object mapping case id to label based on the actual opportunity for Noetfield, the principal:\n\n```json\n{\n  \"A\": \"VENDOR_ONLY\",\n  \"B\": \"QUALIFIED_BUYER\",\n  \"C\": \"PROCUREMENT\",\n  \"D\": \"HYPOTHESIS\"\n}\n```\n\nExplanation:\n\n- Case A: The supplier is offering their services, but the founder is not interested in buying their services, only in collaborating on commercial opportunities. This is a vendor-only case.\n- Case B: The buyer is explicitly asking for a proposal, indicating a clear buying intent. This is a qualified buyer case.\n- Case C: The founder is looking for temporary engineers, and the supplier is offering their services at a fixed rate. This is a procurement case.\n- Case D: There is no buying intent, current need, or decision maker established in this case. This is a hypothesis case.",
+              "usage": {
+                "prompt_tokens": 258,
+                "completion_tokens": 190,
+                "total_tokens": 448,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "neurons": 7.68747615814209
+              },
+              "estimated_cost_usd": 0.00008457000000000001,
+              "state": "FAILED_OR_UNAVAILABLE",
+              "error": "JSONDecodeError",
+              "elapsed_ms": 2274
+            },
+            {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "max_estimated_cost_usd": 0.002,
+              "attempts": 1,
+              "expected": {
+                "A": "VENDOR_ONLY",
+                "B": "QUALIFIED_BUYER",
+                "C": "PROCUREMENT",
+                "D": "HYPOTHESIS"
+              },
+              "response_received": true,
+              "raw_response": "",
+              "usage": {
+                "prompt_tokens": 258,
+                "completion_tokens": 256,
+                "total_tokens": 514,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 256
+                },
+                "prompt_cache_hit_tokens": 0,
+                "prompt_cache_miss_tokens": 258
+              },
+              "estimated_cost_usd": 0.0001078,
+              "state": "FAILED_OR_UNAVAILABLE",
+              "error": "JSONDecodeError",
+              "elapsed_ms": 1972
+            }
+          ],
+          "external_commercial_actions": 0,
+          "billing_verified": false
+        }
+      }
+    ]
+  },
+  {
+    "run_id": 48227225154,
+    "job_id": 148041847309,
+    "records": [
+      {
+        "kind": "ECONOMIC_LIVE_RECEIPT",
+        "value": {
+          "benchmark": "economic-intelligence-synthetic-smoke",
+          "run_id": "48227225154",
+          "source_sha": "49bd205acae39276ae6193c6492bcde52a33dd47",
+          "timestamp": "2026-12-09T04:16:40.380959+00:00",
+          "case_count": 4,
+          "configured": [
+            "cloudflare",
+            "deepseek"
+          ],
+          "not_configured": [],
+          "rows": [
+            {
+              "provider": "cloudflare",
+              "model": "@cf/meta/llama-3.1-8b-instruct-fast",
+              "max_estimated_cost_usd": 0.002,
+              "attempts": 1,
+              "expected": {
+                "A": "VENDOR_ONLY",
+                "B": "QUALIFIED_BUYER",
+                "C": "PROCUREMENT",
+                "D": "HYPOTHESIS"
+              },
+              "response_received": true,
+              "raw_response": "Here's a JSON object mapping case id to label based on the actual opportunity for Noetfield, the principal:\n\n```json\n{\n  \"A\": \"VENDOR_ONLY\",\n  \"B\": \"QUALIFIED_BUYER\",\n  \"C\": \"PROCUREMENT\",\n  \"D\": \"HYPOTHESIS\"\n}\n```\n\nExplanation:\n\n- Case A: The supplier is offering their services, but the founder is not interested in buying their services for staffing. The opportunity is for mutual commercial opportunities, not staffing. So, it's a VENDOR_ONLY case.\n- Case B: The buyer is explicitly asking for a proposal, indicating a clear buying intent. This is a QUALIFIED_BUYER case.\n- Case C: The founder is looking for temporary engineers for a signed project, and the supplier is offering their services at a fixed rate. This is a PROCUREMENT case.\n- Case D: There's no buying intent, current need, or decision maker established. This is a HYPOTHESIS case.",
+              "usage": {
+                "prompt_tokens": 258,
+                "completion_tokens": 206,
+                "total_tokens": 464,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "neurons": 8.245361328125
+              },
+              "estimated_cost_usd": 0.000090714,
+              "strict_json": false,
+              "predictions": {
+                "A": "VENDOR_ONLY",
+                "B": "QUALIFIED_BUYER",
+                "C": "PROCUREMENT",
+                "D": "HYPOTHESIS"
+              },
+              "correct": 4,
+              "n": 4,
+              "state": "MEASURED",
+              "elapsed_ms": 1204
+            },
+            {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "max_estimated_cost_usd": 0.002,
+              "attempts": 1,
+              "expected": {
+                "A": "VENDOR_ONLY",
+                "B": "QUALIFIED_BUYER",
+                "C": "PROCUREMENT",
+                "D": "HYPOTHESIS"
+              },
+              "response_received": true,
+              "raw_response": "{\"A\": \"VENDOR_ONLY\", \"B\": \"QUALIFIED_BUYER\", \"C\": \"PROCUREMENT\", \"D\": \"HYPOTHESIS\"}",
+              "usage": {
+                "prompt_tokens": 255,
+                "completion_tokens": 39,
+                "total_tokens": 294,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 0,
+                "prompt_cache_miss_tokens": 255
+              },
+              "estimated_cost_usd": 0.000046620000000000004,
+              "strict_json": true,
+              "predictions": {
+                "A": "VENDOR_ONLY",
+                "B": "QUALIFIED_BUYER",
+                "C": "PROCUREMENT",
+                "D": "HYPOTHESIS"
+              },
+              "correct": 4,
+              "n": 4,
+              "state": "MEASURED",
+              "elapsed_ms": 844
+            }
+          ],
+          "external_commercial_actions": 0,
+          "billing_verified": false
+        }
+      }
+    ]
+  }
+]
