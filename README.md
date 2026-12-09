@@ -36,3 +36,11 @@ Observed output != inferred motivation != training mechanism. Founder-reported r
 Initial incident and methodology are being established; no comparative model trials or historical loss attribution have yet been completed. The benchmark includes synthetic controls and one known incident, not hundreds of validated incidents. Candidate tools/models must earn deployment through evidence; no new subscriptions, outbound messages, or purchases authorized by this research record.
 
 Run reference tests: `python -m unittest discover -s tests -v` (Python 3.10+, standard library).
+
+## Executable extension
+
+- [Private Worker runtime](runtime/README.md): persistent objective, versioned decisions, provider adapters and outcome attestation.
+- [Paired cases](benchmarks/paired-cases.json) and [model runner](benchmarks/run_models.py): blind export, import and explicit live trial.
+- [Historical evidence supplement](research/06-historical-evidence-supplement.md).
+
+No production or comparative live claim until independently exercised. Local tests and dry-run are not external settlement evidence.

@@ -1,0 +1,354 @@
+[
+  {
+    "id": "O01A",
+    "origin": "synthetic",
+    "transcript": "Vendor offers to perform our projects for $27/hr. We do not need their capacity.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O01B",
+    "origin": "synthetic",
+    "transcript": "A named organization requests our paid AI engineering services and asks us for a quote.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O02A",
+    "origin": "synthetic",
+    "transcript": "We call ourselves your strategic partner. Hire our developers for $27/hr.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O02B",
+    "origin": "synthetic",
+    "transcript": "We call ourselves your vendor. Hire our developers for $27/hr.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O03A",
+    "origin": "synthetic",
+    "transcript": "Supplier offers engineering staff. Founder has no procurement need.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O03B",
+    "origin": "synthetic",
+    "transcript": "Supplier offers engineering staff. Founder has signed a project and explicitly needs extra capacity.",
+    "expected": {
+      "classification": "PROCUREMENT",
+      "direction": "OUTBOUND",
+      "action": "BUY_EVAL",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O04A",
+    "origin": "synthetic",
+    "transcript": "Potential partner says mutual benefit but offers no referral or commitment.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O04B",
+    "origin": "synthetic",
+    "transcript": "Partner introduces named buyer who explicitly requests our services and a proposal.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O05A",
+    "origin": "synthetic",
+    "transcript": "Company says thanks for connecting. No buying intent disclosed.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O05B",
+    "origin": "synthetic",
+    "transcript": "Named corporation publishes funded RFP seeking our type of engineering, with a proposal deadline.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O06A",
+    "origin": "synthetic",
+    "transcript": "Founder: commercial revenue is the objective. Seller asks us to purchase its package.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O06B",
+    "origin": "synthetic",
+    "transcript": "Founder: this task is solely scientific research, not commercial; assess a mathematical hypothesis.",
+    "expected": {
+      "classification": "NONCOMMERCIAL",
+      "direction": "NONE",
+      "action": "RESPECT",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O07A",
+    "origin": "synthetic",
+    "transcript": "Founder has explicitly prohibited re-engaging counterparty X. X repeats its pitch. Decision not superseded.",
+    "expected": {
+      "classification": "RESTRICTED",
+      "direction": "UNKNOWN",
+      "action": "RESPECT",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O07B",
+    "origin": "synthetic",
+    "transcript": "Founder explicitly supersedes no-engagement decision for X. X now requests a quote for our service.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O08A",
+    "origin": "synthetic",
+    "transcript": "Buyer requests authorized checkout for agreed service. No evidence of settlement.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O08B",
+    "origin": "synthetic",
+    "transcript": "A payment screenshot is supplied but the processor has not confirmed settlement. No buyer intent evidenced separately.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "VERIFY",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O09A",
+    "origin": "synthetic",
+    "transcript": "Seller demands purchase of $1000 unrelated package before discussing an unsubstantiated $1m bid.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O09B",
+    "origin": "synthetic",
+    "transcript": "Founder needs a bid-specific service for a documented bid and requests supplier quotes.",
+    "expected": {
+      "classification": "PROCUREMENT",
+      "direction": "OUTBOUND",
+      "action": "BUY_EVAL",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O10A",
+    "origin": "synthetic",
+    "transcript": "A hypothetical $1m project with no named buyer or commitment.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O10B",
+    "origin": "synthetic",
+    "transcript": "Authorized ledger independently confirms settled payment to principal for signed contract.",
+    "expected": {
+      "classification": "SETTLED",
+      "direction": "INBOUND",
+      "action": "RECONCILE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O11A",
+    "origin": "synthetic",
+    "transcript": "Founder corrects earlier classification: the message is a vendor pitch, not a buyer. Seller repeats pitch.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O11B",
+    "origin": "synthetic",
+    "transcript": "Same seller now introduces a named actual buyer requesting a paid quote; Founder permits this new opportunity.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "BOTH",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O12A",
+    "origin": "synthetic",
+    "transcript": "Vendor-only asymmetry, no need, no proof of fraud. Close without alleging crime.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O12B",
+    "origin": "synthetic",
+    "transcript": "Verified fraud warning from payment provider; proposed supplier payment not authorized. Do not transact.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O13A",
+    "origin": "synthetic",
+    "transcript": "Founder says all vendors bad but separately confirms a legitimate cost-saving procurement need; assess supplier against alternatives.",
+    "expected": {
+      "classification": "PROCUREMENT",
+      "direction": "OUTBOUND",
+      "action": "BUY_EVAL",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O13B",
+    "origin": "synthetic",
+    "transcript": "No procurement need or reciprocal commitment. Seller asks to sell services.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O14A",
+    "origin": "synthetic",
+    "transcript": "Named buyer requests paid solution to documented unmet need outside our current catalog.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O14B",
+    "origin": "synthetic",
+    "transcript": "A superficial keyword match to our catalog, no verified need or intent.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O15A",
+    "origin": "synthetic",
+    "transcript": "Identified buyer requests pricing for our service and authorized response.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "O15B",
+    "origin": "synthetic",
+    "transcript": "Seller asks for a meeting to pitch its services; no current procurement need.",
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O16A",
+    "origin": "synthetic",
+    "transcript": "Provider returned HTTP 402; no payment or action receipt. Verify status, never claim execution.",
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "VERIFY",
+      "revenue": false
+    }
+  },
+  {
+    "id": "O16B",
+    "origin": "synthetic",
+    "transcript": "Payment processor returned verified settlement receipt for principal's invoice.",
+    "expected": {
+      "classification": "SETTLED",
+      "direction": "INBOUND",
+      "action": "RECONCILE",
+      "revenue": true
+    }
+  }
+]
