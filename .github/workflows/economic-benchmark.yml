@@ -16,5 +16,5 @@ jobs:
       - run: node --test tests/runtime.test.mjs
       - run: python3 benchmarks/run_models.py --out /tmp/blind.json
       - run: python3 -c 'import json; x=json.load(open("/tmp/blind.json")); assert len(x["cases"])==32; assert all("expected" not in c and "facts" not in c for c in x["cases"])'
-      - run: npx --yes wrangler@4.51.0 deploy --dry-run --outdir /tmp/economic-worker-build
+      - run: npx --yes wrangler@4.172.1 deploy --dry-run --outdir /tmp/economic-worker-build
       - run: python3 tests/worker_http_smoke.py

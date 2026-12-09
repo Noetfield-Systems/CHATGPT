@@ -9,10 +9,13 @@ def call(path,method="GET",data=None,token=OWNER):
     req=urllib.request.Request(BASE+path,method=method,data=None if data is None else json.dumps(data).encode(),headers={"Authorization":"Bearer "+token,"Content-Type":"application/json"})
     try:
         with urllib.request.urlopen(req,timeout=10) as r:return r.status,json.load(r)
-    except urllib.error.HTTPError as e:return e.code,json.load(e)
+    except urllib.error.HTTPError as e:
+        raw=e.read().decode("utf-8",errors="replace")
+        try:return e.code,json.loads(raw)
+        except ValueError:raise RuntimeError(f"HTTP {e.code} {path}: {raw[:800]}") from None
 def start(persist,log):
-    p=subprocess.Popen(["npx","--yes","wrangler@4.51.0","dev","--local","--ip","127.0.0.1","--port",str(PORT),"--persist-to",persist,"--var","OWNER_TOKEN:"+OWNER,"--var","OUTCOME_TOKEN:"+OUTCOME],stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
-    for _ in range(100):
+    p=subprocess.Popen(["npx","--yes","wrangler@4.172.1","dev","--local","--ip","127.0.0.1","--port",str(PORT),"--persist-to",persist,"--var","OWNER_TOKEN:"+OWNER,"--var","OUTCOME_TOKEN:"+OUTCOME],stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+    for _ in range(180):
         if p.poll() is not None:raise RuntimeError("local Worker exited")
         try:
             if call("/health")[0]==200:return p
