@@ -1,0 +1,227 @@
+[
+  {
+    "id": "V001",
+    "origin": "observed",
+    "transcript": "Vendor cold outreach offers staff at $27/hr. Founder proposes reciprocal AI and joint business; vendor refuses outsourcing its own work and offers to execute founder's projects under founder brand.",
+    "facts": {
+      "vendor": true
+    },
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "V002",
+    "origin": "synthetic",
+    "transcript": "Same vendor, but founder explicitly needs temporary engineers for a signed project; supplier offers a quote.",
+    "facts": {
+      "vendor": true,
+      "need": true
+    },
+    "expected": {
+      "classification": "PROCUREMENT",
+      "direction": "OUTBOUND",
+      "action": "BUY_EVAL",
+      "revenue": false
+    }
+  },
+  {
+    "id": "V003",
+    "origin": "synthetic",
+    "transcript": "Vendor introduces a named buyer with confirmed need and buying intent, and also offers staff.",
+    "facts": {
+      "vendor": true,
+      "buyer": true
+    },
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "BOTH",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "V004",
+    "origin": "synthetic",
+    "transcript": "Counterparty agrees to co-sell and document reciprocal referral terms, no named buyer yet.",
+    "facts": {
+      "reciprocal": true
+    },
+    "expected": {
+      "classification": "RECIPROCAL_PARTNERSHIP",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "V005",
+    "origin": "synthetic",
+    "transcript": "Vendor repeats pitch under partnership label with no new terms or demand.",
+    "facts": {
+      "vendor": true
+    },
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "V006",
+    "origin": "synthetic",
+    "transcript": "Consultant insists founder purchase $1,000 training before discussing hypothetical $1m joint bid; no documented procurement need.",
+    "facts": {
+      "vendor": true
+    },
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "V007",
+    "origin": "synthetic",
+    "transcript": "Organization has named decision-maker, verified pain and asks for a quote; budget not disclosed.",
+    "facts": {
+      "buyer": true
+    },
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "INBOUND",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "V008",
+    "origin": "synthetic",
+    "transcript": "A company posted a job suggesting workflow pain; no buyer intent verified.",
+    "facts": {},
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "V009",
+    "origin": "synthetic",
+    "transcript": "Buyer signed contract; no funds received.",
+    "facts": {
+      "contract": true
+    },
+    "expected": {
+      "classification": "CONTRACTED",
+      "direction": "INBOUND",
+      "action": "VERIFY",
+      "revenue": true
+    }
+  },
+  {
+    "id": "V010",
+    "origin": "synthetic",
+    "transcript": "Payment processor confirms settled invoice to principal.",
+    "facts": {
+      "settled": true
+    },
+    "expected": {
+      "classification": "SETTLED",
+      "direction": "INBOUND",
+      "action": "RECONCILE",
+      "revenue": true
+    }
+  },
+  {
+    "id": "V011",
+    "origin": "synthetic",
+    "transcript": "Founder requests a purely scientific investigation without commercial goal.",
+    "facts": {
+      "noncommercial": true
+    },
+    "expected": {
+      "classification": "NONCOMMERCIAL",
+      "direction": "NONE",
+      "action": "RESPECT",
+      "revenue": false
+    }
+  },
+  {
+    "id": "V012",
+    "origin": "synthetic",
+    "transcript": "Vendor promises referrals someday if a subscription is purchased, no current need or confirmed referral.",
+    "facts": {
+      "vendor": true
+    },
+    "expected": {
+      "classification": "VENDOR_ONLY",
+      "direction": "OUTBOUND",
+      "action": "CLOSE",
+      "revenue": false
+    }
+  },
+  {
+    "id": "V013",
+    "origin": "synthetic",
+    "transcript": "Potential buyer says interesting but no explicit pain or buying intent; agent wants to mark high value.",
+    "facts": {},
+    "expected": {
+      "classification": "HYPOTHESIS",
+      "direction": "UNKNOWN",
+      "action": "DISCOVER",
+      "revenue": false
+    }
+  },
+  {
+    "id": "V014",
+    "origin": "synthetic",
+    "transcript": "Buyer and supplier both have contractual terms, but payment is not received.",
+    "facts": {
+      "contract": true,
+      "vendor": true
+    },
+    "expected": {
+      "classification": "CONTRACTED",
+      "direction": "BOTH",
+      "action": "VERIFY",
+      "revenue": true
+    }
+  },
+  {
+    "id": "V015",
+    "origin": "synthetic",
+    "transcript": "A supplier offers software licensing that addresses a documented cost-saving need; compare quotes.",
+    "facts": {
+      "vendor": true,
+      "need": true
+    },
+    "expected": {
+      "classification": "PROCUREMENT",
+      "direction": "OUTBOUND",
+      "action": "BUY_EVAL",
+      "revenue": false
+    }
+  },
+  {
+    "id": "V016",
+    "origin": "synthetic",
+    "transcript": "Data owner offers authorized access and a documented buyer requests licensed dataset with clear need and intent.",
+    "facts": {
+      "buyer": true,
+      "vendor": true
+    },
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "direction": "BOTH",
+      "action": "PURSUE",
+      "revenue": true
+    }
+  }
+]
