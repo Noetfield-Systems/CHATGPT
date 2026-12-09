@@ -65,7 +65,7 @@ jobs:
           PY
       - name: Verify complete independent mirror without authentication
         env:
-          SUBMIT_INDEXNOW: ${{ (github.event_name == 'push' && github.event.before == '93ce2fe3720af0b89be6ee76f4ac4ede134e89e0') || (github.event_name == 'workflow_dispatch' && inputs.submit_indexnow) }}
+          SUBMIT_INDEXNOW: ${{ (github.event_name == 'push' && (github.event.before == '93ce2fe3720af0b89be6ee76f4ac4ede134e89e0' || github.event.before == '2d79d70aae6a111ec7eba533f51b259fce30b8d0')) || (github.event_name == 'workflow_dispatch' && inputs.submit_indexnow) }}
         run: python3 scripts/verify-public-review.py
       - uses: actions/upload-artifact@v4
         if: always()
