@@ -26,7 +26,13 @@ jobs:
           def get(url,body=None):
               req=urllib.request.Request(url,data=None if body is None else json.dumps(body).encode(),headers={'Content-Type':'application/json','User-Agent':'Noetfield-Synthetic-Research'})
               with urllib.request.urlopen(req,timeout=35) as r:return json.load(r)
-          receipt={'synthetic':True,'dispatch':False,'releases':{p:get(u+'/health')['release'] for p,u in hosts.items()},'rows':[]}
+          import time
+          expected={'sales':'284ef1d72108ab12f3ce50662c5d81162b3f1a6e','lead':'f814f96695254f31227015bc8ed64291cf30d03d'}
+          for _ in range(12):
+              releases={p:get(u+'/health')['release'] for p,u in hosts.items()}
+              if releases==expected:break
+              time.sleep(5)
+          receipt={'synthetic':True,'dispatch':False,'releases':releases,'rows':[]}
           for host,id,msg,expected in cases:
               row={'id':id,'expected':expected}
               try:
@@ -38,7 +44,7 @@ jobs:
               except Exception as e:row.update(passed=False,error=type(e).__name__+':'+str(e)[:120])
               receipt['rows'].append(row)
           receipt['passed']=sum(r['passed'] for r in receipt['rows'])
-          receipt['exact_release']=receipt['releases']=={'sales':'aa132d56d2232243c029629adfd8ba7c7ea13110','lead':'322ee60955b0739c422b5fd4043cebbd05614a45'}
+          receipt['exact_release']=receipt['releases']=={'sales':'284ef1d72108ab12f3ce50662c5d81162b3f1a6e','lead':'f814f96695254f31227015bc8ed64291cf30d03d'}
           pathlib.Path('semantic-live.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2))
           print('SEMANTIC_LIVE '+json.dumps(receipt,ensure_ascii=False))
           assert receipt['exact_release'] and receipt['passed']==len(cases)
