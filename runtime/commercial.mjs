@@ -1,6 +1,6 @@
 // Shared transaction interpretation v1; public preview is advisory, not an authority or outcome ledger.
 export const VERSION='commercial.transaction.v1';
-export const MODEL='@cf/meta/llama-3.1-8b-instruct-fp8';
+export const MODEL='@cf/meta/llama-3.1-8b-instruct-fast';
 const kinds=new Set(['BUYER_REQUEST','VENDOR_SOLICITATION','CHANNEL_OFFER','EXTERNAL_PROCUREMENT','INTERNAL_PROCUREMENT','ECONOMIC_ASSET','EVIDENCED_PAIN','COURTESY','NO_OFFER']);
 const routes={BUYER_REQUEST:['INBOUND_POSSIBLE','RESPOND_AND_QUALIFY','DEMAND'],VENDOR_SOLICITATION:['OUTBOUND_IF_PURCHASED','CLOSE_UNLESS_NEEDED','PROCUREMENT'],CHANNEL_OFFER:['CONDITIONAL_UNKNOWN','VERIFY_CHANNEL_TERMS','CHANNEL'],EXTERNAL_PROCUREMENT:['INBOUND_POSSIBLE','ASSESS_AND_PURSUE_SOLICITATION','DEMAND'],INTERNAL_PROCUREMENT:['OUTBOUND_IF_PURCHASED','COMPARE_PROCUREMENT','PROCUREMENT'],ECONOMIC_ASSET:['UNKNOWN','VALIDATE_NET_VALUE','ASSET'],EVIDENCED_PAIN:['UNKNOWN','FIND_PAYER_AND_DEMAND','DISCOVERY'],COURTESY:['UNKNOWN','NO_COMMERCIAL_FOLLOWUP','NONE'],NO_OFFER:['UNKNOWN','NO_COMMERCIAL_FOLLOWUP','NONE']};
 function input(messages){
@@ -8,7 +8,7 @@ function input(messages){
  let total=0;const ids=new Set();
  return messages.map(m=>{if(!m||typeof m.id!=='string'||!m.id||m.id.length>100||ids.has(m.id)||!['COUNTERPARTY','PRINCIPAL','OTHER'].includes(m.speaker)||typeof m.text!=='string'||!m.text.trim()||m.text.length>4000)throw Error('Invalid attributed message');ids.add(m.id);total+=m.text.length;if(total>8000)throw Error('Dialogue too large');return {id:m.id,speaker:m.speaker,text:m.text}});
 }
-function unpack(raw){const x=raw?.response??raw?.result?.response??raw;if(typeof x==='string'){try{return JSON.parse(x)}catch{return null}}return x}
+function unpack(raw){const x=raw?.response??raw?.choices?.[0]?.message?.content??raw?.result?.response??raw?.result?.choices?.[0]?.message?.content??raw;if(typeof x==='string'){if(x.length>16000)return null;try{return JSON.parse(x)}catch{const blocks=[...x.matchAll(/\x60\x60\x60(?:json)?\s*([\s\S]*?)\s*\x60\x60\x60/gi)];if(blocks.length!==1)return null;try{return JSON.parse(blocks[0][1])}catch{return null}}}return x}
 export function validate(messages,raw){
  const src=new Map(input(messages).map(m=>[m.id,m]));
  if(!Array.isArray(raw?.transactions)||raw.transactions.length>8)throw Error('Invalid model transactions');
@@ -29,11 +29,14 @@ const system='You interpret proposed commercial transactions from the perspectiv
 export async function analyzeCommercial(messages,infer){
  const source=input(messages),base={schema:VERSION,model:MODEL,transactions:[],qualified_revenue_opportunity:false,actual_cash:null,dispatch_authorized:false};
  if(typeof infer!=='function')return {...base,status:'MODEL_UNAVAILABLE'};
+ let raw;try{
+  raw=await infer(MODEL,{messages:[{role:'system',content:system},{role:'user',content:JSON.stringify({principal:'the client principal',messages:source})}],temperature:0.1,max_tokens:1200});
+ }catch{return {...base,status:'MODEL_UNAVAILABLE_OR_INVALID',failure_kind:'INFERENCE_FAILED'}};
+ const parsed=unpack(raw);if(!Array.isArray(parsed?.transactions))return {...base,status:'MODEL_UNAVAILABLE_OR_INVALID',failure_kind:'OUTPUT_SHAPE_INVALID'};
  try{
-  const raw=await infer(MODEL,{messages:[{role:'system',content:system},{role:'user',content:JSON.stringify({principal:'the client principal',messages:source})}],temperature:0,max_tokens:900,response_format:{type:'json_object'}});
-  const transactions=validate(source,unpack(raw));
+  const transactions=validate(source,parsed);
   return {...base,status:transactions.length?'SOURCE_SPANS_VALIDATED':'NO_SUPPORTED_TRANSACTION',transactions,verification:'MODEL_INTERPRETATION_NOT_INDEPENDENTLY_VERIFIED'};
- }catch{return {...base,status:'MODEL_UNAVAILABLE_OR_INVALID'}};
+ }catch{return {...base,status:'MODEL_UNAVAILABLE_OR_INVALID',failure_kind:'EVIDENCE_VALIDATION_FAILED'}};
 }
 export function summarizeCommercial(a){
  const k=new Set(a.transactions.map(t=>t.kind));
