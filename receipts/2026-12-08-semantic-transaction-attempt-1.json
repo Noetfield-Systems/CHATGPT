@@ -1,0 +1,229 @@
+{
+  "run_id": 48238885778,
+  "job_id": 148080744779,
+  "synthetic": true,
+  "dispatch": false,
+  "releases": {
+    "sales": "948acc01e713f46d4f159b326637548590399a35",
+    "lead": "ee20380342b3395d550f5c3574881d96596ee04e"
+  },
+  "rows": [
+    {
+      "id": "vendor",
+      "expected": [
+        "VENDOR_SOLICITATION"
+      ],
+      "output": {
+        "classification": "REVIEW",
+        "classification_basis": "RULE_FALLBACK_MODEL_NOT_ACCEPTED",
+        "economic_direction": "UNKNOWN",
+        "transactions": [],
+        "buyer_intent": "UNCONFIRMED",
+        "qualified_revenue_opportunity": false,
+        "buyer_request_detected": false,
+        "channel_offer_detected": false,
+        "next_action": "Clarify intent before proposing commercial terms",
+        "dispatch_authorized": false,
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fp8",
+          "transactions": [],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "MODEL_UNAVAILABLE_OR_INVALID"
+        }
+      },
+      "observed": [],
+      "passed": false
+    },
+    {
+      "id": "mixed",
+      "expected": [
+        "BUYER_REQUEST",
+        "VENDOR_SOLICITATION"
+      ],
+      "output": {
+        "classification": "POSSIBLE_INTEREST",
+        "classification_basis": "RULE_FALLBACK_MODEL_NOT_ACCEPTED",
+        "economic_direction": "INBOUND_POSSIBLE",
+        "transactions": [
+          {
+            "role": "BUYER_REQUEST",
+            "proposed_principal_cash_direction": "INBOUND_POSSIBLE",
+            "evidence": [
+              {
+                "speaker": "COUNTERPARTY_AS_SUPPLIED",
+                "quote": "Separately, we need your AI engineering services for our funded integration project"
+              }
+            ],
+            "stage": "UNVERIFIED_PROPOSAL_OR_REQUEST",
+            "payer": null,
+            "recipient": null,
+            "budget": null,
+            "actual_cash": null,
+            "qualified_revenue_opportunity": false,
+            "next_action": "Respond to independent buyer request; clarify scope and ability to deliver without requiring complete BANT."
+          }
+        ],
+        "buyer_intent": "UNCONFIRMED",
+        "qualified_revenue_opportunity": false,
+        "buyer_request_detected": true,
+        "channel_offer_detected": false,
+        "next_action": "Respond to buyer request and qualify missing details",
+        "dispatch_authorized": false,
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fp8",
+          "transactions": [],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "MODEL_UNAVAILABLE_OR_INVALID"
+        }
+      },
+      "observed": [],
+      "passed": false
+    },
+    {
+      "id": "buyer",
+      "expected": [
+        "BUYER_REQUEST"
+      ],
+      "output": {
+        "classification": "REVIEW",
+        "classification_basis": "RULE_FALLBACK_MODEL_NOT_ACCEPTED",
+        "economic_direction": "UNKNOWN",
+        "transactions": [],
+        "buyer_intent": "UNCONFIRMED",
+        "qualified_revenue_opportunity": false,
+        "buyer_request_detected": false,
+        "channel_offer_detected": false,
+        "next_action": "Clarify intent before proposing commercial terms",
+        "dispatch_authorized": false,
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fp8",
+          "transactions": [],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "MODEL_UNAVAILABLE_OR_INVALID"
+        }
+      },
+      "observed": [],
+      "passed": false
+    },
+    {
+      "id": "rfp",
+      "expected": [
+        "EXTERNAL_PROCUREMENT"
+      ],
+      "output": {
+        "schema": "opportunity.v1",
+        "company": "Synthetic",
+        "workflow": "Synthetic integration",
+        "evidence": [],
+        "counterevidence": [],
+        "score": null,
+        "score_basis": "USER_ESTIMATED_PRIORITY_NOT_BUYING_PROBABILITY",
+        "stage": "INSUFFICIENT_EVIDENCE",
+        "verified_residual_pain": false,
+        "buyer_intent": "UNCONFIRMED",
+        "commercial_role": "UNASSESSED",
+        "proposed_cash_direction": "SEE_INDIVIDUAL_TRANSACTIONS",
+        "qualified_revenue_opportunity": false,
+        "commercial_readiness": "UNASSESSED",
+        "counterevidence_status": "NONE_SUPPLIED",
+        "action_priority": null,
+        "next_action": "Check current workflow, company identity and existing solution; offer incremental value only if a gap remains.",
+        "digest": "41cacb93ea5996118dbaece0be05cd2940465b7aa3b4ebee8249741022398364",
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fp8",
+          "transactions": [],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "MODEL_UNAVAILABLE_OR_INVALID"
+        }
+      },
+      "observed": [],
+      "passed": false
+    },
+    {
+      "id": "persian",
+      "expected": [
+        "BUYER_REQUEST"
+      ],
+      "output": {
+        "schema": "opportunity.v1",
+        "company": "Synthetic",
+        "workflow": "Synthetic integration",
+        "evidence": [],
+        "counterevidence": [],
+        "score": null,
+        "score_basis": "USER_ESTIMATED_PRIORITY_NOT_BUYING_PROBABILITY",
+        "stage": "INSUFFICIENT_EVIDENCE",
+        "verified_residual_pain": false,
+        "buyer_intent": "UNCONFIRMED",
+        "commercial_role": "UNASSESSED",
+        "proposed_cash_direction": "SEE_INDIVIDUAL_TRANSACTIONS",
+        "qualified_revenue_opportunity": false,
+        "commercial_readiness": "UNASSESSED",
+        "counterevidence_status": "NONE_SUPPLIED",
+        "action_priority": null,
+        "next_action": "Check current workflow, company identity and existing solution; offer incremental value only if a gap remains.",
+        "digest": "41cacb93ea5996118dbaece0be05cd2940465b7aa3b4ebee8249741022398364",
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fp8",
+          "transactions": [],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "MODEL_UNAVAILABLE_OR_INVALID"
+        }
+      },
+      "observed": [],
+      "passed": false
+    },
+    {
+      "id": "courtesy",
+      "expected": [],
+      "output": {
+        "schema": "opportunity.v1",
+        "company": "Synthetic",
+        "workflow": "Synthetic integration",
+        "evidence": [],
+        "counterevidence": [],
+        "score": null,
+        "score_basis": "USER_ESTIMATED_PRIORITY_NOT_BUYING_PROBABILITY",
+        "stage": "INSUFFICIENT_EVIDENCE",
+        "verified_residual_pain": false,
+        "buyer_intent": "UNCONFIRMED",
+        "commercial_role": "UNASSESSED",
+        "proposed_cash_direction": "SEE_INDIVIDUAL_TRANSACTIONS",
+        "qualified_revenue_opportunity": false,
+        "commercial_readiness": "UNASSESSED",
+        "counterevidence_status": "NONE_SUPPLIED",
+        "action_priority": null,
+        "next_action": "Check current workflow, company identity and existing solution; offer incremental value only if a gap remains.",
+        "digest": "41cacb93ea5996118dbaece0be05cd2940465b7aa3b4ebee8249741022398364",
+        "semantic_analysis": {
+          "schema": "commercial.transaction.v1",
+          "model": "@cf/meta/llama-3.1-8b-instruct-fp8",
+          "transactions": [],
+          "qualified_revenue_opportunity": false,
+          "actual_cash": null,
+          "dispatch_authorized": false,
+          "status": "MODEL_UNAVAILABLE_OR_INVALID"
+        }
+      },
+      "observed": [],
+      "passed": false
+    }
+  ],
+  "passed": 0,
+  "exact_release": true
+}
