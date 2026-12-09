@@ -1,0 +1,12 @@
+// Verbatim excerpt from public-facing Sales Agent release 9a68bede950018382ea9a2c5ce125073b0da8648.
+// Research reference only; the original helper text() is defined below for reproduction.
+const text=(v,n=300)=>typeof v==='string'?v.trim().slice(0,n):'';
+// Conservative directional signals. A buyer request and a vendor pitch may coexist.
+export function reply({message}){
+ const m=text(message,4000);if(!m)throw Error('Reply required');
+ const vendor=/\b(?:we (?:also )?(?:offer|provide|specialize in|can provide) (?:[^.!?\n]{0,100})(?:staff augmentation|developers|development services|team augmentation|white[- ]label|outsourcing)|(?:hire|rent|engage) our (?:developers|team)|if you have any (?:projects|work requirements)|we (?:can|would be happy to) (?:execute|deliver|develop|collaborate on) your projects)\b/i.test(m);
+ const buyer=/\b(?:we (?:need|want|are looking for|would like to buy|would like to purchase) your (?:[^.!?\n]{1,100})|(?:send|provide|share) (?:us )?(?:a |your )?(?:fixed[- ]price )?(?:quote|proposal|pricing) (?:for|on) (?:your|our)|(?:can|could) you (?:deliver|build|implement|develop|provide) (?:this|our|a |an |the ))\b/i.test(m);
+ const type=/\b(unsubscribe|stop emailing|remove me|do not contact)\b/i.test(m)?'OPT_OUT':/\b(not interested|no thanks)\b/i.test(m)?'NEGATIVE':/\b(out of office|automatic reply)\b/i.test(m)?'AUTOMATED':vendor&&buyer?'MIXED_COMMERCIAL_REVIEW':vendor?'VENDOR_SOLICITATION':buyer?'POSSIBLE_INTEREST':/\?/.test(m)?'QUESTION':/\b(interested|book a call|schedule a call)\b/i.test(m)?'POSSIBLE_INTEREST':'REVIEW';
+ const direction=['OPT_OUT','NEGATIVE','AUTOMATED'].includes(type)?'UNKNOWN':vendor&&buyer?'BOTH_POSSIBLE':vendor?'OUTBOUND_IF_PURCHASED':buyer?'INBOUND_POSSIBLE':'UNKNOWN';
+ return {classification:type,classification_basis:'RULE_BASED_REQUIRES_CONTEXT',economic_direction:direction,buyer_intent:'UNCONFIRMED',qualified_revenue_opportunity:false,next_action:type==='OPT_OUT'?'Suppress further communication':type==='NEGATIVE'?'Close without follow-up':type==='AUTOMATED'?'Do not count as human response':type==='VENDOR_SOLICITATION'?'Do not create revenue opportunity; close unless a principal-side procurement need or new reciprocal offer is evidenced':type==='MIXED_COMMERCIAL_REVIEW'?'Separate buyer request from supplier pitch; pursue only evidence-supported buyer opportunity':'Review context and prepare relevant response',dispatch_authorized:false};
+}

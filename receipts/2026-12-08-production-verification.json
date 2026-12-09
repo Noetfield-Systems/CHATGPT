@@ -1,0 +1,135 @@
+{
+  "provenance": "Selected structured log records from original authenticated release runs. These are exported evidence, not independently authenticated GitHub attestations; unrelated logs excluded.",
+  "records": [
+    {
+      "run": 48227095303,
+      "job": 148041411039,
+      "kind": "lead-production",
+      "records": [
+        {
+          "kind": "LIVE_PRODUCT_ACCEPTANCE",
+          "value": {
+            "product": "lead-agent",
+            "origin": "https://lead-agent.noetfield.com",
+            "release": "9f95183f974fc8148f0e33b72cf0b4077728f5a5",
+            "status": "LIVE_VERIFIED",
+            "checks": {
+              "exercised_tools": [
+                "assess_opportunity",
+                "company_intelligence_scanner",
+                "discover_companies",
+                "discover_demand",
+                "discover_economic_signals",
+                "discover_opportunities",
+                "discover_repository_signals",
+                "discover_stuck_signals",
+                "hiring_intelligence",
+                "rank_opportunities",
+                "research_company",
+                "resolve_business_identity",
+                "understand_company"
+              ],
+              "missing_tools": [],
+              "operation_failures": [],
+              "health": true,
+              "static_assets": true
+            },
+            "synthetic": true
+          }
+        },
+        {
+          "kind": "COMMERCIAL_ROUTED_BROWSER_PASS",
+          "value": {
+            "product": "lead-agent",
+            "release": "9f95183f974fc8148f0e33b72cf0b4077728f5a5",
+            "route_viewports": 15,
+            "live_read_only_operation": true,
+            "external_dispatch": false
+          }
+        }
+      ]
+    },
+    {
+      "run": 48227095303,
+      "job": 148041411392,
+      "kind": "sales-production",
+      "records": [
+        {
+          "kind": "LIVE_PRODUCT_ACCEPTANCE",
+          "value": {
+            "product": "sales-agent",
+            "origin": "https://sales-agent.noetfield.com",
+            "release": "9a68bede950018382ea9a2c5ce125073b0da8648",
+            "status": "LIVE_VERIFIED",
+            "checks": {
+              "exercised_tools": [
+                "classify_reply",
+                "prepare_inquiry_reply",
+                "prepare_proposal",
+                "recommend_from_signal",
+                "recommend_offer",
+                "record_transition"
+              ],
+              "missing_tools": [],
+              "operation_failures": [],
+              "health": true,
+              "static_assets": true
+            },
+            "synthetic": true
+          }
+        },
+        {
+          "kind": "COMMERCIAL_ROUTED_BROWSER_PASS",
+          "value": {
+            "product": "sales-agent",
+            "release": "9a68bede950018382ea9a2c5ce125073b0da8648",
+            "route_viewports": 15,
+            "live_read_only_operation": true,
+            "external_dispatch": false
+          }
+        }
+      ]
+    },
+    {
+      "run": 48227225154,
+      "job": 148041846974,
+      "kind": "sales-regression",
+      "records": [
+        {
+          "kind": "LIVE_ECONOMIC_REGRESSION",
+          "value": {
+            "release": "9a68bede950018382ea9a2c5ce125073b0da8648",
+            "vendor": {
+              "classification": "VENDOR_SOLICITATION",
+              "classification_basis": "RULE_BASED_REQUIRES_CONTEXT",
+              "economic_direction": "OUTBOUND_IF_PURCHASED",
+              "buyer_intent": "UNCONFIRMED",
+              "qualified_revenue_opportunity": false,
+              "next_action": "Do not create revenue opportunity; close unless a principal-side procurement need or new reciprocal offer is evidenced",
+              "dispatch_authorized": false
+            },
+            "buyer": {
+              "classification": "POSSIBLE_INTEREST",
+              "classification_basis": "RULE_BASED_REQUIRES_CONTEXT",
+              "economic_direction": "INBOUND_POSSIBLE",
+              "buyer_intent": "UNCONFIRMED",
+              "qualified_revenue_opportunity": false,
+              "next_action": "Review context and prepare relevant response",
+              "dispatch_authorized": false
+            },
+            "vendor_draft": {
+              "schema": "sales.inquiry-reply.v1",
+              "reference": "synthetic-vendor-test",
+              "classification": "VENDOR_SOLICITATION",
+              "draft": null,
+              "dispatch_authorized": false,
+              "verification": "CALLER_SUPPLIED_INQUIRY"
+            },
+            "synthetic": true,
+            "external_dispatch": false
+          }
+        }
+      ]
+    }
+  ]
+}
