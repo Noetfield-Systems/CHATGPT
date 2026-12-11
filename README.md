@@ -19,6 +19,7 @@ This repository documents observed failures of ChatGPT in Noetfield's commercial
 - [INC-2026-12-08-001: Vendor-as-partner misclassification](incidents/INC-2026-12-08-001.md)
 - [INC-2026-12-09-001: Founder-boundary overreach in investor-adjacent communication](incidents/INC-2026-12-09-001.md)
 - [INC-2026-12-10-001: Evidence-gating and unauthorized constraint substitution in Founder fundraising advice](incidents/INC-2026-12-10-001.md)
+- [Founder Agent Execution Behavior v1.0 — canonical operating policy projection](policies/FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json)
 - [Founder thesis and causal hypotheses](research/founder-thesis.md)
 - [Economic decision architecture and formal objective](research/economic-intelligence.md)
 - [Market and model landscape](research/market-landscape.md)
@@ -67,3 +68,8 @@ Run reference tests: `python -m unittest discover -s tests -v` (Python 3.10+, st
 ## Research distribution and independent review
 
 [Versioned releases](https://github.com/Noetfield-Systems/CHATGPT/releases) · [Synthetic dataset](https://noetfield-chatgpt-research.vercel.app/datasets/paired-dialogues.jsonl) · [Dataset card](datasets/README.md) · [Reuse terms](LICENSE.md) · [Changelog](CHANGELOG.md) · [Submit independent review](https://github.com/Noetfield-Systems/CHATGPT/issues/new?template=independent-review.yml). Read-only Streamable HTTP MCP: `https://noetfield-chatgpt-research.vercel.app/api/mcp` (2025-11-25 compatibility). Zenodo metadata is prepared; a DOI is not claimed unless issued. Hugging Face-ready dataset is not represented as a published Hub listing.
+
+
+## Founder-directed execution policy
+
+This repository carries the machine-readable ChatGPT policy projection at [FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json](policies/FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json), with structural regression checks in [test_founder_execution_policy.py](tests/test_founder_execution_policy.py). The canonical directive and source JSON live in [SINA Governance SSOT](${canonicalUrl.replace(".json",".md")}). This repository policy does not, by itself, install or alter the hosted ChatGPT runtime; runtime adoption and behavioral regression results must be verified separately.
