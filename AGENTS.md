@@ -30,7 +30,7 @@ The canonical SINA SSOT v6 and actual scoped authority remain controlling.
 Run:
 
 ```sh
-python -m unittest tests.test_founder_execution_policy -v
+python -m unittest discover -s tests -p 'test_founder_execution_policy.py' -v
 ```
 
 The test validates the machine-readable contract structure and presence of seven behavioral regression cases. Passing that structural test is not proof of hosted-model behavior; behavioral cases must be exercised against the relevant agent/runtime and results recorded separately.
