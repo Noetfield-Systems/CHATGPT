@@ -19,6 +19,7 @@ This repository documents observed failures of ChatGPT in Noetfield's commercial
 - [INC-2026-12-08-001: Vendor-as-partner misclassification](incidents/INC-2026-12-08-001.md)
 - [INC-2026-12-09-001: Founder-boundary overreach in investor-adjacent communication](incidents/INC-2026-12-09-001.md)
 - [INC-2026-12-10-001: Evidence-gating and unauthorized constraint substitution in Founder fundraising advice](incidents/INC-2026-12-10-001.md)
+- [Founder Agent Execution Behavior v1.0 — machine-readable policy](policies/FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json) · [repository agent instructions](AGENTS.md)
 - [Founder Agent Execution Behavior v1.0 — canonical operating policy projection](policies/FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json)
 - [Founder thesis and causal hypotheses](research/founder-thesis.md)
 - [Economic decision architecture and formal objective](research/economic-intelligence.md)
