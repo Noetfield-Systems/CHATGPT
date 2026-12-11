@@ -22,3 +22,6 @@
 - Added a machine-readable ChatGPT policy projection and structural regression tests.
 - Registered the directive in the Founder OS decision doctrine and linked it from NOETFIELD-MACHINES.
 - Hosted ChatGPT runtime adoption and behavioral regression execution remain unverified; repository registration is not represented as runtime enforcement.
+
+- Added repository-root [AGENTS.md](AGENTS.md) so coding agents in this repository load the policy before Founder-directed work.
+- GitHub Actions run [#49](https://github.com/Noetfield-Systems/CHATGPT/actions/runs/48721867391) passed all 45 tests, including the five new policy-structure regressions.
