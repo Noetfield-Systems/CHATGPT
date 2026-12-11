@@ -18,6 +18,7 @@ This repository documents observed failures of ChatGPT in Noetfield's commercial
 
 - [INC-2026-12-08-001: Vendor-as-partner misclassification](incidents/INC-2026-12-08-001.md)
 - [INC-2026-12-09-001: Founder-boundary overreach in investor-adjacent communication](incidents/INC-2026-12-09-001.md)
+- [INC-2026-12-10-001: Evidence-gating and unauthorized constraint substitution in Founder fundraising advice](incidents/INC-2026-12-10-001.md)
 - [Founder thesis and causal hypotheses](research/founder-thesis.md)
 - [Economic decision architecture and formal objective](research/economic-intelligence.md)
 - [Market and model landscape](research/market-landscape.md)
