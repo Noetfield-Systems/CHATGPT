@@ -13,3 +13,12 @@
 - Added [INC-2026-12-10-001](incidents/INC-2026-12-10-001.md), documenting the assistant's unauthorized conversion of evidence preferences into fundraising strategy constraints.
 - Recorded root-cause analysis, impact boundaries, Founder authority doctrine, corrective actions, and regression acceptance criteria.
 - Linked the incident from the repository research index. Systemic remediation remains pending until instructions and regression tests are implemented and run.
+
+
+## 2026-12-10 — SEV-1 recurrence and Founder agent execution policy
+
+- Escalated [INC-2026-12-10-001](incidents/INC-2026-12-10-001.md) to SEV-1 after the Founder reported recurrence following the earlier conversational correction.
+- Registered the canonical five-law directive and machine-readable JSON in SINA Governance SSOT.
+- Added a machine-readable ChatGPT policy projection and structural regression tests.
+- Registered the directive in the Founder OS decision doctrine and linked it from NOETFIELD-MACHINES.
+- Hosted ChatGPT runtime adoption and behavioral regression execution remain unverified; repository registration is not represented as runtime enforcement.
