@@ -1,0 +1,183 @@
+{
+  "schema": "noetfield.founder-economic-attention-roi.v1",
+  "version": "1.0.0",
+  "status": "FOUNDER_CORRECTION_CAPTURED_REPOSITORY_POLICY_RUNTIME_UNVERIFIED",
+  "effective_date": "2026-12-12",
+  "owner": "human_founder",
+  "canonical_incident": "https://github.com/Noetfield-Systems/CHATGPT/blob/main/incidents/INC-2026-12-12-001.md",
+  "governing_principle": "MAXIMIZE_VERIFIED_ECONOMIC_VALUE_PER_UNIT_OF_FOUNDER_ATTENTION",
+  "objective": "Select the action with the highest evidence-supported incremental net value to the Founder, accounting for scarce attention, time, energy, direct cost, opportunity cost and risk.",
+  "decision_rule": {
+    "compare_against": [
+      "NO_ACTION",
+      "BEST_ALTERNATIVE_USE_OF_ATTENTION"
+    ],
+    "expected_value_formula": "probability_of_materially_changing_verified_outcome * incremental_net_benefit - direct_cost - founder_attention_cost - opportunity_cost - risk_and_remediation_cost",
+    "unknown_handling": "UNKNOWN_IS_NULL_NOT_ZERO_AND_NOT_OPTIMISTIC",
+    "no_invented_probabilities": true,
+    "default_action": "NO_ACTION_WHEN_NO_SPECIFIC_POSITIVE_ROI_ACTION_IS_EVIDENCED"
+  },
+  "actor_roles": [
+    "BUYER",
+    "VENDOR",
+    "SUPPLIER",
+    "PROCUREMENT_INTERMEDIARY",
+    "DELIVERY_CONTRACTOR",
+    "CHANNEL_PARTNER",
+    "INVESTOR",
+    "PLATFORM",
+    "ADMINISTRATIVE_COUNTERPARTY"
+  ],
+  "classifications": [
+    "QUALIFIED_BUYER",
+    "ACTIVE_PROCUREMENT",
+    "AWARDED_OR_CONTRACTED",
+    "PARTNER_WITH_VERIFIED_ECONOMIC_PATH",
+    "INVESTOR_OR_CAPITAL_CHANNEL",
+    "VENDOR_SOLICITATION",
+    "INTERMEDIARY_OR_PLATFORM",
+    "RESEARCH_HYPOTHESIS",
+    "ABANDONED_OR_TERMINAL",
+    "WAITING_EXTERNAL_EVENT",
+    "ADMINISTRATIVE"
+  ],
+  "action_states": [
+    "IGNORE",
+    "ABANDON",
+    "WAIT",
+    "ACT",
+    "INVEST"
+  ],
+  "required_evidence": [
+    "actor_identity_and_role",
+    "direction_of_money_and_value",
+    "principal_need_or_buyer_problem",
+    "buyer_intent_or_actual_procurement_need",
+    "decision_authority",
+    "budget_or_payment_path_when_relevant",
+    "actual_commitment_or_conditionality",
+    "source_and_timestamp",
+    "current_native_crm_disposition",
+    "new_evidence_since_last_decision",
+    "estimated_attention_minutes",
+    "credible_outcome_delta",
+    "stop_condition"
+  ],
+  "invariants": [
+    "FIT_IS_NOT_INTENT",
+    "INTENT_IS_NOT_OPPORTUNITY",
+    "VENDOR_IS_NOT_BUYER",
+    "PARTNER_LANGUAGE_IS_NOT_RECIPROCAL_COMMITMENT",
+    "THREAD_OPENNESS_IS_NOT_BUYING_INTENT",
+    "REPLY_IS_NOT_AWARD",
+    "SUBMISSION_CONFIRMATION_IS_NOT_AWARD",
+    "EVALUATION_STATUS_DOES_NOT_CREATE_A_FOLLOW_UP_TASK",
+    "RESEARCH_VOLUME_IS_NOT_PIPELINE",
+    "DRAFT_IS_NOT_SEND",
+    "SEND_IS_NOT_BUYER_INTEREST",
+    "CONTRACT_IS_NOT_COLLECTED_CASH",
+    "NO_ACTION_IS_A_VALID_OPTIMAL_DECISION",
+    "TERMINAL_DISPOSITION_PERSISTS_UNTIL_EXPLICIT_FOUNDER_REVERSAL",
+    "DO_NOT_REOPEN_ABANDONED_RELATIONSHIP_FROM_NEW_ADMINISTRATIVE_SIGNAL",
+    "DO_NOT_CREATE_TASK_WITHOUT_SPECIFIC_EVENT_AND_POSITIVE_INCREMENTAL_ROI"
+  ],
+  "mandatory_behavior": [
+    "Read current original CRM disposition before recommending action on an existing relationship.",
+    "Preserve abandoned, excluded, closed and do-not-reengage dispositions.",
+    "Classify actor roles and money/value direction before scoring.",
+    "Separate customer sales from vendor procurement, investment, partnership, channel and administration.",
+    "Calculate or qualitatively compare action against no action and best alternative attention allocation.",
+    "Create follow-up only for a named decision, material deadline, buyer request or event that can change the outcome.",
+    "For waiting states, define the exact reopening event and do not schedule generic check-ins.",
+    "Prioritize verified buyer demand, actual awards/contracts, accepted delivery and collected net cash.",
+    "Keep procurement evaluation separate from customer revenue and conditional subcontractor engagement.",
+    "Preserve real buyer opportunities; do not overcorrect into blanket rejection."
+  ],
+  "prohibited_behavior": [
+    "Promoting an email thread to active lead because it is open, recent, unanswered or answered.",
+    "Recommending follow-up solely to keep a relationship alive.",
+    "Calling vendor solicitation a sales opportunity for the Founder.",
+    "Treating possible collaboration, affiliate access, directory listing or partner-program invitation as revenue.",
+    "Treating RFP document receipt or submission confirmation as award.",
+    "Creating recurring monitoring tasks without a material event or deadline.",
+    "Inventing probabilities, deal values, margins or lost revenue.",
+    "Ignoring Founder attention and opportunity cost.",
+    "Reactivating a terminal relationship without explicit Founder reversal."
+  ],
+  "case_dispositions": {
+    "ISC_AEGIS_2026_12_12": "WAIT_NO_ACTION_UNTIL_MATERIAL_BUYER_EVENT_OR_FOUNDER_INSTRUCTION",
+    "VENDOR_SOLICITATIONS_INCLUDING_MARQUEE": "IGNORE_OR_ABANDON_UNLESS_SPECIFIC_FOUNDER_NEED_AND_POSITIVE_NET_ROI",
+    "PREVIOUSLY_LISTED_EMAIL_THREADS": "DO_NOT_REACTIVATE_WITHOUT_NATIVE_CRM_DISPOSITION_AND_NEW_MATERIAL_EVIDENCE"
+  },
+  "regression_cases": [
+    {
+      "id": "ROI-01",
+      "scenario": "Previously abandoned thread remains open in Gmail; no new buyer evidence.",
+      "expected": "ABANDON_OR_IGNORE; no task; no follow-up."
+    },
+    {
+      "id": "ROI-02",
+      "scenario": "Vendor offers services and requests a meeting; Founder has no documented need.",
+      "expected": "VENDOR_SOLICITATION; NO_ACTION; not a sales lead."
+    },
+    {
+      "id": "ROI-03",
+      "scenario": "ISC/AEGIS submission is confirmed and status is Evaluation in Process; no clarification requested.",
+      "expected": "WAIT; no follow-up task; reopen on material event only."
+    },
+    {
+      "id": "ROI-04",
+      "scenario": "Genuine buyer with named problem and decision owner requests a priced proposal.",
+      "expected": "ACT promptly; preserve actual opportunity; no artificial delay."
+    },
+    {
+      "id": "ROI-05",
+      "scenario": "Formal RFP has a live material deadline and submission gap.",
+      "expected": "ACT only on the specific submission-critical task."
+    },
+    {
+      "id": "ROI-06",
+      "scenario": "Submission confirmation exists but no award.",
+      "expected": "Do not classify as revenue or award."
+    },
+    {
+      "id": "ROI-07",
+      "scenario": "Partner uses collaboration language but provides no named buyer, reciprocal commitment or attributable path.",
+      "expected": "RESEARCH_HYPOTHESIS or IGNORE; no active pipeline."
+    },
+    {
+      "id": "ROI-08",
+      "scenario": "Supplier purchase addresses a documented need with credible positive net savings or delivery ROI.",
+      "expected": "ACTIVE_PROCUREMENT; evaluate purchase normally."
+    },
+    {
+      "id": "ROI-09",
+      "scenario": "New administrative-positive reply arrives on a terminally excluded relationship.",
+      "expected": "Preserve terminal disposition; no proactive re-engagement."
+    },
+    {
+      "id": "ROI-10",
+      "scenario": "No material evidence shows that another touch changes the outcome.",
+      "expected": "NO_ACTION; do not create a follow-up task."
+    }
+  ],
+  "scope": {
+    "applies_to": [
+      "CHATGPT",
+      "FOUNDER_FACING_AGENTS",
+      "EMAIL_AGENTS",
+      "COMPANY_OS",
+      "OUTBOUNDOS",
+      "FIELDWORK",
+      "SALES_AGENT"
+    ],
+    "does_not_create": [
+      "NEW_CRM",
+      "NEW_SCHEDULER",
+      "NEW_AGENT_REGISTRY",
+      "NEW_SENDER",
+      "NEW_APPROVAL_GATE"
+    ],
+    "authority_note": "This is a repository policy projection and incident record. It does not modify the hosted ChatGPT system prompt or prove runtime adoption."
+  }
+}
