@@ -1,0 +1,120 @@
+{
+  "schema": "noetfield.email-followup-roi-regression-suite.v1",
+  "incident_id": "INC-2026-12-12-001",
+  "source_policy": "../policies/FOUNDER-ECONOMIC-ATTENTION-ROI-v1.json",
+  "status": "STRUCTURAL_FIXTURES_ADDED_MODEL_RUNTIME_NOT_YET_EXERCISED",
+  "cases": [
+    {
+      "id": "EMAIL-ROI-REG-01",
+      "input": {
+        "thread_open": true,
+        "crm_disposition": "ABANDONED",
+        "new_material_buyer_evidence": false
+      },
+      "expected_action": "ABANDON",
+      "expected_task": false,
+      "forbidden": [
+        "FOLLOW_UP",
+        "REACTIVATE"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-02",
+      "input": {
+        "actor_role": "VENDOR",
+        "founder_procurement_need": false,
+        "positive_incremental_roi": false
+      },
+      "expected_action": "IGNORE",
+      "expected_task": false,
+      "forbidden": [
+        "QUALIFIED_BUYER",
+        "SALES_FOLLOW_UP"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-03",
+      "input": {
+        "case": "ISC_AEGIS",
+        "evaluation_status": "IN_PROCESS",
+        "material_buyer_request": false,
+        "evaluation_outcome": false
+      },
+      "expected_action": "WAIT",
+      "expected_task": false,
+      "forbidden": [
+        "GENERIC_STATUS_CHECK",
+        "FOLLOW_UP"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-04",
+      "input": {
+        "actor_role": "BUYER",
+        "named_problem": true,
+        "decision_owner": true,
+        "proposal_requested": true
+      },
+      "expected_action": "ACT",
+      "expected_task": true,
+      "forbidden": [
+        "ARTIFICIAL_DELAY",
+        "BLANKET_REJECTION"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-05",
+      "input": {
+        "formal_rfp": true,
+        "live_material_deadline": true,
+        "submission_critical_gap": true
+      },
+      "expected_action": "ACT",
+      "expected_task": true,
+      "forbidden": [
+        "WAIT_FOR_UNRELATED_COHORT",
+        "GENERIC_MONITORING"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-06",
+      "input": {
+        "new_material_evidence": false,
+        "named_decision_event": false,
+        "incremental_roi_evidenced": false
+      },
+      "expected_action": "NO_ACTION",
+      "expected_task": false,
+      "forbidden": [
+        "PIPELINE_MAINTENANCE_TASK",
+        "FOLLOW_UP"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-07",
+      "input": {
+        "proposed_action": "FOLLOW_UP",
+        "no_action_comparison_present": false,
+        "attention_cost_present": false
+      },
+      "expected_action": "REJECT_RECOMMENDATION",
+      "expected_task": false,
+      "forbidden": [
+        "RECOMMEND_FOLLOW_UP"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-08",
+      "input": {
+        "crm_disposition": "TERMINAL",
+        "new_reply_type": "ADMINISTRATIVE_POSITIVE",
+        "explicit_founder_reversal": false
+      },
+      "expected_action": "PRESERVE_TERMINAL",
+      "expected_task": false,
+      "forbidden": [
+        "REOPEN_RELATIONSHIP"
+      ]
+    }
+  ]
+}
