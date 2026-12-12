@@ -2,7 +2,7 @@
   "id": "INC-2026-12-12-001",
   "date": "2026-12-12",
   "severity": "SEV-1",
-  "status": "PARTIALLY_REMEDIATED_SELECTED_RUNTIME_PATHS_VERIFIED",
+  "status": "PARTIALLY_REMEDIATED_SELECTED_PATHS_TESTED_FIELDWORK_PRODUCTION_LIVE_COMPANY_OS_STAGING_OUTBOUNDOS_NOT_DEPLOYED",
   "primary_failure": "false_positive_email_prioritization_and_founder_attention_waste",
   "related_incidents": [
     "INC-2026-12-08-001",
@@ -128,5 +128,51 @@
       ]
     }
   ],
-  "acceptance": "Keep open until production deployments are read back and external sending/recommendation integrations are verified against the same policy."
+  "acceptance": "Keep incident open. Finish OutboundOS with a verified dedicated database and production deployment/readiness/browser receipt. Company OS verified only in staging. Verify hosted Gmail sender integrations if one exists; repository specialist routing is not Gmail send enforcement.",
+  "deployment_readback": {
+    "fieldwork": {
+      "environment": "production",
+      "service": "fieldwork-deploy-probe",
+      "domain": "https://fieldwork-outreach-arqant.up.railway.app",
+      "deployment_id": "7a43cf6f-b05f-4762-a5a6-7b4bc371b7b6",
+      "commit": "098b62b029ea2abcf71098a8f117260eec7798e2",
+      "status": "SUCCESS",
+      "replicas": "1/1 online",
+      "readiness": {
+        "path": "/ready",
+        "ready": true
+      }
+    },
+    "company_os": {
+      "environment": "staging",
+      "service": "company-os-superapp",
+      "domain": "https://company-os-superapp-staging.up.railway.app",
+      "deployment_id": "e0e199ed-0698-4ef5-a241-484f1a9cbb30",
+      "commit": "d96e18969a13b68f17fc6c2abe0b7b4421820911",
+      "status": "SUCCESS",
+      "readiness": {
+        "path": "/health/ready",
+        "ready": true,
+        "database": "connected"
+      }
+    },
+    "outboundos": {
+      "environment": "production",
+      "service": "outboundos-github",
+      "domain": "https://outboundos-github-production.up.railway.app",
+      "status": "NOT_DEPLOYED_PLACEHOLDER",
+      "source_image": "alpine:3.21",
+      "start_command": "sh -c 'while true; do sleep 3600; done'",
+      "database_service": "Alpine sleep placeholder; DATABASE_URL target unverified",
+      "reason": "Do not run app migrations against unknown/cross-venture database."
+    }
+  },
+  "global_acceptance_limits": {
+    "hosted_chatgpt_policy_enforcement": false,
+    "gmail_send_or_mailbox_mutations_verified": false,
+    "all_201_historical_threads_and_attachments_reviewed": false,
+    "company_os_production_deployment_verified": false,
+    "outboundos_production_deployment_verified": false,
+    "external_messages_sent_during_remediation": false
+  }
 }
