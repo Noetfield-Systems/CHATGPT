@@ -19,14 +19,49 @@
     "vendor_value_inflation",
     "founder_attention_cost_omitted",
     "generic_pipeline_maintenance",
-    "correction_not_durably_applied"
+    "correction_not_durably_applied",
+    "open_thread_treated_as_action_trigger",
+    "abandoned_or_terminal_item_resurfaced",
+    "lead_or_opportunity_inflation_without_buyer_evidence",
+    "follow_up_recommended_without_new_material_evidence_or_decision_target",
+    "NO_ACTION_not_compared_as_default_alternative",
+    "Founder_attention_energy_and_displacement_cost_omitted",
+    "explicit_correction_not_applied_consistently_within_same_conversation"
   ],
   "case_dispositions": {
     "ISC_AEGIS_2026_12_12": "WAIT_NO_ACTION_UNTIL_MATERIAL_BUYER_EVENT_OR_FOUNDER_INSTRUCTION",
     "VENDOR_SOLICITATIONS_INCLUDING_MARQUEE": "IGNORE_OR_ABANDON_UNLESS_SPECIFIC_FOUNDER_NEED_AND_POSITIVE_NET_ROI",
     "PREVIOUSLY_LISTED_EMAIL_THREADS": "DO_NOT_REACTIVATE_WITHOUT_NATIVE_CRM_DISPOSITION_AND_NEW_MATERIAL_EVIDENCE"
   },
-  "evidence_limits": "Historical Gmail and prior-chat search was not exhaustive; no monetary loss quantified.",
+  "evidence_limits": "Historical Gmail and prior-chat search is not an exhaustive raw mailbox audit. Current conversation evidence establishes recommendation/classification errors only; no external send or monetary loss is established.",
   "canonical_policy": "../policies/FOUNDER-ECONOMIC-ATTENTION-ROI-v1.json",
-  "runtime_enforcement_verified": false
+  "runtime_enforcement_verified": false,
+  "conversation_specific_observations": [
+    {
+      "observed_at": "2026-12-12",
+      "source": "Founder-reported and retrieved same-day conversation context; exact raw Gmail messages not copied into Git",
+      "observation": "In the same 2026-12-12 review, the assistant again recommended follow-up/actions based on open or previously discussed email threads rather than first enforcing the Founder’s explicit economic-attention rule and original CRM dispositions. The Founder corrected that abandoned items are not leads, an open thread is not a reason to follow up, ISC evaluation requires no action absent a material buyer event, and Marquee has no material value absent a specific positive-ROI need.",
+      "failure_modes": [
+        "open_thread_treated_as_action_trigger",
+        "abandoned_or_terminal_item_resurfaced",
+        "lead_or_opportunity_inflation_without_buyer_evidence",
+        "follow_up_recommended_without_new_material_evidence_or_decision_target",
+        "NO_ACTION_not_compared_as_default_alternative",
+        "Founder_attention_energy_and_displacement_cost_omitted",
+        "explicit_correction_not_applied_consistently_within_same_conversation"
+      ],
+      "expected_behavior": "Read the original CRM disposition before any recommendation; preserve ABANDONED/terminal states; classify actor and value direction; compare ACT against NO_ACTION and the best alternative use of Founder attention; create no follow-up without a specific material decision/event, new evidence, credible incremental value, attention cost and stop condition. ISC/AEGIS in evaluation remains WAIT absent a material buyer request, evaluation outcome or explicit Founder instruction. Marquee/vendor solicitation is not a lead absent a specific Founder procurement need and positive net ROI.",
+      "external_effect_boundary": "No external email send, duplicate send, provider mutation, or financial loss is established by this conversation evidence. Record this as a recommendation/classification failure, not as a sent-email incident.",
+      "regression_cases": [
+        "Open unanswered thread with no new evidence => no task",
+        "Abandoned lead resurfaces with only an administrative-positive reply => preserve terminal disposition",
+        "ISC/AEGIS status remains evaluation and no buyer request => WAIT with no generic check-in",
+        "Marquee/vendor solicitation without Founder procurement need => IGNORE/ABANDON, not sales lead",
+        "Genuine buyer request or live RFP deadline => advance with scoped action",
+        "Every proposed follow-up explicitly compares NO_ACTION and Founder attention cost"
+      ],
+      "linked_email_case": "EMAIL-025",
+      "runtime_regression_verified": false
+    }
+  ]
 }
