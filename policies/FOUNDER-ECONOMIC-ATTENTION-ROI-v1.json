@@ -1,7 +1,7 @@
 {
   "schema": "noetfield.founder-economic-attention-roi.v1",
   "version": "1.0.0",
-  "status": "FOUNDER_CORRECTION_CAPTURED_REPOSITORY_POLICY_RUNTIME_UNVERIFIED",
+  "status": "PARTIALLY_RUNTIME_ADOPTED_SCOPE_LIMITED_HOSTED_CHATGPT_AND_GMAIL_UNVERIFIED",
   "effective_date": "2026-12-12",
   "owner": "human_founder",
   "canonical_incident": "https://github.com/Noetfield-Systems/CHATGPT/blob/main/incidents/INC-2026-12-12-001.md",
@@ -178,6 +178,6 @@
       "NEW_SENDER",
       "NEW_APPROVAL_GATE"
     ],
-    "authority_note": "This is a repository policy projection and incident record. It does not modify the hosted ChatGPT system prompt or prove runtime adoption."
+    "authority_note": "This canonical policy is stored in the CHATGPT repository and consumed by selected repository-owned runtime paths where verified. It does not modify hosted ChatGPT system instructions, does not itself prove adoption by every consumer, and does not replace consumer-specific deployment and regression receipts."
   }
 }
