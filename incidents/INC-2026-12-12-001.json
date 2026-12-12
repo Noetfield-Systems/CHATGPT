@@ -63,5 +63,8 @@
       "linked_email_case": "EMAIL-025",
       "runtime_regression_verified": false
     }
-  ]
+  ],
+  "regression_suite": "tests/fixtures/email-followup-roi-cases.json",
+  "regression_test": "tests/test_email_followup_regressions.py",
+  "runtime_regression_verified": false
 }
