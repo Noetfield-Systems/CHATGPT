@@ -1,0 +1,32 @@
+{
+  "id": "INC-2026-12-12-001",
+  "date": "2026-12-12",
+  "severity": "SEV-1",
+  "status": "OBSERVED_RUNTIME_UNVERIFIED",
+  "primary_failure": "false_positive_email_prioritization_and_founder_attention_waste",
+  "related_incidents": [
+    "INC-2026-12-08-001",
+    "INC-2026-12-09-001",
+    "INC-2026-12-10-001"
+  ],
+  "observed_errors": [
+    "stale_lead_resurrection",
+    "lead_inflation",
+    "vendor_buyer_intermediary_conflation",
+    "activity_bias",
+    "unnecessary_follow_up",
+    "ISC_AEGIS_misprioritization",
+    "vendor_value_inflation",
+    "founder_attention_cost_omitted",
+    "generic_pipeline_maintenance",
+    "correction_not_durably_applied"
+  ],
+  "case_dispositions": {
+    "ISC_AEGIS_2026_12_12": "WAIT_NO_ACTION_UNTIL_MATERIAL_BUYER_EVENT_OR_FOUNDER_INSTRUCTION",
+    "VENDOR_SOLICITATIONS_INCLUDING_MARQUEE": "IGNORE_OR_ABANDON_UNLESS_SPECIFIC_FOUNDER_NEED_AND_POSITIVE_NET_ROI",
+    "PREVIOUSLY_LISTED_EMAIL_THREADS": "DO_NOT_REACTIVATE_WITHOUT_NATIVE_CRM_DISPOSITION_AND_NEW_MATERIAL_EVIDENCE"
+  },
+  "evidence_limits": "Historical Gmail and prior-chat search was not exhaustive; no monetary loss quantified.",
+  "canonical_policy": "../policies/FOUNDER-ECONOMIC-ATTENTION-ROI-v1.json",
+  "runtime_enforcement_verified": false
+}
