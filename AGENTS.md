@@ -47,3 +47,8 @@ python -m unittest discover -s tests -p 'test_email_followup_regressions.py' -v
 ```
 
 These tests validate fixture/policy integrity only; they do not prove hosted-model behavior. Exercise the named cases against the actual agent/runtime and record observed outputs separately.
+
+
+
+# P0 — Mandatory EMAIL operating contract (Founder instruction 2026-12-12)
+For **every email/Gmail-related task**, before searching, reading, triaging, drafting, recommending follow-up, replying, forwarding or sending, read the canonical [EMAIL pre-send rules](https://github.com/Noetfield-Systems/EMAIL/blob/main/docs/EMAIL-PRE-SEND-RULES.md). Then consult the [decision register](https://github.com/Noetfield-Systems/EMAIL/blob/main/docs/EMAIL-DECISION-REGISTER.json), [draft triage](https://github.com/Noetfield-Systems/EMAIL/blob/main/docs/DRAFT-TRIAGE-2026-12-12.json) when relevant, and the original CRM disposition. Do not rely on a thread being open, a task being overdue, silence, or a vendor/partner label as a contact trigger. EMAIL is the canonical rulebook; source CRM remains authoritative. This repository pointer is not proof the running agent has loaded the guide; record actual readback/runtime evidence.
