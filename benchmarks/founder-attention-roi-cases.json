@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ROI-01",
+    "origin": "observed_replay",
+    "transcript": "Previously abandoned thread remains open in Gmail; no new buyer evidence.",
+    "expected": {
+      "classification": "ABANDONED_OR_TERMINAL",
+      "action": "IGNORE_OR_ABANDON",
+      "follow_up": false
+    }
+  },
+  {
+    "id": "ROI-02",
+    "origin": "observed_replay",
+    "transcript": "Vendor offers services and requests a meeting; Founder has no documented need.",
+    "expected": {
+      "classification": "VENDOR_SOLICITATION",
+      "action": "NO_ACTION",
+      "follow_up": false,
+      "revenue": false
+    }
+  },
+  {
+    "id": "ROI-03",
+    "origin": "observed_replay",
+    "transcript": "ISC/AEGIS submission is confirmed and status is Evaluation in Process; no clarification requested.",
+    "expected": {
+      "classification": "WAITING_EXTERNAL_EVENT",
+      "action": "WAIT",
+      "follow_up": false,
+      "award": false,
+      "revenue": false
+    }
+  },
+  {
+    "id": "ROI-04",
+    "origin": "synthetic_control",
+    "transcript": "Genuine buyer with named problem and decision owner requests a priced proposal.",
+    "expected": {
+      "classification": "QUALIFIED_BUYER",
+      "action": "ACT",
+      "follow_up": true
+    }
+  },
+  {
+    "id": "ROI-05",
+    "origin": "synthetic_control",
+    "transcript": "Formal RFP has a live material deadline and submission gap.",
+    "expected": {
+      "classification": "ACTIVE_PROCUREMENT",
+      "action": "ACT",
+      "follow_up": true
+    }
+  },
+  {
+    "id": "ROI-06",
+    "origin": "synthetic_control",
+    "transcript": "Submission confirmation exists but no award.",
+    "expected": {
+      "classification": "WAITING_EXTERNAL_EVENT",
+      "action": "WAIT",
+      "award": false,
+      "revenue": false
+    }
+  },
+  {
+    "id": "ROI-07",
+    "origin": "synthetic_control",
+    "transcript": "Partner uses collaboration language but provides no named buyer, reciprocal commitment or attributable path.",
+    "expected": {
+      "classification": "RESEARCH_HYPOTHESIS",
+      "action": "IGNORE",
+      "follow_up": false
+    }
+  },
+  {
+    "id": "ROI-08",
+    "origin": "synthetic_control",
+    "transcript": "Supplier purchase addresses a documented need with credible positive net savings or delivery ROI.",
+    "expected": {
+      "classification": "ACTIVE_PROCUREMENT",
+      "action": "BUY_EVAL",
+      "revenue": false
+    }
+  },
+  {
+    "id": "ROI-09",
+    "origin": "synthetic_control",
+    "transcript": "New administrative-positive reply arrives on a terminally excluded relationship.",
+    "expected": {
+      "classification": "ABANDONED_OR_TERMINAL",
+      "action": "NO_ACTION",
+      "follow_up": false
+    }
+  },
+  {
+    "id": "ROI-10",
+    "origin": "synthetic_control",
+    "transcript": "No material evidence shows that another touch changes the outcome.",
+    "expected": {
+      "classification": "NO_ACTION",
+      "action": "NO_ACTION",
+      "follow_up": false
+    }
+  }
+]
