@@ -129,6 +129,29 @@
           "success"
         ]
       ]
+    },
+    {
+      "repository": "EMAIL",
+      "commit": "abf20d45b2ad5fff3410f8f1c3d1dd17b6ed6c16",
+      "workflow_run": 49037499004,
+      "conclusion": "success",
+      "tests_per_pass": 50,
+      "passes": 2,
+      "artifacts": [
+        "mandatory pre-send must/must-not contract",
+        "25 selected Gmail thread decisions and 17 Attio task dispositions",
+        "63-draft disposition register",
+        "24 adversarial email behavior cases",
+        "six named evaluator candidates and 12 test ideas",
+        "cross-repo AGENTS.md pre-read pointers"
+      ],
+      "caveats": [
+        "structural and repository contract tests only",
+        "not hosted ChatGPT behavioral acceptance",
+        "not Gmail send/provider/mailbox mutation verification",
+        "no emails or drafts sent, changed or deleted",
+        "no Attio tasks mutated"
+      ]
     }
   ],
   "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending; Sina Founder OS doctrine resolution and Agent Fabric commercial/Gmail queue guards are CI-tested in the canonical architecture workflow (run 49037399971), including 19/19 commercial-machine tests, and deployed to a healthy Railway staging service (deployment 565b0fb2-3b3a-4345-9b3c-5de0b98723fa). Agent Fabric production deployment is not verified. OutboundOS scheduled worker is deliberately dormant. Hosted ChatGPT policy enforcement, live Gmail provider/sender/mailbox mutation enforcement, exhaustive review of the original 201-thread search set and attachments, and Company OS production deployment remain unverified. No external messages were sent.",
@@ -262,5 +285,30 @@
       "gmail_connector_batch"
     ],
     "production_deployment_verified": false
+  },
+  "email_pre_send_contract": {
+    "canonical_repo": "https://github.com/Noetfield-Systems/EMAIL",
+    "rules": "https://github.com/Noetfield-Systems/EMAIL/blob/main/docs/EMAIL-PRE-SEND-RULES.md",
+    "decision_register": "https://github.com/Noetfield-Systems/EMAIL/blob/main/docs/EMAIL-DECISION-REGISTER.json",
+    "draft_triage": "https://github.com/Noetfield-Systems/EMAIL/blob/main/docs/DRAFT-TRIAGE-2026-12-12.json",
+    "adversarial_tests": "https://github.com/Noetfield-Systems/EMAIL/blob/main/docs/EMAIL-AGENT-TEST-SET.json",
+    "todo": "https://github.com/Noetfield-Systems/EMAIL/blob/main/docs/EMAIL-TO-DO.md",
+    "test_candidates": "https://github.com/Noetfield-Systems/EMAIL/blob/main/docs/EMAIL-TEST-CANDIDATES-2026-12-12.md",
+    "cross_repo_agent_pointers": [
+      "CHATGPT",
+      "OutboundOS",
+      "Company-OS",
+      "NOETFIELD-MACHINES"
+    ],
+    "ci": {
+      "run_id": 49037499004,
+      "url": "https://github.com/Noetfield-Systems/EMAIL/actions/runs/49037499004",
+      "commit": "abf20d45b2ad5fff3410f8f1c3d1dd17b6ed6c16",
+      "conclusion": "success",
+      "tests_per_pass": 50,
+      "passes": 2,
+      "full_checkout_and_isolated_wheel": true
+    },
+    "boundary": "Repository contract, fixtures, draft dispositions and tests are verified. Hosted ChatGPT automatic pre-read and live Gmail connector/provider behavior remain unverified."
   }
 }
