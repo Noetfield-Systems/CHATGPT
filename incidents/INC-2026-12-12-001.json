@@ -185,7 +185,7 @@
       },
       "database": {
         "service": "Postgres",
-        "deployment_id": "727ef475-8c60-49e3-8ecf-8b4bc371b7b6",
+        "deployment_id": "727ef475-8c60-49e3-8ecf-8b39da07699a",
         "status": "SUCCESS",
         "replica_status": "1/1 online",
         "persistent_volume_id": "a9e9a9f7-4e5b-4444-bb5d-85fd82b1a113",
