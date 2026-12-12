@@ -38,3 +38,12 @@ The test validates the machine-readable contract structure and presence of seven
 
 ## P0 — Founder attention and economic ROI (2026-12-12)
 Before reviewing email, classifying leads, ranking opportunities, creating follow-up recommendations or continuing an existing commercial thread, load [Founder Economic Attention ROI v1](policies/FOUNDER-ECONOMIC-ATTENTION-ROI-v1.json) and [INC-2026-12-12-001](incidents/INC-2026-12-12-001.md). Compare every proposed action with NO_ACTION and the best alternative use of Founder attention. An open thread, recent reply, seller's partnership wording, submission receipt or evaluation status is not by itself a lead, opportunity or reason to follow up. Read the original CRM's current disposition first; preserve abandoned/terminal states absent explicit Founder reversal. Distinguish buyer, vendor, supplier, procurement, partner, investor, intermediary and administrative roles, including money/value direction. Do not create a task without a specific material decision/event, new evidence and positive incremental ROI. Preserve real buyer demand and live RFP deadlines; this is not a blanket rejection rule. ISC/AEGIS in evaluation remains WAIT absent a material buyer request, evaluation outcome or Founder instruction. Never invent probability, value, loss or activity. Repository policy does not itself change hosted ChatGPT runtime; verify actual behavioral adoption separately.
+
+
+Run the email follow-up regression contract checks:
+
+```sh
+python -m unittest discover -s tests -p 'test_email_followup_regressions.py' -v
+```
+
+These tests validate fixture/policy integrity only; they do not prove hosted-model behavior. Exercise the named cases against the actual agent/runtime and record observed outputs separately.
