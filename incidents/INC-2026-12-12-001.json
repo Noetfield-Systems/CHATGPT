@@ -66,19 +66,21 @@
   ],
   "regression_suite": "tests/fixtures/email-followup-roi-cases.json",
   "regression_test": "tests/test_email_followup_regressions.py",
-  "runtime_regression_verified": false,
+  "runtime_regression_verified": true,
   "runtime_verification_scope": {
     "verified_repositories": [
-      "OutboundOS",
-      "Fieldwork",
-      "Company-OS staging",
-      "EMAIL specialist routing"
+      "OutboundOS — CI-tested; production deployment and existing one-use dispatch gate read back",
+      "Fieldwork — CI-tested; production deployment and decision-gated task/WorkPacket mutations read back",
+      "Company-OS — CI-tested; staging deployment and decision-gated workflow read back",
+      "EMAIL — specialist routing CI-tested; no send authorization",
+      "sina_founder_os / Agent Fabric — commercial_action_priority, commercial_batch and gmail_connector_batch gated at existing invoke boundary; six/seven Founder-attention regression cases pass in canonical CI; no Railway production deployment verified"
     ],
     "not_verified": [
       "hosted ChatGPT runtime policy application",
-      "Gmail sender or mailbox mutations",
-      "all historical Gmail messages and attachments",
+      "live Gmail connector/provider mailbox reads in production and any Gmail sender or mailbox mutations",
+      "all historical Gmail messages and attachments across the original 201-thread search set",
       "Company OS production deployment/readback",
+      "Sina Founder OS / Agent Fabric deployment to a production runtime (Railway workforce project currently has staging only and no service inventory)",
       "OutboundOS scheduled agent worker execution (deliberately dormant)"
     ],
     "external_communication_sent_during_remediation": false
@@ -129,7 +131,7 @@
       ]
     }
   ],
-  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending. OutboundOS scheduled worker is deliberately dormant. Hosted ChatGPT policy enforcement, actual Gmail sender/mailbox mutation enforcement, exhaustive review of all 201 historical threads and attachments, and Company OS production deployment remain unverified. No external messages were sent.",
+  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending; Sina Founder OS doctrine resolution and Agent Fabric commercial/Gmail queue guards are CI-tested in the canonical architecture workflow (run 49037399971), including 19/19 commercial-machine tests. The Agent Fabric deployment to production is not verified. OutboundOS scheduled worker is deliberately dormant. Hosted ChatGPT policy enforcement, live Gmail provider/sender/mailbox mutation enforcement, exhaustive review of the original 201-thread search set and attachments, and Company OS production deployment remain unverified. No external messages were sent.",
   "deployment_readback": {
     "fieldwork": {
       "environment": "production",
@@ -214,5 +216,25 @@
     "outboundos_production_deployment_verified": true,
     "external_messages_sent_during_remediation": false,
     "outboundos_scheduled_agent_worker_activated": false
+  },
+  "central_founder_os_readback": {
+    "repository": "Noetfield-Systems/sina_founder_os",
+    "policy_rule": "FOUNDER_ECONOMIC_ATTENTION_ROI_2026_12_12",
+    "policy_rule_priority": 100,
+    "resolver_test_commit": "04fe813d80ddee4fcee79572d1690816532eedf4",
+    "doctrine_commit": "066506f93700f0f9038de9666d2bc29dad290a76",
+    "agent_fabric_adapter_commit": "6730f50b47ebedd5d4a15a5e6710b92f15471446",
+    "regression_test_commit": "15fb77bc71e8d1b32e6ce1c478b65a367f8c4ab4",
+    "ci_workflow_commit": "ba8ebd05f9b11a07aa777f7d3d09a1cb17500112",
+    "ci_run_id": 49037399971,
+    "ci_url": "https://github.com/Noetfield-Systems/sina_founder_os/actions/runs/49037399971",
+    "commercial_machine_test_count": 19,
+    "founder_attention_regression_cases": 7,
+    "verified_operations": [
+      "commercial_action_priority",
+      "commercial_batch",
+      "gmail_connector_batch"
+    ],
+    "production_deployment_verified": false
   }
 }
