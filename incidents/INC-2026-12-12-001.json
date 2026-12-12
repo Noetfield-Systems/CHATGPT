@@ -71,14 +71,15 @@
     "verified_repositories": [
       "OutboundOS",
       "Fieldwork",
-      "Company-OS",
+      "Company-OS staging",
       "EMAIL specialist routing"
     ],
     "not_verified": [
       "hosted ChatGPT runtime policy application",
       "Gmail sender or mailbox mutations",
-      "production deployment readback",
-      "all historical Gmail messages and attachments"
+      "all historical Gmail messages and attachments",
+      "Company OS production deployment/readback",
+      "OutboundOS scheduled agent worker execution (deliberately dormant)"
     ],
     "external_communication_sent_during_remediation": false
   },
@@ -128,7 +129,7 @@
       ]
     }
   ],
-  "acceptance": "Runtime safeguards are deployed to OutboundOS and Fieldwork production and Company OS staging; EMAIL specialist routing is tested. Keep incident partially remediated/open because OutboundOS scheduled worker remains dormant, Company OS production was not identified, hosted ChatGPT enforcement is not controlled by these repos, and no Gmail sender/mailbox path was verified.",
+  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending. OutboundOS scheduled worker is deliberately dormant. Hosted ChatGPT policy enforcement, actual Gmail sender/mailbox mutation enforcement, exhaustive review of all 201 historical threads and attachments, and Company OS production deployment remain unverified. No external messages were sent.",
   "deployment_readback": {
     "fieldwork": {
       "environment": "production",
@@ -138,6 +139,8 @@
       "commit": "098b62b029ea2abcf71098a8f117260eec7798e2",
       "status": "SUCCESS",
       "replicas": "1/1 online",
+      "warnings": 0,
+      "critical_alerts": 0,
       "readiness": {
         "path": "/ready",
         "ready": true
@@ -146,50 +149,48 @@
     "company_os": {
       "environment": "staging",
       "service": "company-os-superapp",
+      "project": "company-os-hardening-staging",
       "domain": "https://company-os-superapp-staging.up.railway.app",
-      "deployment_id": "e0e199ed-0698-4ef5-a241-484f1a9cbb30",
-      "commit": "d96e18969a13b68f17fc6c2abe0b7b4421820911",
+      "deployment_id": "e3870024-1cdf-4990-9519-37a9c78c8401",
+      "commit": "8f3d894c962bab40e131c723afa27e10272586fe",
       "status": "SUCCESS",
+      "replicas": "1/1 online",
+      "warnings": 0,
+      "critical_alerts": 0,
       "readiness": {
         "path": "/health/ready",
         "ready": true,
         "database": "connected"
-      }
+      },
+      "production_environment_found": false
     },
     "outboundos": {
       "environment": "production",
       "service": "outboundos-github",
+      "project": "noetfield-sales-agent",
       "repository": "Noetfield-Systems/OutboundOS",
       "branch": "main",
       "domain": "https://outboundos-github-production.up.railway.app",
-      "deployment_id": "6c47cfdd-82ca-40b5-b100-2dc84d9a5d32",
-      "commit": "41ff481f1c80b403494b206dc81c3067a14ad3f6",
+      "deployment_id": "814c9288-b169-473d-93fa-618659542271",
+      "commit": "4d4dd2ab6b96ea1a4090cfec300ef6c2b1515cd8",
       "status": "SUCCESS",
       "replica_status": "1/1 online",
+      "warnings": 0,
+      "critical_alerts": 0,
       "readiness": {
         "path": "/health/ready",
         "ready": true,
         "storage": "postgres",
         "version": "2.1"
       },
-      "public_routes_smoke_tested": [
-        "/",
-        "/fa",
-        "/app",
-        "/health"
-      ],
       "database": {
         "service": "Postgres",
-        "deployment_id": "727ef475-8c60-49e3-8ecf-8b39da07699a",
+        "deployment_id": "727ef475-8c60-49e3-8ecf-8b4bc371b7b6",
         "status": "SUCCESS",
-        "version": "PostgreSQL 18.7",
+        "replica_status": "1/1 online",
         "persistent_volume_id": "a9e9a9f7-4e5b-4444-bb5d-85fd82b1a113",
         "persistent_volume_size_mb": 5000,
-        "existing_data_preserved": true,
-        "log_evidence": [
-          "Database directory appears to contain a database; Skipping initialization",
-          "database system is ready to accept connections"
-        ]
+        "existing_data_preserved": true
       },
       "scheduler": {
         "service": "outboundos-worker",
@@ -199,7 +200,7 @@
         "cron_schedule": "0 0 1 1 *",
         "invokes_agent_run": false,
         "activated": false,
-        "reason": "Agent cycle can send initial campaigns as well as follow-ups; external email sending was not authorized during remediation."
+        "reason": "Agent cycle can send initial campaigns as well as follow-ups; no outbound email sends were authorized during remediation."
       }
     }
   },
@@ -208,7 +209,9 @@
     "gmail_send_or_mailbox_mutations_verified": false,
     "all_201_historical_threads_and_attachments_reviewed": false,
     "company_os_production_deployment_verified": false,
-    "outboundos_production_deployment_verified": false,
+    "company_os_staging_deployment_verified": true,
+    "fieldwork_production_deployment_verified": true,
+    "outboundos_production_deployment_verified": true,
     "external_messages_sent_during_remediation": false,
     "outboundos_scheduled_agent_worker_activated": false
   }
