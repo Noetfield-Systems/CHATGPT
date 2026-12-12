@@ -2,7 +2,7 @@
   "id": "INC-2026-12-12-001",
   "date": "2026-12-12",
   "severity": "SEV-1",
-  "status": "OBSERVED_RUNTIME_UNVERIFIED",
+  "status": "PARTIALLY_REMEDIATED_SELECTED_RUNTIME_PATHS_VERIFIED",
   "primary_failure": "false_positive_email_prioritization_and_founder_attention_waste",
   "related_incidents": [
     "INC-2026-12-08-001",
@@ -66,5 +66,67 @@
   ],
   "regression_suite": "tests/fixtures/email-followup-roi-cases.json",
   "regression_test": "tests/test_email_followup_regressions.py",
-  "runtime_regression_verified": false
+  "runtime_regression_verified": false,
+  "runtime_verification_scope": {
+    "verified_repositories": [
+      "OutboundOS",
+      "Fieldwork",
+      "Company-OS",
+      "EMAIL specialist routing"
+    ],
+    "not_verified": [
+      "hosted ChatGPT runtime policy application",
+      "Gmail sender or mailbox mutations",
+      "production deployment readback",
+      "all historical Gmail messages and attachments"
+    ],
+    "external_communication_sent_during_remediation": false
+  },
+  "implementation_evidence": [
+    {
+      "repository": "OutboundOS",
+      "commit": "2f298cb4a94abb2371d7e77c59a823b3367b95b0",
+      "runs": [
+        [
+          "49021753494",
+          "success"
+        ],
+        [
+          "49021753502",
+          "success"
+        ]
+      ]
+    },
+    {
+      "repository": "Fieldwork",
+      "commit": "0dee965619c78224947cffdda1446b9fa14b6368",
+      "runs": [
+        [
+          "49022118044",
+          "success"
+        ]
+      ]
+    },
+    {
+      "repository": "Company-OS",
+      "commit": "f3e7ef0c8fc39c3d061f90e7d1d56957bdc2bada",
+      "runs": [
+        [
+          "49022162624",
+          "success"
+        ]
+      ]
+    },
+    {
+      "repository": "EMAIL",
+      "commit": "b3dc03e497666e4329f71f559049b84c8f80bfb5",
+      "checks": [
+        [
+          "150784812214",
+          "success"
+        ]
+      ]
+    }
+  ],
+  "acceptance": "Keep open until production deployments are read back and external sending/recommendation integrations are verified against the same policy."
 }
