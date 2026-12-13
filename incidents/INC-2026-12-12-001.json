@@ -29,11 +29,32 @@
     "explicit_correction_not_applied_consistently_within_same_conversation"
   ],
   "case_dispositions": {
-    "ISC_AEGIS_2026_12_12": "WAIT_NO_ACTION_UNTIL_MATERIAL_BUYER_EVENT_OR_FOUNDER_INSTRUCTION",
+    "ISC_AEGIS_2026_12_12": "WAIT_NO_ACTION_UNTIL_MATERIAL_BUYER_EVENT_OR_FOUNDER_INSTRUCTION; evaluation in progress; no generic status check or subcontractor negotiation",
     "VENDOR_SOLICITATIONS_INCLUDING_MARQUEE": "IGNORE_OR_ABANDON_UNLESS_SPECIFIC_FOUNDER_NEED_AND_POSITIVE_NET_ROI",
-    "PREVIOUSLY_LISTED_EMAIL_THREADS": "DO_NOT_REACTIVATE_WITHOUT_NATIVE_CRM_DISPOSITION_AND_NEW_MATERIAL_EVIDENCE"
+    "PREVIOUSLY_LISTED_EMAIL_THREADS": "DO_NOT_REACTIVATE_WITHOUT_NATIVE_CRM_DISPOSITION_AND_NEW_MATERIAL_EVIDENCE",
+    "CARTA_RFP_SUBMITTED_ACKNOWLEDGED": "WAIT_FOR_BUYER_EVALUATION_OR_CLARIFICATION; receipt is not award or revenue",
+    "CANTON_SECURITY_RFQ_2026_12_10": "NO_ACTION_EXPIRED_DEADLINE; no late generic follow-up",
+    "KENTUCKY_LEGAL_AID_RFP": "ABANDON_INELIGIBLE_CANADIAN_PRIME_CONFIGURATION; do not revive",
+    "HACR_WEBSITE_RFP": "NO_ACTION_EXPIRED_DEADLINE; submission not verified",
+    "LUND_RFP": "NO_ACTION_PENDING_NO_MATERIAL_LIVE_SUBMISSION_STEP_VERIFIED; inquiry/FAQ routing is not a contract",
+    "AEON_AI_RISK_MANAGEMENT": "CONDITIONAL_DELIVERY_CONTRACTOR_ONLY; 80-100 HOURS AND C$20K PLUS HST CONDITIONAL ON FUNDING; NO WORK AUTHORIZED; WAIT FOR AWARD",
+    "ERABLE_AI_GOVERNANCE": "CONDITIONAL_DELIVERY_CONTRACTOR_ONLY; OTHER_TEAM_EXCLUSIVITY_FOR_CURRENT_BID; WAIT_FOR_AWARD_OR_SPECIFIC_FUNDED_CLIENT",
+    "WEBISOFT": "COMPETING_BIDDER_ALREADY_SUBMITTED; NOT_BUYER; NO_ACTION",
+    "FARAZ_OSTOR": "TERMINAL_WITHDRAWAL; DO_NOT_LIST_OR_REFERENCE_CANDIDATE",
+    "NEC_X_ELEV_X": "PROGRAM_NOT_CUSTOMER; DECEMBER_11_APPLICATION_DEADLINE_PASSED; NO_APPLICATION_RECEIPT_VERIFIED",
+    "LIGHTSPEED_X_SERIES": "COMMERCIAL_PARTNER_ROUTE_DECLINED; SUPPORT_TICKETS_CLOSED_FOR_INACTIVITY; NO_FOLLOW_UP",
+    "JUDGEME_MCP_FOUNDRY": "CONDITIONAL_CHANNEL_PATH_PENDING_MERCHANT_OAUTH_LIVE_EVIDENCE_AND_PROVIDER_QA; NO_PARTNER_APPROVAL_OR_REVENUE",
+    "TOKENMINDS": "VENDOR/DELIVERY_PROVIDER; CURRENT_CLIENT_WORK_FULLY_COVERED; ABANDON_PROVIDER_MATCHING",
+    "MARQUEE_AND_LEADGEN_VENDORS": "IGNORE_OR_ABANDON_UNLESS_SPECIFIC_FOUNDER_PROCUREMENT_NEED_AND_POSITIVE_NET_ROI",
+    "OPENAI_PARTNER_NETWORK": "REGISTERED_MEMBER_ONLY; NOT_AWARDED_PARTNER; PUBLIC_PARTNER_CLAIM_NOT_AUTHORIZED",
+    "BC_CAPITAL_RAISING_INDEX": "DIRECTORY_LISTING_ONLY; NO_INVESTOR_INTRODUCTION_OR_CAPITAL_COMMITMENT_VERIFIED",
+    "GITHUB_ENTERPRISE_BILLING_DISPUTE": "ADMINISTRATIVE_COST_RECOVERY; US$55.07_REFUND_REQUESTED; BILLING_HANDOFF_ASSIGNED_DEC_11; WAIT_FOR_NAMED_HANDOFF",
+    "GADGET_CONTINUITY": "WAIT_FOR_COUNTERPARTY_TO_INITIATE; EXPLORATORY_REPLY_ONLY; NO_PURCHASE_OR_FINANCING_COMMITMENT",
+    "FOXY_BAMBORA_MIGRATION": "AUTOMATED_ACKNOWLEDGMENT_ONLY; NO_BUYER_WORK_PACKAGE_CONFIRMED",
+    "MCPRUSH": "MARKETPLACE_DIRECTORY_RESPONSE; NOT_A_REVIEW_SERVICE_OR_BUYER; NO_ACTION",
+    "SUBMIAPP": "VENDOR_SOLICITATION_FOR_DIRECTORY_SUBMISSION_SERVICE; NO_FOUNDER_PROCUREMENT_NEED_EVIDENCED"
   },
-  "evidence_limits": "Historical Gmail and prior-chat search is not an exhaustive raw mailbox audit. Current conversation evidence establishes recommendation/classification errors only; no external send or monetary loss is established.",
+  "evidence_limits": "The 60-day Gmail search was fully paginated and returned 395 distinct thread IDs with 525 message-count totals in thread metadata. The initial 201-thread resultCountEstimate was inconsistent with the complete paginated result and is superseded. Selected commercial/procurement/partner/billing/vendor threads were fetched and classified in detail; the complete 395-thread set was not exhaustively read message-by-message, and attachments were not exhaustively downloaded or reviewed. No live Gmail send, draft mutation, label mutation, mailbox mutation, CRM mutation or financial loss is established by this audit.",
   "canonical_policy": "../policies/FOUNDER-ECONOMIC-ATTENTION-ROI-v1.json",
   "runtime_enforcement_verified": false,
   "conversation_specific_observations": [
@@ -79,13 +100,24 @@
     "not_verified": [
       "hosted ChatGPT runtime policy application in future conversations",
       "live Gmail production mailbox reads, Gmail sender invocation, sending or mailbox mutation",
-      "all original 201 historical Gmail search results and their attachments",
+      "all 395 historical Gmail thread bodies and all 525 messages exhaustively reviewed",
+      "all Gmail attachments downloaded or inspected",
       "Company OS production deployment/readback",
       "Agent Fabric production deployment/readback",
       "authenticated live POST /api/machines/invoke readback on the deployed canary",
       "OutboundOS scheduled agent worker execution (deliberately dormant)"
     ],
-    "external_communication_sent_during_remediation": false
+    "external_communication_sent_during_remediation": false,
+    "gmail_inventory": {
+      "query": "newer_than:60d",
+      "pages": 8,
+      "distinct_threads": 395,
+      "messages_from_metadata": 525,
+      "exhaustively_read": false,
+      "attachments_reviewed": false,
+      "initial_estimate": 201,
+      "initial_estimate_superseded": true
+    }
   },
   "implementation_evidence": [
     {
@@ -156,7 +188,7 @@
       ]
     }
   ],
-  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending. Sina Founder OS doctrine resolution and the three Agent Fabric commercial/Gmail queue operations pass canonical CI run 49068740165, including 19/19 commercial-machine tests and seven Founder-attention regression cases. The actual standalone Agent Fabric FastAPI app is deployed to its existing Railway staging canary sina-p1-fabric-canary from main commit b3182525247c75e91bb95a796e1d2ee2204faf1c; the deployed commit is two commits ahead of the CI-tested policy/runtime commit da2a4c6, and the only intervening changed files are the Fabric private-source-export workflow and AGENTS.md. Railway deployment 5ff171cd-db66-4a12-a0ef-5c29555dd92e succeeded; the service is online 1/1 with zero warnings/critical alerts, the existing 512 MB /data volume is preserved, and runtime logs show application startup complete, GET /healthz 200 OK, and GET / 200 OK. The authenticated live /api/machines/invoke route has not yet been functionally invoked; the 19/19 tests exercise the same source adapter and Gmail queue logic in CI. Agent Fabric production deployment is not verified. The separate sina-founder-os-staging service is the Founder OS control plane, not Agent Fabric; the separate sina-company-floor production service runs /apps/company_floor and is not Agent Fabric or Company OS production. OutboundOS scheduled worker remains deliberately dormant. Hosted ChatGPT policy enforcement, live Gmail provider/sender/mailbox mutation enforcement, exhaustive review of the original 201-thread search set and attachments, and Company OS production deployment remain unverified. No external messages were sent.",
+  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending. Sina Founder OS doctrine resolution and the three Agent Fabric commercial/Gmail queue operations pass canonical CI run 49068740165, including 19/19 commercial-machine tests and seven Founder-attention regression cases. The actual standalone Agent Fabric FastAPI app is deployed to its existing Railway staging canary sina-p1-fabric-canary from main commit b3182525247c75e91bb95a796e1d2ee2204faf1c; the deployed commit is two commits ahead of the CI-tested policy/runtime commit da2a4c6, and the only intervening changed files are the Fabric private-source-export workflow and AGENTS.md. Railway deployment 5ff171cd-db66-4a12-a0ef-5c29555dd92e succeeded; the service is online 1/1 with zero warnings/critical alerts, the existing 512 MB /data volume is preserved, and runtime logs show application startup complete, GET /healthz 200 OK, and GET / 200 OK. The authenticated live /api/machines/invoke route has not yet been functionally invoked; the 19/19 tests exercise the same source adapter and Gmail queue logic in CI. Agent Fabric production deployment is not verified. The separate sina-founder-os-staging service is the Founder OS control plane, not Agent Fabric; the separate sina-company-floor production service runs /apps/company_floor and is not Agent Fabric or Company OS production. OutboundOS scheduled worker remains deliberately dormant. Hosted ChatGPT policy enforcement, live Gmail provider/sender/mailbox mutation enforcement, exhaustive review of the original 201-thread search set and attachments, and Company OS production deployment remain unverified. No external messages were sent. Gmail audit update: the exact 60-day query was fully paginated (8 pages), returning 395 distinct thread IDs and 525 total messages from thread metadata, superseding the first-page estimate of 201. 56 candidates were identified for targeted thread retrieval. Material dispositions now recorded include ISC/AEGIS WAIT in evaluation; CARTA receipt WAIT; contractor offers as conditional outgoing costs; Faraz withdrawal terminal; KLA eligibility terminal; Judge.me conditional provider-QA channel; OpenAI Registered status only; vendor solicitations ignored; and GitHub billing refund as separate administrative cost recovery awaiting the assigned handoff. All 395 thread bodies and all attachments were not exhaustively reviewed. No email, draft, mailbox, CRM or Attio mutations were made.",
   "deployment_readback": {
     "fieldwork": {
       "environment": "production",
@@ -325,7 +357,14 @@
     "agent_fabric_production_deployment_verified": false,
     "external_messages_sent_during_remediation": false,
     "outboundos_scheduled_agent_worker_activated": false,
-    "agent_fabric_authenticated_machine_api_invocation_verified": false
+    "agent_fabric_authenticated_machine_api_invocation_verified": false,
+    "all_395_historical_thread_bodies_reviewed": false,
+    "all_525_message_bodies_reviewed": false,
+    "all_gmail_attachments_reviewed": false,
+    "gmail_inventory_paginated_and_reconciled": true,
+    "no_gmail_message_or_draft_mutation": true,
+    "no_attio_crm_mutation": true,
+    "no_external_emails_sent": true
   },
   "central_founder_os_readback": {
     "repository": "Noetfield-Systems/sina_founder_os",
@@ -413,5 +452,49 @@
       "full_checkout_and_isolated_wheel": true
     },
     "boundary": "Repository contract, fixtures, draft dispositions and tests are verified. Hosted ChatGPT automatic pre-read and live Gmail connector/provider behavior remain unverified."
+  },
+  "gmail_audit": {
+    "audit_date": "2026-12-12",
+    "query": "newer_than:60d",
+    "pagination_pages": 8,
+    "search_returned_distinct_thread_ids": 395,
+    "message_count_sum_from_thread_metadata": 525,
+    "thread_count_distribution": {
+      "one_message": 323,
+      "two_messages": 47,
+      "three_messages": 9,
+      "four_messages": 9,
+      "five_or_more_messages": 7
+    },
+    "latest_summary_sent_only_threads": 137,
+    "inbox_label_threads": 258,
+    "initial_result_count_estimate": 201,
+    "initial_estimate_status": "SUPERSEDED_BY_FULL_PAGINATION; ESTIMATE DID NOT MATCH THE 395 DISTINCT RETURNED THREAD IDS",
+    "candidate_thread_metadata_filter_count": 56,
+    "detailed_fetch_scope": "Selected procurement, vendor, provider, partner, billing, and material counterparty threads were fetched using Gmail get_thread; several large tool responses were truncated and priority threads were individually re-read where required.",
+    "all_395_thread_bodies_exhaustively_read": false,
+    "all_525_messages_exhaustively_read": false,
+    "all_attachments_downloaded_or_reviewed": false,
+    "omission_reasons_reported_by_search": [],
+    "key_findings": [
+      "137 latest-summary SENT-only threads are not buyer replies or follow-up triggers by themselves.",
+      "ISC/AEGIS remains Evaluation in Process; no generic follow-up and no subcontractor negotiation before award.",
+      "CARTA proposal receipt and eligibility confirmation do not establish award, contract or collected cash.",
+      "Conditional Aeon/ÉRABLE contractor availability and quoted fees are outgoing delivery costs, not buyer revenue.",
+      "Faraz explicitly withdrew and prohibited listing/reference; preserve terminal exclusion.",
+      "Kentucky Legal Aid replied Canadian prime submission is not eligible; preserve terminal disqualification.",
+      "Judge.me is a genuine conditional distribution/integration pathway, but merchant OAuth evidence, provider QA submission and approval are outstanding.",
+      "OpenAI Partner Network status is Registered only; partner award/public partner claims are not authorized by that status.",
+      "GitHub Enterprise cancellation/refund request is administrative cost recovery, not sales; billing handoff assigned Dec 11 and the prudent state on Dec 12 is WAIT for the named billing handoff.",
+      "Vendor and agency pitches, including lead-generation, directory-submission and token-marketing services, remain vendor solicitations absent a specific Founder procurement need and evidenced positive net ROI.",
+      "The Capital Raising Index listing is a directory listing; no investor commitment or cash was established."
+    ],
+    "no_follow_up_generated_by_this_audit": true,
+    "no_email_sent": true,
+    "no_draft_mutated": true,
+    "no_mailbox_mutated": true,
+    "no_crm_mutated": true,
+    "cash_collected_from_these_threads": 0,
+    "note": "Thread-message counts are Gmail search metadata, not a statement that all message bodies or attachments were read. Zero cash is a statement only about the reviewed correspondence outcomes, not the company's total revenue."
   }
 }
