@@ -2,7 +2,7 @@
   "id": "INC-2026-12-12-001",
   "date": "2026-12-12",
   "severity": "SEV-1",
-  "status": "PARTIALLY_REMEDIATED_OUTBOUNDOS_FIELDWORK_PRODUCTION_COMPANY_OS_STAGING_AGENT_FABRIC_STAGING_GLOBAL_HOSTED_CHATGPT_GMAIL_UNVERIFIED",
+  "status": "PARTIALLY_REMEDIATED_CENTRAL_FOUNDER_OS_AGENT_FABRIC_STAGING_LIVE_OUTBOUNDOS_FIELDWORK_PRODUCTION_COMPANY_OS_STAGING_WORKER_DORMANT_GMAIL_PROVIDER_UNVERIFIED",
   "primary_failure": "false_positive_email_prioritization_and_founder_attention_waste",
   "related_incidents": [
     "INC-2026-12-08-001",
@@ -69,15 +69,15 @@
   "runtime_regression_verified": true,
   "runtime_verification_scope": {
     "verified_repositories": [
-      "OutboundOS — CI-tested; production deployment and one-use decision-bound dispatch gate read back",
+      "OutboundOS — CI-tested; production deployment and one-use Founder decision-bound follow-up dispatch gate read back",
       "Fieldwork — CI-tested; production deployment and decision-gated task/WorkPacket mutations read back",
       "Company-OS — CI-tested; staging deployment and decision-gated workflow read back",
-      "EMAIL — specialist routing CI-tested; send_authorized:false",
-      "sina_founder_os / Agent Fabric — founder doctrine resolver test + 19/19 commercial-machine tests + current Railway staging deployment read back"
+      "EMAIL — specialist routing and pre-send contract CI-tested; sender remains unauthorized/unavailable",
+      "sina_founder_os / Agent Fabric — Founder doctrine resolver and 19/19 commercial machine tests passed; seven Founder-attention regressions passed; current main-branch Railway staging deployment read back online"
     ],
     "not_verified": [
       "hosted ChatGPT runtime policy application in future conversations",
-      "live Gmail production mailbox reads, Gmail sender invocation, sending or mailbox mutation",
+      "live Gmail production mailbox reads, actual sender invocation, sending or mailbox mutation",
       "all original 201 historical Gmail search results and their attachments",
       "Company OS production deployment/readback",
       "Sina Founder OS / Agent Fabric production deployment/readback",
@@ -154,7 +154,7 @@
       ]
     }
   ],
-  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending. Sina Founder OS doctrine resolution and the three Agent Fabric commercial/Gmail queue operations are covered by successful canonical CI run 49068740165, including 19/19 commercial-machine tests and seven Founder-attention regression cases. The Agent Fabric service is deployed to Railway staging on main commit da2a4c6bb677f8a635517e58617767071220cc13 and is online 1/1 with zero current warnings/critical alerts; last-hour service telemetry has zero 5xx responses. Agent Fabric production deployment is not verified. The separate Company Floor production service uses root /apps/company_floor and is not counted as Agent Fabric production. OutboundOS scheduled worker remains deliberately dormant. Hosted ChatGPT policy enforcement, live Gmail provider/sender/mailbox mutation enforcement, exhaustive review of the original 201-thread search set and attachments, and Company OS production deployment remain unverified. No external messages were sent.",
+  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing and pre-send contract are CI-tested and remain non-sending. Sina Founder OS doctrine resolution, Agent Fabric commercial_action_priority, commercial_batch and gmail_connector_batch safeguards passed the latest canonical CI run 49068848815 (19/19 commercial-machine tests plus seven Founder-attention regression cases). The latest main-branch commit 23bf5fb21ae54535e632dc8ecfa0d231171a5dfb is live on the existing Sina Founder OS Railway staging service: deployment 5f33876a-1b2e-450c-a2b3-ddc388f2a493 SUCCESS, 1/1 replica, no warnings, critical alerts or pending work. Last-hour service telemetry records zero 5xx; the decision endpoint has 478 2xx and 16 4xx responses. Agent Fabric production deployment is not verified. OutboundOS scheduled worker remains deliberately dormant. Hosted ChatGPT policy enforcement, live Gmail provider/sender/mailbox mutation enforcement, exhaustive review of the original 201-thread search set and attachments, and Company OS production deployment remain unverified. No external messages were sent.",
   "deployment_readback": {
     "fieldwork": {
       "environment": "production",
@@ -236,39 +236,32 @@
       "branch": "main",
       "domain": "https://sina-founder-os-staging-staging.up.railway.app",
       "healthcheck_path": "/healthz",
-      "deployment_id": "31ac915a-bccb-4772-966d-ebb316dbef20",
-      "commit": "da2a4c6bb677f8a635517e58617767071220cc13",
+      "deployment_id": "5f33876a-1b2e-450c-a2b3-ddc388f2a493",
+      "commit": "23bf5fb21ae54535e632dc8ecfa0d231171a5dfb",
       "status": "SUCCESS",
       "service_state": "online",
       "replicas": "1/1 running; 0 crashed",
-      "service_warnings": 0,
-      "service_critical_alerts": 0,
-      "pending_environment_work": 0,
+      "warnings": 0,
+      "critical_alerts": 0,
+      "pending_work": 0,
+      "ci_run": 49068848815,
+      "ci_status": "SUCCESS",
+      "ci_url": "https://github.com/Noetfield-Systems/sina_founder_os/actions/runs/49068848815",
+      "commercial_machine_tests": "19/19 passed",
+      "founder_attention_regressions": 7,
       "http_last_hour": {
-        "total": 852,
-        "success_2xx": 797,
-        "client_4xx": 55,
+        "total": 842,
+        "success_2xx": 785,
+        "client_4xx": 57,
         "server_5xx": 0
       },
-      "agent_decision_path_last_hour": {
-        "total": 502,
-        "success_2xx": 486,
+      "agent_decision_last_hour": {
+        "total": 494,
+        "success_2xx": 478,
         "client_4xx": 16,
         "server_5xx": 0
       },
-      "regression_ci_run": 49068740165,
-      "regression_ci_status": "SUCCESS",
-      "commercial_machine_tests": "19/19 passed",
-      "founder_attention_cases": 7,
-      "regression_ci_url": "https://github.com/Noetfield-Systems/sina_founder_os/actions/runs/49068740165",
-      "verified_operations": [
-        "commercial_action_priority",
-        "commercial_batch",
-        "gmail_connector_batch"
-      ],
-      "hosted_chatgpt_enforcement": false,
-      "live_gmail_send_or_mailbox_mutation": false,
-      "external_messages_sent": false
+      "production_deployment_verified": false
     },
     "company_floor_production": {
       "project": "sina-company-floor",
@@ -295,9 +288,10 @@
     "company_os_staging_deployment_verified": true,
     "fieldwork_production_deployment_verified": true,
     "outboundos_production_deployment_verified": true,
+    "agent_fabric_staging_deployment_verified": true,
+    "agent_fabric_production_deployment_verified": false,
     "external_messages_sent_during_remediation": false,
-    "outboundos_scheduled_agent_worker_activated": false,
-    "agent_fabric_production_deployment_verified": false
+    "outboundos_scheduled_agent_worker_activated": false
   },
   "central_founder_os_readback": {
     "repository": "Noetfield-Systems/sina_founder_os",
@@ -309,38 +303,52 @@
       "commercial_batch",
       "gmail_connector_batch"
     ],
-    "ci_run_id": 49068740165,
-    "ci_url": "https://github.com/Noetfield-Systems/sina_founder_os/actions/runs/49068740165",
+    "ci_run_id": 49068848815,
+    "ci_url": "https://github.com/Noetfield-Systems/sina_founder_os/actions/runs/49068848815",
     "ci_status": "SUCCESS",
     "commercial_machine_test_count": 19,
     "founder_attention_regression_cases": 7,
     "doctrine_resolver_test": "passed in same CI run",
-    "main_commit": "da2a4c6bb677f8a635517e58617767071220cc13",
-    "main_commit_url": "https://github.com/Noetfield-Systems/sina_founder_os/commit/da2a4c6bb677f8a635517e58617767071220cc13",
+    "main_commit": "23bf5fb21ae54535e632dc8ecfa0d231171a5dfb",
+    "main_commit_url": "https://github.com/Noetfield-Systems/sina_founder_os/commit/23bf5fb21ae54535e632dc8ecfa0d231171a5dfb",
     "agent_fabric_adapter": "apps/agent_fabric/commercial_machines.py",
     "regression_tests": "apps/agent_fabric/tests/test_commercial_machines.py",
     "production_deployment_verified": false,
-    "staging_deployment_id": "31ac915a-bccb-4772-966d-ebb316dbef20",
-    "staging_deployment_commit": "da2a4c6bb677f8a635517e58617767071220cc13",
+    "staging_project": "noetfield-agent-workforce",
+    "staging_environment": "staging",
+    "staging_service": "sina-founder-os-staging",
+    "staging_domain": "https://sina-founder-os-staging-staging.up.railway.app",
+    "staging_deployment_id": "5f33876a-1b2e-450c-a2b3-ddc388f2a493",
+    "staging_deployment_commit": "23bf5fb21ae54535e632dc8ecfa0d231171a5dfb",
+    "staging_deployment_status": "SUCCESS",
     "staging_service_state": "online",
     "staging_replica_status": "1/1 running; 0 crashed",
     "staging_warnings": 0,
     "staging_critical_alerts": 0,
     "staging_pending_work": 0,
     "staging_healthcheck_path": "/healthz",
+    "staging_healthcheck_runtime_log": "GET /healthz observed at 2026-12-13T04:53:45.495Z during startup; healthcheck log only, not a separate independent browser probe",
     "staging_http_last_hour": {
-      "total": 852,
-      "success_2xx": 797,
-      "client_4xx": 55,
+      "total": 842,
+      "success_2xx": 785,
+      "success_3xx": 0,
+      "client_4xx": 57,
       "server_5xx": 0
     },
     "agent_decision_http_last_hour": {
-      "total": 502,
-      "success_2xx": 486,
+      "total": 494,
+      "success_2xx": 478,
+      "success_3xx": 0,
       "client_4xx": 16,
       "server_5xx": 0
     },
-    "rollout_observation": "Railway deploy logs show short-lived 499 client disconnects during container replacement, followed by successful agent-decision 200 responses. Last-hour service telemetry records zero 5xx; 4xx responses are client errors and are not described as successful requests."
+    "agent_feedback_http_last_hour": {
+      "total": 32,
+      "success_2xx": 0,
+      "client_4xx": 32,
+      "server_5xx": 0
+    },
+    "rollout_observation": "Latest deployment is SUCCESS with 1/1 replica online and no pending work. Runtime logs show multiple POST /api/v2/agent/decision HTTP 200 after rollout. Earlier container replacement/cold-start generated transient 499 client disconnects on Company Floor/Brain polling routes. Last-hour service telemetry records zero 5xx. Feedback endpoint 4xx counts are recorded as client responses and are not represented as successful feedback writes."
   },
   "email_pre_send_contract": {
     "canonical_repo": "https://github.com/Noetfield-Systems/EMAIL",
