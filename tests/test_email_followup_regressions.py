@@ -55,7 +55,8 @@ class EmailFollowupROIRegressionContractTests(unittest.TestCase):
         self.assertFalse(inventory["all_thread_bodies_exhaustively_read"])
         self.assertFalse(inventory["all_attachments_reviewed"])
         self.assertEqual(inventory["initial_result_count_estimate"], 201)
-        self.assertFalse(inventory["initial_estimate_reconciled"])
+        self.assertTrue(inventory["initial_estimate_superseded"])
+        self.assertFalse(inventory["initial_estimate_matched_full_pagination"])
 
 
 if __name__ == "__main__":
