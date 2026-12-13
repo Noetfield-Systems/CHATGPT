@@ -41,8 +41,21 @@ class EmailFollowupROIRegressionContractTests(unittest.TestCase):
         self.assertIn("NO_ACTION_IS_A_VALID_OPTIMAL_DECISION", invariants)
         self.assertIn("TERMINAL_DISPOSITION_PERSISTS_UNTIL_EXPLICIT_FOUNDER_REVERSAL", invariants)
 
-    def test_incident_marks_runtime_behavior_unverified(self):
-        self.assertFalse(self.incident.get("runtime_regression_verified", True))
+    def test_incident_separates_scoped_regression_from_global_enforcement(self):
+        self.assertTrue(self.incident.get("runtime_regression_verified", False))
+        self.assertFalse(self.incident.get("runtime_enforcement_verified", True))
+        self.assertIn("hosted ChatGPT runtime policy application in future conversations",
+                      self.incident["runtime_verification_scope"]["not_verified"])
+
+    def test_gmail_inventory_does_not_overstate_body_or_attachment_coverage(self):
+        inventory = self.suite["inventory_snapshot"]
+        self.assertEqual(inventory["unique_thread_ids"], 395)
+        self.assertEqual(inventory["total_message_count_from_thread_metadata"], 525)
+        self.assertEqual(inventory["pagination_pages"], 8)
+        self.assertFalse(inventory["all_thread_bodies_exhaustively_read"])
+        self.assertFalse(inventory["all_attachments_reviewed"])
+        self.assertEqual(inventory["initial_result_count_estimate"], 201)
+        self.assertFalse(inventory["initial_estimate_reconciled"])
 
 
 if __name__ == "__main__":
