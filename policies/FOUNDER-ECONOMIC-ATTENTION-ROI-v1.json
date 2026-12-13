@@ -169,7 +169,9 @@
       "COMPANY_OS",
       "OUTBOUNDOS",
       "FIELDWORK",
-      "SALES_AGENT"
+      "SALES_AGENT",
+      "SINA_FOUNDER_OS",
+      "AGENT_FABRIC"
     ],
     "does_not_create": [
       "NEW_CRM",
@@ -178,6 +180,41 @@
       "NEW_SENDER",
       "NEW_APPROVAL_GATE"
     ],
-    "authority_note": "This canonical policy is stored in the CHATGPT repository and consumed by selected repository-owned runtime paths where verified. It does not modify hosted ChatGPT system instructions, does not itself prove adoption by every consumer, and does not replace consumer-specific deployment and regression receipts."
+    "authority_note": "The policy is loaded by the existing Sina Founder OS policy resolver and enforced by the selected Agent Fabric commercial machine adapter, with CI and staging deployment evidence listed in scope.runtime_adoption. Repository records do not change hosted ChatGPT system instructions and do not prove adoption by every consumer. Each runtime requires its own invocation, regression, deployment and external-effect receipt.",
+    "runtime_adoption": {
+      "verified": [
+        {
+          "repository": "Noetfield-Systems/sina_founder_os",
+          "component": "Founder policy resolver",
+          "proof": "CI run 49068740165; resolver test passed."
+        },
+        {
+          "repository": "Noetfield-Systems/sina_founder_os",
+          "component": "Agent Fabric commercial machine adapter",
+          "operations": [
+            "commercial_action_priority",
+            "commercial_batch",
+            "gmail_connector_batch"
+          ],
+          "proof": "CI run 49068740165; 19/19 commercial-machine tests passed."
+        },
+        {
+          "repository": "Noetfield-Systems/sina_founder_os",
+          "component": "Agent Fabric staging canary",
+          "service": "sina-p1-fabric-canary",
+          "deployment_id": "5ff171cd-db66-4a12-a0ef-5c29555dd92e",
+          "commit": "b3182525247c75e91bb95a796e1d2ee2204faf1c",
+          "healthcheck": "/healthz HTTP 200",
+          "environment": "staging"
+        }
+      ],
+      "not_verified": [
+        "authenticated POST /api/machines/invoke live canary invocation",
+        "Agent Fabric production deployment",
+        "hosted ChatGPT behavior in future conversations",
+        "live Gmail provider/sender/mailbox mutation enforcement",
+        "exhaustive historical Gmail message and attachment audit"
+      ]
+    }
   }
 }
