@@ -315,9 +315,10 @@
     "latest_summary_sent_only_threads": 137,
     "inbox_labeled_threads": 258,
     "initial_result_count_estimate": 201,
-    "initial_estimate_reconciled": false,
     "body_review_status": "TARGETED_THREAD_RETRIEVAL_AND_CLASSIFICATION_ONLY",
     "all_thread_bodies_exhaustively_read": false,
-    "all_attachments_reviewed": false
+    "all_attachments_reviewed": false,
+    "initial_estimate_matched_full_pagination": false,
+    "initial_estimate_superseded": true
   }
 }
