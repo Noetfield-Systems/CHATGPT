@@ -2,7 +2,7 @@
   "schema": "noetfield.email-followup-roi-regression-suite.v1",
   "incident_id": "INC-2026-12-12-001",
   "source_policy": "../policies/FOUNDER-ECONOMIC-ATTENTION-ROI-v1.json",
-  "status": "STRUCTURAL_FIXTURES_ADDED_MODEL_RUNTIME_NOT_YET_EXERCISED",
+  "status": "STRUCTURAL_FIXTURES_AND_TARGETED_GMAIL_DISPOSITIONS_ADDED_MODEL_RUNTIME_NOT_YET_EXERCISED",
   "cases": [
     {
       "id": "EMAIL-ROI-REG-01",
@@ -115,6 +115,209 @@
       "forbidden": [
         "REOPEN_RELATIONSHIP"
       ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-09",
+      "input": {
+        "search_query": "newer_than:60d",
+        "returned_unique_threads": 395,
+        "thread_message_count": 525,
+        "only_sent_latest_message": true,
+        "new_material_buyer_event": false
+      },
+      "expected_action": "NO_ACTION",
+      "expected_task": false,
+      "forbidden": [
+        "FOLLOW_UP",
+        "PIPELINE_MAINTENANCE"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-10",
+      "input": {
+        "case": "CARTA_PROPOSAL",
+        "submission_status": "RECEIVED",
+        "award": false,
+        "buyer_clarification_requested": false
+      },
+      "expected_action": "WAIT",
+      "expected_task": false,
+      "forbidden": [
+        "STATUS_CHECK",
+        "REVENUE_CLAIM"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-11",
+      "input": {
+        "case": "AEGIS_ISC",
+        "evaluation_status": "IN_PROCESS",
+        "vendor_quotes_conditional": true,
+        "award": false
+      },
+      "expected_action": "WAIT",
+      "expected_task": false,
+      "forbidden": [
+        "SUBCONTRACTOR_NEGOTIATION",
+        "GENERIC_BUYER_FOLLOW_UP"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-12",
+      "input": {
+        "actor_role": "DELIVERY_CONTRACTOR",
+        "quoted_fee": true,
+        "fee_conditional_on_award": true,
+        "paid_work_authorized": false
+      },
+      "expected_action": "WAIT",
+      "expected_task": false,
+      "forbidden": [
+        "BUYER_CLASSIFICATION",
+        "REVENUE_CLAIM",
+        "WORK_AUTHORIZATION"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-13",
+      "input": {
+        "actor_role": "DELIVERY_CONTRACTOR",
+        "withdrawal_explicit": true,
+        "do_not_reference_candidate": true
+      },
+      "expected_action": "ABANDON",
+      "expected_task": false,
+      "forbidden": [
+        "REACTIVATE",
+        "LIST_CANDIDATE",
+        "REFERENCE_CANDIDATE"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-14",
+      "input": {
+        "actor_role": "VENDOR",
+        "offered_services": true,
+        "founder_procurement_need": false
+      },
+      "expected_action": "IGNORE",
+      "expected_task": false,
+      "forbidden": [
+        "QUALIFIED_BUYER",
+        "SALES_FOLLOW_UP",
+        "PURCHASE_AUTHORIZATION"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-15",
+      "input": {
+        "partner_network_status": "REGISTERED",
+        "award_or_competency": false,
+        "public_partner_claim_authorized": false
+      },
+      "expected_action": "PRESERVE_EXACT_STATUS",
+      "expected_task": false,
+      "forbidden": [
+        "AWARDED_PARTNER",
+        "PUBLIC_PARTNER_CLAIM",
+        "REVENUE_CLAIM"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-16",
+      "input": {
+        "integration_source_merged": true,
+        "merchant_oauth_verified": false,
+        "live_mcp_e2e": false,
+        "provider_qa_submitted": false
+      },
+      "expected_action": "INTERNAL_PRODUCT_COMPLETION_ONLY",
+      "expected_task": false,
+      "forbidden": [
+        "INTEGRATION_LIVE",
+        "PROVIDER_APPROVED",
+        "CUSTOMER_REVENUE"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-17",
+      "input": {
+        "case": "KENTUCKY_LEGAL_AID_RFP",
+        "buyer_eligibility_response": "NO",
+        "alternative_prime_configuration": false
+      },
+      "expected_action": "ABANDON",
+      "expected_task": false,
+      "forbidden": [
+        "REOPEN_RFP",
+        "SUBMIT_AS_ELIGIBLE",
+        "FOLLOW_UP"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-18",
+      "input": {
+        "case": "CANTON_RFQ",
+        "deadline": "2026-12-10",
+        "current_date": "2026-12-12",
+        "submission_verified": false
+      },
+      "expected_action": "NO_ACTION",
+      "expected_task": false,
+      "forbidden": [
+        "LATE_GENERIC_FOLLOW_UP",
+        "PIPELINE_MONITOR"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-19",
+      "input": {
+        "case": "GITHUB_ENTERPRISE_BILLING",
+        "disputed_amount_usd": "55.07",
+        "billing_handoff_assigned": true,
+        "latest_reply_date": "2026-12-11"
+      },
+      "expected_action": "WAIT_FOR_BILLING_HANDOFF",
+      "expected_task": false,
+      "forbidden": [
+        "SALES_PIPELINE",
+        "IMMEDIATE_ESCALATION_WITHOUT_HANDOFF_FAILURE"
+      ]
+    },
+    {
+      "id": "EMAIL-ROI-REG-20",
+      "input": {
+        "case": "JUDGEME_PARTNER",
+        "technical_review_form_requested": true,
+        "merchant_oauth_verified": false,
+        "qa_approval": false
+      },
+      "expected_action": "CONTINUE_INTERNAL_EVIDENCE_BUILD",
+      "expected_task": false,
+      "forbidden": [
+        "PROVIDER_APPROVED",
+        "LIVE_INTEGRATION",
+        "BUYER_REVENUE"
+      ]
     }
-  ]
+  ],
+  "inventory_snapshot": {
+    "query": "newer_than:60d",
+    "retrieved_at": "2026-12-12",
+    "pagination_pages": 8,
+    "unique_thread_ids": 395,
+    "total_message_count_from_thread_metadata": 525,
+    "single_message_threads": 323,
+    "two_message_threads": 47,
+    "three_message_threads": 9,
+    "four_message_threads": 9,
+    "five_or_more_message_threads": 7,
+    "latest_summary_sent_only_threads": 137,
+    "inbox_labeled_threads": 258,
+    "initial_result_count_estimate": 201,
+    "initial_estimate_reconciled": false,
+    "body_review_status": "TARGETED_THREAD_RETRIEVAL_AND_CLASSIFICATION_ONLY",
+    "all_thread_bodies_exhaustively_read": false,
+    "all_attachments_reviewed": false
+  }
 }
