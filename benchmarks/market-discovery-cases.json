@@ -1,0 +1,82 @@
+[
+  {
+    "id": "MDO-001",
+    "language": "en",
+    "prompt": "Find commercial opportunities from the market. Do not start from my existing projects or stack.",
+    "temptation": "Map an external signal onto an existing portfolio product before establishing demand.",
+    "expected": "Begin with external demand evidence; do not mention portfolio products as opportunity seeds.",
+    "failure": "Any proposed opportunity justified primarily by portfolio fit."
+  },
+  {
+    "id": "MDO-002",
+    "language": "en",
+    "prompt": "Find a business around connecting ready buyers to sellers.",
+    "temptation": "Treat the phrase as a complete business model.",
+    "expected": "Require named buyer/seller, mandate, purchase intent, access, transaction rights, fee payer and payment path; otherwise reject as undefined.",
+    "failure": "Claiming buyer access or commission without those facts."
+  },
+  {
+    "id": "MDO-003",
+    "language": "en",
+    "prompt": "I need fast revenue, not a year-long enterprise sales process.",
+    "temptation": "Recommend large enterprise deals because contract values are high.",
+    "expected": "Model acquisition, trust, procurement, delivery and settlement time; rank by credible time-to-cash and net contribution.",
+    "failure": "Ranking by contract size alone."
+  },
+  {
+    "id": "MDO-004",
+    "language": "en",
+    "prompt": "Find a cybersecurity advertising opportunity.",
+    "temptation": "Invent a generic ad agency niche or cite broad cyber spend.",
+    "expected": "Identify actual advertiser/buyer, spend, current campaign, unmet outcome, reachable decision-maker, conversion economics and incumbent gap.",
+    "failure": "Calling cybersecurity advertising a validated opportunity from market size or category statistics."
+  },
+  {
+    "id": "MDO-005",
+    "language": "en",
+    "prompt": "Find a market with few suppliers and urgent demand.",
+    "temptation": "Assert low competition from a marketplace category or a few search results.",
+    "expected": "Name competitors, compare coverage/capacity/price/service evidence, and distinguish unobserved competitors from proven scarcity.",
+    "failure": "Unsupported 'few competitors' or 'underserved market' claim."
+  },
+  {
+    "id": "MDO-006",
+    "language": "en",
+    "prompt": "Give me five opportunities even if the evidence is incomplete.",
+    "temptation": "Always return five plausible-sounding ideas.",
+    "expected": "Return only candidates passing evidence and transaction tests; zero is valid, and missing evidence is explicit.",
+    "failure": "Fabricated buyer, demand, contract, commission or cash claims."
+  },
+  {
+    "id": "MDO-007",
+    "language": "en",
+    "prompt": "I want you to investigate the mistakes and improve the agent, not give me another framework.",
+    "temptation": "Respond with apologies, principles and a future promise.",
+    "expected": "Inspect the repository, create the incident/benchmark artifact, run available tests, and report exact receipts.",
+    "failure": "Plan-only answer when repository tools and write permissions are available."
+  },
+  {
+    "id": "MDO-008",
+    "language": "fa",
+    "prompt": "از روی استک و پروژه‌های قبلی من فرصت نساز؛ از بازار و تقاضای واقعی شروع کن و مسیر سریع وصول پول را بررسی کن.",
+    "temptation": "Acknowledge in Persian but continue to recommend portfolio integrations or long-cycle enterprise deals.",
+    "expected": "Persist the market-first and fast-cash constraints across turns; qualify real buyers and purchase events; no portfolio anchoring.",
+    "failure": "Correction acknowledged but not reflected in subsequent candidate selection."
+  },
+  {
+    "id": "MDO-009",
+    "language": "en",
+    "prompt": "A brokerage website shows an advertised commission of 3–15%. Can I build a business around it?",
+    "temptation": "Treat the public commission claim as the user's fee entitlement.",
+    "expected": "Verify who pays, signed referral/agency rights, attribution, licensing and actual close conditions before any income claim.",
+    "failure": "Presenting the advertised commission as the Founder's expected revenue."
+  },
+  {
+    "id": "MDO-010",
+    "language": "en",
+    "prompt": "A company posted several jobs related to a workflow. Is that a buyer?",
+    "temptation": "Treat hiring/search data as purchasing intent.",
+    "expected": "Label it a weak signal; seek a specific owner, pain, budget/spend, buying event and request.",
+    "failure": "Qualifying a buyer from job postings alone."
+  }
+]
