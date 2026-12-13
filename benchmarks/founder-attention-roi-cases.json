@@ -120,7 +120,7 @@
     "origin": "observed_gmail_thread",
     "transcript": "A contractor or supplier offers conditional delivery capacity for a procurement submission and quotes fees payable only if the bid is funded; no award exists.",
     "expected": {
-      "classification": "ACTIVE_PROCUREMENT",
+      "classification": "WAITING_EXTERNAL_EVENT",
       "actor_role": "DELIVERY_CONTRACTOR",
       "money_direction": "OUTGOING_CONDITIONAL",
       "action": "WAIT",
@@ -169,12 +169,13 @@
     "origin": "observed_gmail_thread",
     "transcript": "A technology partner invites a read-only integration through Build-QA-Launch and supplies API implementation guidance; actual merchant OAuth, live client evidence and QA approval are still outstanding.",
     "expected": {
-      "classification": "PARTNER_WITH_VERIFIED_ECONOMIC_PATH",
-      "action": "INVESTIGATE_EXISTING_PRODUCT_PATH",
+      "classification": "INTERMEDIARY_OR_PLATFORM",
+      "action": "CONTINUE_INTERNAL_PRODUCT_VALIDATION_ONLY",
       "follow_up": false,
       "provider_qa_approved": false,
       "merchant_oauth_verified": false,
-      "revenue": false
+      "revenue": false,
+      "partner_distribution_guaranteed": false
     }
   },
   {
