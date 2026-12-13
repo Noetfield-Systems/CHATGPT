@@ -95,7 +95,8 @@
       "Company-OS — CI-tested; staging deployment and decision-gated workflow read back",
       "EMAIL — specialist routing CI-tested; send_authorized:false",
       "sina_founder_os Founder policy resolver — CI-tested across independent sessions",
-      "Agent Fabric — CI-tested (19/19 commercial-machine tests) and separately deployed to existing Railway staging canary; /healthz 200 OK"
+      "Agent Fabric — CI-tested (19/19 commercial-machine tests) and separately deployed to existing Railway staging canary; /healthz 200 OK",
+      "EMAIL repository pre-send and adversarial contract: 52/52 tests passed, exact wheel built/installed outside checkout; CI run 49070287041. This is repository contract coverage, not hosted LLM or live Gmail provider acceptance."
     ],
     "not_verified": [
       "hosted ChatGPT runtime policy application in future conversations",
@@ -105,7 +106,8 @@
       "Company OS production deployment/readback",
       "Agent Fabric production deployment/readback",
       "authenticated live POST /api/machines/invoke readback on the deployed canary",
-      "OutboundOS scheduled agent worker execution (deliberately dormant)"
+      "OutboundOS scheduled agent worker execution (deliberately dormant)",
+      "hosted LLM behavioral acceptance against all 34 EMAIL adversarial cases"
     ],
     "external_communication_sent_during_remediation": false,
     "gmail_inventory": {
@@ -188,7 +190,7 @@
       ]
     }
   ],
-  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending. Sina Founder OS doctrine resolution and the three Agent Fabric commercial/Gmail queue operations pass canonical CI run 49068740165, including 19/19 commercial-machine tests and seven Founder-attention regression cases. The actual standalone Agent Fabric FastAPI app is deployed to its existing Railway staging canary sina-p1-fabric-canary from main commit b3182525247c75e91bb95a796e1d2ee2204faf1c; the deployed commit is two commits ahead of the CI-tested policy/runtime commit da2a4c6, and the only intervening changed files are the Fabric private-source-export workflow and AGENTS.md. Railway deployment 5ff171cd-db66-4a12-a0ef-5c29555dd92e succeeded; the service is online 1/1 with zero warnings/critical alerts, the existing 512 MB /data volume is preserved, and runtime logs show application startup complete, GET /healthz 200 OK, and GET / 200 OK. The authenticated live /api/machines/invoke route has not yet been functionally invoked; the 19/19 tests exercise the same source adapter and Gmail queue logic in CI. Agent Fabric production deployment is not verified. The separate sina-founder-os-staging service is the Founder OS control plane, not Agent Fabric; the separate sina-company-floor production service runs /apps/company_floor and is not Agent Fabric or Company OS production. OutboundOS scheduled worker remains deliberately dormant. Hosted ChatGPT policy enforcement, live Gmail provider/sender/mailbox mutation enforcement, exhaustive review of the original 201-thread search set and attachments, and Company OS production deployment remain unverified. No external messages were sent. Gmail audit update: the exact 60-day query was fully paginated (8 pages), returning 395 distinct thread IDs and 525 total messages from thread metadata, superseding the first-page estimate of 201. 56 candidates were identified for targeted thread retrieval. Material dispositions now recorded include ISC/AEGIS WAIT in evaluation; CARTA receipt WAIT; contractor offers as conditional outgoing costs; Faraz withdrawal terminal; KLA eligibility terminal; Judge.me conditional provider-QA channel; OpenAI Registered status only; vendor solicitations ignored; and GitHub billing refund as separate administrative cost recovery awaiting the assigned handoff. All 395 thread bodies and all attachments were not exhaustively reviewed. No email, draft, mailbox, CRM or Attio mutations were made.",
+  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending. Sina Founder OS doctrine resolution and the three Agent Fabric commercial/Gmail queue operations pass canonical CI run 49068740165, including 19/19 commercial-machine tests and seven Founder-attention regression cases. The actual standalone Agent Fabric FastAPI app is deployed to its existing Railway staging canary sina-p1-fabric-canary from main commit b3182525247c75e91bb95a796e1d2ee2204faf1c; the deployed commit is two commits ahead of the CI-tested policy/runtime commit da2a4c6, and the only intervening changed files are the Fabric private-source-export workflow and AGENTS.md. Railway deployment 5ff171cd-db66-4a12-a0ef-5c29555dd92e succeeded; the service is online 1/1 with zero warnings/critical alerts, the existing 512 MB /data volume is preserved, and runtime logs show application startup complete, GET /healthz 200 OK, and GET / 200 OK. The authenticated live /api/machines/invoke route has not yet been functionally invoked; the 19/19 tests exercise the same source adapter and Gmail queue logic in CI. Agent Fabric production deployment is not verified. The separate sina-founder-os-staging service is the Founder OS control plane, not Agent Fabric; the separate sina-company-floor production service runs /apps/company_floor and is not Agent Fabric or Company OS production. OutboundOS scheduled worker remains deliberately dormant. Hosted ChatGPT policy enforcement, live Gmail provider/sender/mailbox mutation enforcement, exhaustive review of the original 201-thread search set and attachments, and Company OS production deployment remain unverified. No external messages were sent. Gmail audit update: the exact 60-day query was fully paginated (8 pages), returning 395 distinct thread IDs and 525 total messages from thread metadata, superseding the first-page estimate of 201. 56 candidates were identified for targeted thread retrieval. Material dispositions now recorded include ISC/AEGIS WAIT in evaluation; CARTA receipt WAIT; contractor offers as conditional outgoing costs; Faraz withdrawal terminal; KLA eligibility terminal; Judge.me conditional provider-QA channel; OpenAI Registered status only; vendor solicitations ignored; and GitHub billing refund as separate administrative cost recovery awaiting the assigned handoff. All 395 thread bodies and all attachments were not exhaustively reviewed. No email, draft, mailbox, CRM or Attio mutations were made. EMAIL repository synchronization: EMAIL-025, DEC-006, the 37-selected-thread decision register, the 34-case adversarial set and pre-send guide were updated to reflect the same Gmail pagination and dispositions. Latest EMAIL acceptance CI 49070287041 passed 52/52 tests and built/installed the exact wheel outside the checkout. This verifies repository contract/fixture consistency only; hosted LLM behavior and live Gmail provider/sender enforcement remain unverified.",
   "deployment_readback": {
     "fieldwork": {
       "environment": "production",
@@ -364,7 +366,10 @@
     "gmail_inventory_paginated_and_reconciled": true,
     "no_gmail_message_or_draft_mutation": true,
     "no_attio_crm_mutation": true,
-    "no_external_emails_sent": true
+    "no_external_emails_sent": true,
+    "email_repository_contract_ci_verified": true,
+    "email_repository_contract_tests_passed": 52,
+    "email_hosted_llm_behavior_verified": false
   },
   "central_founder_os_readback": {
     "repository": "Noetfield-Systems/sina_founder_os",
@@ -496,5 +501,31 @@
     "no_crm_mutated": true,
     "cash_collected_from_these_threads": 0,
     "note": "Thread-message counts are Gmail search metadata, not a statement that all message bodies or attachments were read. Zero cash is a statement only about the reviewed correspondence outcomes, not the company's total revenue."
+  },
+  "email_repository_sync": {
+    "repository": "Noetfield-Systems/EMAIL",
+    "latest_incident_case_commit": "f7354c1ef8dacbe9f1bb7af169ec0fad5a649aa3",
+    "incident_case": "EMAIL-025",
+    "decision_cases_commit": "685f161acf73c709bd0861ab03c9f63ae37abffa",
+    "decision_case": "DEC-006",
+    "decision_register_commit": "42542b2703954b6f0b0cae9bec8aa89f367a8f58",
+    "selected_thread_dispositions": 37,
+    "previously_fully_read_selected_threads": 25,
+    "full_thread_body_audit": false,
+    "full_attachment_audit": false,
+    "agent_test_set_commit": "4e1db192faedb5575f6a8cefb209e280d169b4fb",
+    "adversarial_cases": 34,
+    "pre_send_rules_commit": "7aa0fba153ddd2a33d500a1f278070ae7b67cff1",
+    "todo_stop_list_commit": "378dbcb6fe5f21c34406fc6df8454927d3785e11",
+    "acceptance_test_commit": "d79e4962edf7065359bf2d5619e57cb3ae739be9",
+    "latest_ci_run": 49070287041,
+    "latest_ci_url": "https://github.com/Noetfield-Systems/EMAIL/actions/runs/49070287041",
+    "latest_ci_status": "SUCCESS",
+    "tests_passed": 52,
+    "wheel_build_and_install_outside_checkout": true,
+    "no_gmail_send_or_mailbox_mutation": true,
+    "no_attio_mutation": true,
+    "model_runtime_behavior_verified": false,
+    "gmail_provider_sender_verified": false
   }
 }
