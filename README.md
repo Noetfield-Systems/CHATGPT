@@ -76,5 +76,9 @@ Run reference tests: `python -m unittest discover -s tests -v` (Python 3.10+, st
 This repository carries the machine-readable ChatGPT policy projection at [FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json](policies/FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json), repository-level [AGENTS.md instructions](AGENTS.md), and structural regression checks in [test_founder_execution_policy.py](tests/test_founder_execution_policy.py). The canonical directive and source JSON live in [SINA Governance SSOT](https://github.com/Noetfield-Systems/sina-governance-SSOT/blob/main/SG-Canonical-Library/noetfield-library/P0-DOCTRINE/FOUNDER_AGENT_EXECUTION_BEHAVIOR_v1.0.md). This repository policy does not, by itself, install or alter the hosted ChatGPT runtime; runtime adoption and behavioral regression results must be verified separately.
 
 
+## Latest incidents
+- [INC-2026-12-12-002 — Commercial opportunity hallucination, portfolio anchoring and execution failure](incidents/INC-2026-12-12-002.md)
+- [Commercial reasoning and market-discovery benchmark extension](research/11-commercial-opportunity-quality.md) · [10 adversarial cases](benchmarks/market-discovery-cases.json) · [fixture integrity tests](tests/test_market_discovery_benchmark.py)
+
 ## Latest incident
 - [INC-2026-12-12-001 — False-positive email prioritization and Founder-attention waste](incidents/INC-2026-12-12-001.md) · [machine-readable incident](incidents/INC-2026-12-12-001.json) · [Founder Economic Attention ROI policy](policies/FOUNDER-ECONOMIC-ATTENTION-ROI-v1.json) · [tracking issue #2](https://github.com/Noetfield-Systems/CHATGPT/issues/2)
