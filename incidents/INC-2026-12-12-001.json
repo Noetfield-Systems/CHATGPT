@@ -527,5 +527,25 @@
     "no_attio_mutation": true,
     "model_runtime_behavior_verified": false,
     "gmail_provider_sender_verified": false
+  },
+  "gmail_inventory_contract_ci": {
+    "repository": "Noetfield-Systems/CHATGPT",
+    "commit": "51560274c9a30fde86b410d0893f6f91000079b2",
+    "workflow_run": 49070538654,
+    "workflow_url": "https://github.com/Noetfield-Systems/CHATGPT/actions/runs/49070538654",
+    "conclusion": "SUCCESS",
+    "unit_tests_passed": 51,
+    "test_scope": [
+      "Founder-attention ROI regression cases",
+      "Gmail inventory and attachment coverage boundary",
+      "201 first-page estimate superseded by 395 full-paginated thread IDs",
+      "no false full-body or attachment coverage claim"
+    ],
+    "does_not_verify": [
+      "hosted ChatGPT model behavior in future conversations",
+      "live Gmail sender/provider/mailbox mutations",
+      "exhaustive read of all 395 thread bodies and 525 messages",
+      "all Gmail attachments"
+    ]
   }
 }
