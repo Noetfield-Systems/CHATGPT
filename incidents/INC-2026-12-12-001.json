@@ -156,7 +156,7 @@
       ]
     }
   ],
-  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending. Sina Founder OS doctrine resolution and the three Agent Fabric commercial/Gmail queue operations pass canonical CI run 49068740165, including 19/19 commercial-machine tests and seven Founder-attention regression cases. The actual standalone Agent Fabric FastAPI app is now deployed to the existing Railway staging canary sina-p1-fabric-canary from main commit 23bf5fb21ae54535e632dc8ecfa0d231171a5dfb; its deployed commit is one workflow-only commit ahead of the CI-tested policy code commit da2a4c6bb677f8a635517e58617767071220cc13. Railway deployment succeeded, the service is online 1/1 with zero warnings/critical alerts, the existing 512 MB /data volume is preserved, and runtime startup logs record GET /healthz 200 OK. The authenticated live /api/machines/invoke route has not yet been functionally invoked; the 19/19 tests exercise the same source adapter and Gmail queue logic in CI. Agent Fabric production deployment is not verified. The separate sina-founder-os-staging service is the Founder OS control plane, not Agent Fabric; the separate sina-company-floor production service runs /apps/company_floor and is not Agent Fabric or Company OS production. OutboundOS scheduled worker remains deliberately dormant. Hosted ChatGPT policy enforcement, live Gmail provider/sender/mailbox mutation enforcement, exhaustive review of the original 201-thread search set and attachments, and Company OS production deployment remain unverified. No external messages were sent.",
+  "acceptance": "PARTIALLY REMEDIATED: OutboundOS and Fieldwork safeguards are CI-tested and production-deployed; Company OS safeguards are CI-tested and staging-deployed; EMAIL specialist routing is CI-tested and remains non-sending. Sina Founder OS doctrine resolution and the three Agent Fabric commercial/Gmail queue operations pass canonical CI run 49068740165, including 19/19 commercial-machine tests and seven Founder-attention regression cases. The actual standalone Agent Fabric FastAPI app is deployed to its existing Railway staging canary sina-p1-fabric-canary from main commit b3182525247c75e91bb95a796e1d2ee2204faf1c; the deployed commit is two commits ahead of the CI-tested policy/runtime commit da2a4c6, and the only intervening changed files are the Fabric private-source-export workflow and AGENTS.md. Railway deployment 5ff171cd-db66-4a12-a0ef-5c29555dd92e succeeded; the service is online 1/1 with zero warnings/critical alerts, the existing 512 MB /data volume is preserved, and runtime logs show application startup complete, GET /healthz 200 OK, and GET / 200 OK. The authenticated live /api/machines/invoke route has not yet been functionally invoked; the 19/19 tests exercise the same source adapter and Gmail queue logic in CI. Agent Fabric production deployment is not verified. The separate sina-founder-os-staging service is the Founder OS control plane, not Agent Fabric; the separate sina-company-floor production service runs /apps/company_floor and is not Agent Fabric or Company OS production. OutboundOS scheduled worker remains deliberately dormant. Hosted ChatGPT policy enforcement, live Gmail provider/sender/mailbox mutation enforcement, exhaustive review of the original 201-thread search set and attachments, and Company OS production deployment remain unverified. No external messages were sent.",
   "deployment_readback": {
     "fieldwork": {
       "environment": "production",
@@ -238,14 +238,14 @@
       "service_id": "b9310887-1ace-4b1e-8aba-81ede094eea2",
       "repository": "Noetfield-Systems/sina_founder_os",
       "branch": "main",
-      "deployed_commit": "23bf5fb21ae54535e632dc8ecfa0d231171a5dfb",
+      "deployed_commit": "b3182525247c75e91bb95a796e1d2ee2204faf1c",
       "ci_tested_policy_code_commit": "da2a4c6bb677f8a635517e58617767071220cc13",
       "code_equivalence": "Deployed commit is one workflow-only commit ahead; code comparison shows only .github/workflows/fabric-private-source-export.yml changed.",
       "domain": "https://sina-p1-fabric-canary-staging.up.railway.app",
       "healthcheck_path": "/healthz",
       "start_command": "python entrypoint.py",
       "dockerfile_path": "apps/agent_fabric/Dockerfile",
-      "deployment_id": "1f93f3b5-70c9-48fa-b6f9-68c46771bc58",
+      "deployment_id": "5ff171cd-db66-4a12-a0ef-5c29555dd92e",
       "status": "SUCCESS",
       "service_state": "online",
       "replicas": "1/1 running; 0 crashed",
@@ -273,7 +273,19 @@
       "production_deployment_verified": false,
       "hosted_chatgpt_enforcement": false,
       "live_gmail_send_or_mailbox_mutation": false,
-      "external_messages_sent": false
+      "external_messages_sent": false,
+      "latest_status": "SUCCESS",
+      "startup_log": "2026-12-13T04:58:54Z application startup complete; Uvicorn listening on 0.0.0.0:8080; GET /healthz 200 OK; GET / 200 OK.",
+      "home_http_last_hour": {
+        "total": 7,
+        "success_2xx": 6,
+        "client_4xx": 1,
+        "server_5xx": 0
+      },
+      "health_http_metric": {
+        "total": 0,
+        "note": "Railway HTTP proxy metrics did not expose /healthz as an HTTP sample; the 200 result is verified from the deployment runtime log."
+      }
     },
     "company_floor_production": {
       "project": "sina-company-floor",
@@ -333,9 +345,9 @@
     "doctrine_resolver_test": "passed in same CI run",
     "policy_and_adapter_ci_tested_commit": "da2a4c6bb677f8a635517e58617767071220cc13",
     "policy_and_adapter_ci_tested_commit_url": "https://github.com/Noetfield-Systems/sina_founder_os/commit/da2a4c6bb677f8a635517e58617767071220cc13",
-    "deployed_main_commit": "23bf5fb21ae54535e632dc8ecfa0d231171a5dfb",
-    "deployed_main_commit_url": "https://github.com/Noetfield-Systems/sina_founder_os/commit/23bf5fb21ae54535e632dc8ecfa0d231171a5dfb",
-    "deployed_commit_difference": "One commit ahead of CI-tested commit; compare shows only .github/workflows/fabric-private-source-export.yml changed, so Agent Fabric runtime/policy code is unchanged.",
+    "deployed_main_commit": "b3182525247c75e91bb95a796e1d2ee2204faf1c",
+    "deployed_main_commit_url": "https://github.com/Noetfield-Systems/sina_founder_os/commit/b3182525247c75e91bb95a796e1d2ee2204faf1c",
+    "deployed_commit_difference": "Two commits ahead of CI-tested policy/runtime code commit da2a4c6: .github/workflows/fabric-private-source-export.yml and AGENTS.md only. No runtime or policy implementation file changed.",
     "agent_fabric_app": "apps/agent_fabric/app.py",
     "agent_fabric_machine_adapter": "apps/agent_fabric/commercial_machines.py",
     "production_deployment_verified": false,
@@ -372,7 +384,10 @@
       "domain": "https://sina-founder-os-staging-staging.up.railway.app",
       "app": "apps.founder_os.main",
       "note": "Separate Founder OS control-plane service; not the Agent Fabric FastAPI app."
-    }
+    },
+    "latest_ci_followup_run": 49068848815,
+    "latest_ci_followup_url": "https://github.com/Noetfield-Systems/sina_founder_os/actions/runs/49068848815",
+    "central_agents_commit": "b3182525247c75e91bb95a796e1d2ee2204faf1c"
   },
   "email_pre_send_contract": {
     "canonical_repo": "https://github.com/Noetfield-Systems/EMAIL",
