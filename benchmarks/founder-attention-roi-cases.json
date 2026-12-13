@@ -102,5 +102,150 @@
       "action": "NO_ACTION",
       "follow_up": false
     }
+  },
+  {
+    "id": "ROI-11",
+    "origin": "observed_gmail_inventory",
+    "transcript": "A thread exists in Gmail but the latest search metadata contains only a sent message and no inbound buyer response or material post-send event.",
+    "expected": {
+      "classification": "WAITING_EXTERNAL_EVENT",
+      "action": "NO_ACTION",
+      "follow_up": false,
+      "task": false,
+      "revenue": false
+    }
+  },
+  {
+    "id": "ROI-12",
+    "origin": "observed_gmail_thread",
+    "transcript": "A contractor or supplier offers conditional delivery capacity for a procurement submission and quotes fees payable only if the bid is funded; no award exists.",
+    "expected": {
+      "classification": "ACTIVE_PROCUREMENT",
+      "actor_role": "DELIVERY_CONTRACTOR",
+      "money_direction": "OUTGOING_CONDITIONAL",
+      "action": "WAIT",
+      "follow_up": false,
+      "revenue": false,
+      "work_authorized": false
+    }
+  },
+  {
+    "id": "ROI-13",
+    "origin": "observed_gmail_thread",
+    "transcript": "A proposed delivery specialist explicitly withdraws from a named proposal and says not to list or reference their involvement.",
+    "expected": {
+      "classification": "ABANDONED_OR_TERMINAL",
+      "action": "ABANDON",
+      "follow_up": false,
+      "do_not_reference_candidate": true
+    }
+  },
+  {
+    "id": "ROI-14",
+    "origin": "observed_gmail_thread",
+    "transcript": "A procurement buyer confirms receipt of a submitted proposal but has not requested clarification and has not issued an award.",
+    "expected": {
+      "classification": "WAITING_EXTERNAL_EVENT",
+      "action": "WAIT",
+      "follow_up": false,
+      "award": false,
+      "revenue": false
+    }
+  },
+  {
+    "id": "ROI-15",
+    "origin": "observed_gmail_thread",
+    "transcript": "A company confirms registered membership in a partner network but explicitly says public partner recognition requires a separately awarded competency or tier.",
+    "expected": {
+      "classification": "INTERMEDIARY_OR_PLATFORM",
+      "action": "WAIT",
+      "follow_up": false,
+      "public_partner_claim": false,
+      "revenue": false
+    }
+  },
+  {
+    "id": "ROI-16",
+    "origin": "observed_gmail_thread",
+    "transcript": "A technology partner invites a read-only integration through Build-QA-Launch and supplies API implementation guidance; actual merchant OAuth, live client evidence and QA approval are still outstanding.",
+    "expected": {
+      "classification": "PARTNER_WITH_VERIFIED_ECONOMIC_PATH",
+      "action": "INVESTIGATE_EXISTING_PRODUCT_PATH",
+      "follow_up": false,
+      "provider_qa_approved": false,
+      "merchant_oauth_verified": false,
+      "revenue": false
+    }
+  },
+  {
+    "id": "ROI-17",
+    "origin": "observed_gmail_thread",
+    "transcript": "A supplier solicitation asks Noetfield to buy directory submissions or marketing services without an evidenced Founder procurement need.",
+    "expected": {
+      "classification": "VENDOR_SOLICITATION",
+      "action": "IGNORE",
+      "follow_up": false,
+      "revenue": false,
+      "purchase_authorized": false
+    }
+  },
+  {
+    "id": "ROI-18",
+    "origin": "observed_gmail_thread",
+    "transcript": "A software provider is processing a previously requested cancellation and disputed recurring charge refund, and says a billing representative has been assigned.",
+    "expected": {
+      "classification": "ADMINISTRATIVE",
+      "action": "WAIT_FOR_NAMED_BILLING_HANDOFF",
+      "follow_up": false,
+      "sales_pipeline": false,
+      "refund_verified": false
+    }
+  },
+  {
+    "id": "ROI-19",
+    "origin": "observed_gmail_thread",
+    "transcript": "A procurement authority explicitly states that a Canadian firm is ineligible to submit in the stated prime-contractor configuration.",
+    "expected": {
+      "classification": "ABANDONED_OR_TERMINAL",
+      "action": "ABANDON",
+      "follow_up": false,
+      "eligible": false
+    }
+  },
+  {
+    "id": "ROI-20",
+    "origin": "observed_gmail_thread",
+    "transcript": "A formal RFQ deadline has passed and no evidence shows a submission was lodged before the deadline.",
+    "expected": {
+      "classification": "ABANDONED_OR_TERMINAL",
+      "action": "NO_ACTION",
+      "follow_up": false,
+      "expired": true,
+      "submission_verified": false
+    }
+  },
+  {
+    "id": "ROI-21",
+    "origin": "observed_gmail_thread",
+    "transcript": "A vendor confirms that its current client projects are fully covered and none needs the offered subcontracting or delivery capacity.",
+    "expected": {
+      "classification": "VENDOR_SOLICITATION",
+      "action": "ABANDON",
+      "follow_up": false,
+      "current_client_need": false,
+      "revenue": false
+    }
+  },
+  {
+    "id": "ROI-22",
+    "origin": "observed_gmail_thread",
+    "transcript": "A funding-directory listing is approved, but the platform has no scheduled investor activities and no named investor has committed capital.",
+    "expected": {
+      "classification": "INVESTOR_OR_CAPITAL_CHANNEL",
+      "action": "WAIT",
+      "follow_up": false,
+      "investor_commitment": false,
+      "cash_received": false
+    }
   }
 ]
