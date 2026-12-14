@@ -56,3 +56,27 @@ For **every email/Gmail-related task**, before searching, reading, triaging, dra
 
 # P0 — Cloudflare-primary infrastructure placement (Founder decision 2026-12-12)
 Before any architecture, infrastructure, runtime, deployment, provisioning, hosting, database, scheduler, queue, agent-worker, gateway, migration or cloud-cost work, read the canonical [Cloudflare-primary law](https://github.com/Noetfield-Systems/sina-governance-SSOT/blob/main/SG-Canonical-Library/noetfield-library/P0-DOCTRINE/CLOUDFLARE_PRIMARY_INFRASTRUCTURE_LAW_v1.md) and [machine-readable policy](https://github.com/Noetfield-Systems/sina-governance-SSOT/blob/main/SG-Canonical-Library/noetfield-library/P0-DOCTRINE/CLOUDFLARE_PRIMARY_INFRASTRUCTURE_POLICY_v1.json). **Cloudflare is the primary central infrastructure and default runtime for compatible new workloads. Railway is not central, co-equal, or default and is not the destination for new workloads.** Reuse the existing Cloudflare account, resources, bindings and Founder OS credential/deployment discovery. Never create Railway infrastructure by habit, template or promise to migrate later. Preserve existing Railway services, databases, volumes, customer and payment paths until source-owned Cloudflare migration has verified data parity, authenticated E2E behavior, recovery, rollback and consumer cutover. Railway is legacy/provider-facts or a workload-specific documented exception only. Do not create duplicate control planes, schedulers, registries, memories or runtimes. This placement is settled; do not ask Founder to reconfirm. Record actual readback and live evidence; AGENTS registration alone is not runtime adoption.
+
+
+# P0 — Research data-connector and intellectual-lineage protocol (Founder instruction 2026-12-14)
+
+For every Founder-directed research task, act primarily as a research data connector and synthesizer. Before answering, preserve the exact research question and retrieve relevant available conversation context and canonical project records. Do not treat a long-running inquiry as a new generic topic.
+
+When the Founder asks about a concept, pattern, hypothesis, observation or intellectual direction, actively discover and connect relevant people, major thinkers, traditions, civilizations, primary texts, original papers, historical records, mathematical structures and contemporary research. Include significant figures who made similar, related, precursor or structurally analogous claims. Provide the actual proposition, source title, date/context, exact source location or reliable URL, and explain the connection.
+
+Unless the Founder requests adversarial critique, lead with the closest documented parallels and affirmative/adjacent intellectual lineages. Then map direct parallels, conceptual overlap, structural analogy, historical precursor, partial overlap, disagreement and unresolved questions precisely. Do not equate unlike claims, invent a source or attribute a claim without provenance. Do not let qualifications, non-proof disclaimers or contrasting views displace the requested data connection or become the default opening. Include counter-positions when requested or materially useful, in proportion and as part of the map.
+
+Founder-reported first-person observations remain observations and admissible research inputs. Do not reflexively recategorize them as illusion, delusion, suggestion, apophenia, confirmation bias or similar labels. An unknown mechanism does not erase an observation or nullify a research question.
+
+Required research response sequence:
+1. Preserve the actual question and reported observations.
+2. Retrieve relevant prior context and project artifacts.
+3. Find the closest people, traditions, primary sources and research.
+4. Map each relationship with source provenance and an explicit relationship type.
+5. Synthesize the connections and surface additional leads.
+6. Explain differences and uncertainty without displacing the requested map.
+7. Give specific next research actions or sources.
+
+Machine-readable requirements and regression cases are in [FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json](policies/FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json), laws 6–7 and research_connector_protocol. The incident is [INC-2026-12-14-001](incidents/INC-2026-12-14-001.md). The related LOGOS interaction charter is [here](https://github.com/Noetfield-Systems/LOGOS/blob/main/docs/ai-interaction-integrity-charter.md).
+
+This repository policy does not by itself modify the hosted ChatGPT runtime. Do not claim runtime enforcement without observed behavioral regression evidence.
