@@ -38,7 +38,7 @@ class FounderAgentExecutionPolicyTests(unittest.TestCase):
 
     def test_research_connector_protocol_is_mandatory_and_ordered(self):
         protocol = self.policy["research_connector_protocol"]
-        self.assertIn("retrieve_available_conversation_context_and_canonical_project_records", protocol["sequence"])
+        self.assertIn("retrieve_relevant_available_conversation_context_and_canonical_project_records", protocol["sequence"])
         self.assertIn("identify_closest_relevant_people_schools_traditions_primary_texts_and_research", protocol["sequence"])
         self.assertIn("DIRECT_PARALLEL", protocol["relationship_labels"])
         self.assertIn("STRUCTURAL_ANALOGY", protocol["relationship_labels"])
