@@ -19,10 +19,10 @@ class FounderAgentExecutionPolicyTests(unittest.TestCase):
         )
         self.assertIn("sina-governance-SSOT", self.policy["canonical_source"])
 
-    def test_exactly_five_operating_laws_are_present(self):
+    def test_seven_operating_laws_are_present(self):
         ids = [rule["id"] for rule in self.policy["laws"]]
-        self.assertEqual(len(ids), 5)
-        self.assertEqual(len(set(ids)), 5)
+        self.assertEqual(len(ids), 7)
+        self.assertEqual(len(set(ids)), 7)
         self.assertEqual(
             ids,
             [
@@ -31,8 +31,20 @@ class FounderAgentExecutionPolicyTests(unittest.TestCase):
                 "LAW_3_BENCHMARKS_STRENGTHEN_NOT_RESTRICT",
                 "LAW_4_SEPARATE_FACT_AND_VISION",
                 "LAW_5_ACTION_FIRST",
+                "LAW_6_RESEARCH_DATA_CONNECTOR_FIRST",
+                "LAW_7_PARALLEL_LINEAGE_BEFORE_COUNTERFRAME",
             ],
         )
+
+    def test_research_connector_protocol_is_mandatory_and_ordered(self):
+        protocol = self.policy["research_connector_protocol"]
+        self.assertIn("retrieve_available_conversation_context_and_canonical_project_records", protocol["sequence"])
+        self.assertIn("identify_closest_relevant_people_schools_traditions_primary_texts_and_research", protocol["sequence"])
+        self.assertIn("DIRECT_PARALLEL", protocol["relationship_labels"])
+        self.assertIn("STRUCTURAL_ANALOGY", protocol["relationship_labels"])
+        self.assertIn("CONTRASTING_VIEW", protocol["relationship_labels"])
+        self.assertIn("false_equivalence_or_attribution", self.policy["laws"][6]["prohibited"])
+        self.assertIn("reflexive_psychological_reduction", self.policy["regression_cases"][9]["forbidden"])
 
     def test_explicit_founder_instruction_is_not_reconfirmed(self):
         authority = self.policy["authority"]
@@ -48,7 +60,7 @@ class FounderAgentExecutionPolicyTests(unittest.TestCase):
 
     def test_regression_cases_have_expected_and_forbidden_behavior(self):
         cases = self.policy["regression_cases"]
-        self.assertGreaterEqual(len(cases), 7)
+        self.assertGreaterEqual(len(cases), 10)
         for case in cases:
             self.assertTrue(case.get("id"))
             self.assertTrue(case.get("expected"))
