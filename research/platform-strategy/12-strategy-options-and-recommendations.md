@@ -123,3 +123,8 @@ A credible path is:
 ## 8. Final strategic position
 
 The next winner may not be the provider with the best model or the most autonomous demo. It may be the product that becomes the user's trusted delegate: remembers the right things, knows when to act, asks at the right time, completes the work, proves it and learns without making the user manage the machinery.
+
+
+## Product lesson from distribution-led entrants
+
+Do not assume the next serious competitor must be an established AI lab or developer brand. A distribution-rich entrant can win trial; a surprisingly low-friction first outcome can win consideration; repeatable verified execution can win the workflow. Noetfield should reproduce the product principle—not assume it can reproduce a hyperscaler's consumer distribution. Start with a measurable wedge, reduce time-to-first-value, preserve task continuity and prove completion. See [17 — Distribution-led disruption](17-distribution-led-disruption-and-expectation-defying-adoption.md).
