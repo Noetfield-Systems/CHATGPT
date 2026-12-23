@@ -64,3 +64,19 @@ The thesis weakens if users consistently prefer manual control, if additional mo
 > The system should carry the complexity; the user should experience the outcome.
 
 This is the governing design principle for the reference architecture and benchmark workstream.
+
+
+## Evidence update — 2026-12-23
+
+The Founder thesis has gained material market context and requires refinement:
+
+- Menlo Ventures' 2026 consumer survey reports ChatGPT reach at 60%, Gemini at 58% and Claude at 20% among AI users; average respondents used 3.0 general assistants. This supports multi-homing and weakens a simplistic winner-take-all model. It does not establish exclusive market share. Source: https://menlovc.com/perspective/2026-the-state-of-consumer-ai/.
+- The same report says 41% of AI users tried an agent and 24% use one regularly. Agent users are unusually active and likely to pay. This supports the opportunity thesis.
+- OpenAI's Dec. 14 product note says Chat and Work were unified, higher reasoning remains selectable and can be invoked automatically, and ChatGPT/Codex share a usage allowance on paid plans. Therefore the defensible critique is not that Thinking was removed; it is that high-reasoning and execution now compete within a shared allowance and may interrupt sustained reasoning. Source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes.
+- Dots received ongoing improvements, including meeting follow-along in the Dec. 22 release notes. The Founder's view that Dots remains short of the desired Agentic OS is a product judgment to benchmark, not an objective capability fact.
+- Meta Muse demonstrates distribution-led personal-agent entry. Its launch adoption is significant, but retention and promotion effects require separate analysis.
+- Google and Amazon have announced material agent platforms; they are active competitors now, not merely future possibilities.
+- Cursor's acquisition by SpaceX and transition to Grok Build is a change in ownership and platform alignment, not proof that the coding-agent category's previous leader simply disappeared.
+- OpenAI's reported cash-burn projection and Anthropic's SEC-filed net-loss figures use different accounting measures. Do not repeat approximate loss/debt comparisons without a common basis.
+
+See the evidence ledger, dated landscape and economics documents.

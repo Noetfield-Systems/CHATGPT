@@ -48,3 +48,24 @@ The product objective is to move routine work toward supervised autonomy while p
 ## Evaluation boundary
 
 This is a reference architecture and strategic vision. It is not evidence that any named product currently implements all layers. A later implementation proposal must map each layer to current code, existing infrastructure, security boundaries, cost and measurable acceptance tests.
+
+
+## Additional architecture requirements
+
+### Durable task object
+
+Every long-running task should be represented as a durable object containing principal, objective, constraints, context references, plan, state, dependencies, deadline, budget, permission envelope, risk tier, tool trace, artifacts, acceptance criteria, verification evidence and resume checkpoint.
+
+### Adaptive router
+
+Routing should consider required reasoning depth and uncertainty, tool availability and provider health, latency and cost budget, data sensitivity and residency, task risk and assurance requirements, and prior task outcomes. The router should preserve task state and explain material quality/cost trade-offs rather than expose a large static model menu as the primary control surface.
+
+### Completion state machine
+
+proposed -> clarified -> authorized -> planned -> executing -> verifying -> completed.
+
+Alternative states: blocked, needs_approval, partially_completed, failed, cancelled and expired. Never mark completed before acceptance criteria pass.
+
+### Continuity and quota boundaries
+
+If a budget or tool boundary is reached, checkpoint the task, show remaining work and the consequence of each continuation option, and resume without forcing context reconstruction. Reasoning budgets and execution budgets should be transparent and ideally separately controllable.

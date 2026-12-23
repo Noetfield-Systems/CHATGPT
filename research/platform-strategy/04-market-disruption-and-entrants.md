@@ -39,3 +39,10 @@ The answer may differ by layer: model leadership, consumer assistant, coding age
 ## Evaluation criteria
 
 Assess distribution, retention, task-completion quality, cross-tool reach, trust, memory continuity, economics, switching costs, developer ecosystem and ability to recover from errors. Separate the winner in foundation models from the winner in the assistant interface and the winner in the execution layer.
+
+
+## Dated entrant assessment — 2026-12-23
+
+Meta Muse shows how messaging distribution, consumer identity, commerce and a secure execution environment can challenge model-lab incumbents. Google Gemini Agent is already rolling out globally to organizations with shared memory and skills across Workspace, Slack, mobile, web and CLI. AWS is building enterprise agent infrastructure and governance. Chinese firms are pushing personal agents into super-app, payment and commerce contexts. Mistral Vibe and Studio demonstrate a European model provider moving into integrated work/coding agents and enterprise infrastructure. Smaller European entrants such as Sones and Strawberry are worth monitoring, but their traction claims need independent verification.
+
+The strategic question is no longer whether Google or Amazon might suddenly enter. Both have entered important layers. The question is whether they can translate infrastructure and distribution into a coherent, trusted user experience. Sources and caveats are in 07-competitive-landscape-2026-12-23.md.

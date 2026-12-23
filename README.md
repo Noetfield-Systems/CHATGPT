@@ -100,3 +100,16 @@ A separate research workstream now examines competitive convergence among AI pro
 - [Evidence ledger](research/platform-strategy/06-evidence-ledger.md)
 
 This workstream begins with Founder-reported theses and a research structure. It does not claim independent validation, current competitor rankings, undisclosed corporate motives, or hosted ChatGPT remediation.
+
+
+## AI platform strategy — expanded research package
+
+The 2026-12-23 branch adds an evidence-based platform strategy and Agentic OS workstream. Start at research/platform-strategy/README.md.
+
+New artifacts include the dated competitor landscape, Muse/Manus entity resolution, market economics and capital intensity, strategic product principles, benchmark specification, strategy recommendations, risk/trust/governance architecture and research roadmap. The analysis distinguishes product announcements from independently measured performance, and Founder-reported concerns from verified market facts.
+
+
+The workstream also includes a strategic opportunity brainstorm and an Agentic OS Product Brief v0.1, translating the research into a concrete product concept and testable acceptance criteria.
+
+
+A further strategic note, [Distribution-led Disruption and Expectation-Defying Adoption](research/platform-strategy/17-distribution-led-disruption-and-expectation-defying-adoption.md), captures the Founder insight that consumer distribution can bring an unexpected entrant into developer workflows when first-use experience materially exceeds expectations. It is explicitly framed as a hypothesis requiring retention and task-quality evidence.

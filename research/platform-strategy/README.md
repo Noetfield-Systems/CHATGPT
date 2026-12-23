@@ -56,3 +56,30 @@ The existing issue #5 records a narrower product complaint. This workstream expa
 ## Next research phase
 
 Populate the evidence ledger from primary product documentation, release notes, pricing and usage policies, public company statements, credible reporting, developer/user evidence and reproducible hands-on tests. Build a dated competitor matrix and a controlled low-friction agent benchmark before making market-share, churn, cost or intent claims.
+
+
+## Expanded research package — 2026-12-23
+
+| ID | Artifact | Purpose | Status |
+|---|---|---|---|
+| 07 | [Competitive landscape](07-competitive-landscape-2026-12-23.md) | Dated competitor map across US, China and Europe | Desk research |
+| 08 | [Muse / Manus entity resolution](08-muse-manus-and-outsider-thesis.md) | Resolve likely product/company ambiguity | Preliminary |
+| 09 | [Market economics and capital intensity](09-market-economics-and-capital-intensity.md) | Compare financial metrics and cost per outcome | Public-source synthesis |
+| 10 | [Strategic thesis and product principles](10-strategic-thesis-and-product-principles.md) | Define category and governing principles | Recommendation |
+| 11 | [Benchmark specification](11-benchmark-specification.md) | Define controlled low-friction agent benchmark | Protocol |
+| 12 | [Strategy options and recommendations](12-strategy-options-and-recommendations.md) | Translate findings into product/platform strategy | Recommendation |
+| 13 | [Risk, trust and governance](13-risk-trust-and-governance.md) | Define authority, security and audit architecture | Architecture |
+| 14 | [Research roadmap and deliverables](14-research-roadmap-and-deliverables.md) | Sequence remaining empirical work | Roadmap |
+
+## Research snapshot — 2026-12-23
+
+The expanded workstream includes a source-linked competitor landscape, product-state correction for ChatGPT's Dec. 14 Chat/Work change, Dots and agent releases, Muse/Manus entity resolution, public financial disclosures, a Total Cost of Delegation / Cost per Verified Outcome framework, product principles, a benchmark specification, trust architecture and a sequenced roadmap.
+
+Key synthesis: consumer AI appears multi-homing rather than winner-take-all; the next contest spans assistant rotation, workflow ownership and persistent orchestration. See the dated landscape, economics and strategic principles documents.
+
+This is desk research and strategic analysis, not a controlled hands-on comparison. Benchmark results remain pending.
+
+| 15 | [Strategic brainstorm and opportunity map](15-strategic-brainstorm-and-opportunity-map.md) | Explore product wedges, defensibility, business models and scenarios | Hypothesis map |
+| 16 | [Agentic OS product brief v0.1](16-agentic-os-product-brief-v0.1.md) | Turn strategy into UX, requirements and acceptance criteria | PRD draft |
+
+| 17 | [Distribution-led disruption and expectation-defying adoption](17-distribution-led-disruption-and-expectation-defying-adoption.md) | Analyze consumer distribution, surprise adoption, developer workflow migration and incumbent risk | Founder thesis + falsifiable hypotheses |

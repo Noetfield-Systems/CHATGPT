@@ -50,3 +50,16 @@ Measure at minimum:
 ## Existing record
 
 [Issue #5](https://github.com/Noetfield-Systems/CHATGPT/issues/5) preserves the Founder's earlier, narrower report about sustained Thinking access in ChatGPT Plus. Its observations remain user-reported and are not a substitute for current plan/limit verification or a controlled user study.
+
+
+## Current ChatGPT product-state correction — Dec. 14, 2026
+
+OpenAI's release notes state that Chat and Work are now in one conversation; complex tasks can trigger automatic escalation from Instant to higher reasoning; users can still select higher reasoning from the model slider; and ChatGPT/Codex share one usage allowance on Plus, Pro and Business. Instant text chats remain unlimited after the shared allowance is exhausted.
+
+The Founder-reported issue should therefore be framed precisely: the higher-reasoning path remains present, but the unified UX and shared allowance may make sustained deep reasoning less predictable and may couple conversational analysis to execution/coding consumption. The reported 2–3 prompt exhaustion is a user-specific observation and requires reproduction against current plan, model and region. Source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes.
+
+## Market evidence on user burden
+
+G2's 2026 agent-buyer survey reports that review of outputs, fixing errors and approving actions are major time-consuming oversight tasks; 46% of agent buyers report higher-than-expected operating costs and one in three B2B buyers say employees spend at least six hours per week overseeing agent work. These are survey findings, not universal agent performance measurements. Source: https://www.g2.com/research/g2-2026-ai-agents-insight-report.
+
+Menlo's 2026 consumer survey finds 41% of AI users have tried agents and 24% use them regularly; 32% report having allowed an agent to act without final sign-off at least once. This suggests users are willing to delegate, but adoption and trust vary by task and consequence. Source: https://menlovc.com/perspective/2026-the-state-of-consumer-ai/.
