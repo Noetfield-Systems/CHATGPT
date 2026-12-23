@@ -98,3 +98,9 @@ This workstream is complete only when:
 
 - [Strategic brainstorm and opportunity map](15-strategic-brainstorm-and-opportunity-map.md) captures Personal Chief of Staff, Founder/Operator OS, Intent Ledger, Persistent Task Runtime, Context Vault, Agent Wallet, Agent-to-Agent Coordination, Skill Exchange and ambient-agent opportunities.
 - [Agentic OS Product Brief v0.1](16-agentic-os-product-brief-v0.1.md) translates the strategy into target users, jobs-to-be-done, four core intents, UX surfaces, non-functional requirements and acceptance criteria.
+
+
+## Distribution and adoption research
+
+- [Distribution-led disruption and expectation-defying adoption](17-distribution-led-disruption-and-expectation-defying-adoption.md) formalizes the Founder's observation about Muse as a hypothesis: distribution can lower trial friction, while surprising first-session utility may trigger developer workflow adoption.
+- Validate with cohort retention, time-to-first-value, recurring workflow migration, developer task benchmarks and separate enterprise-readiness analysis.
