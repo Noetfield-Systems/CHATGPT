@@ -110,3 +110,6 @@ New artifacts include the dated competitor landscape, Muse/Manus entity resoluti
 
 
 The workstream also includes a strategic opportunity brainstorm and an Agentic OS Product Brief v0.1, translating the research into a concrete product concept and testable acceptance criteria.
+
+
+A further strategic note, [Distribution-led Disruption and Expectation-Defying Adoption](research/platform-strategy/17-distribution-led-disruption-and-expectation-defying-adoption.md), captures the Founder insight that consumer distribution can bring an unexpected entrant into developer workflows when first-use experience materially exceeds expectations. It is explicitly framed as a hypothesis requiring retention and task-quality evidence.
