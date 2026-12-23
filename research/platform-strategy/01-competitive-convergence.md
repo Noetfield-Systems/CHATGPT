@@ -54,3 +54,12 @@ For each provider, collect dated primary sources: product documentation, release
 ## Required output
 
 A dated competitor matrix with one row per product/version and separate fields for verified capability, Founder-reported experience, independent user evidence, hypothesis and unresolved questions. Avoid global rankings unless the benchmark has comparable tasks, conditions and scoring.
+
+
+## Dated market evidence — 2026-12-23
+
+The current landscape is broader than OpenAI versus Anthropic. See 07-competitive-landscape-2026-12-23.md for the source-linked competitor matrix.
+
+Important corrections: OpenAI's Chat/Work merger did not remove higher reasoning; the official release says it remains selectable and may be invoked automatically. The paid-plan ChatGPT/Codex allowance is shared, while Instant text replies remain unlimited. Anthropic Cowork is integrated into Claude and supports cross-tool, browser and background tasks. Meta Muse, Google Gemini Agent, Amazon's agent stack, Mistral Vibe and China-based personal agents are material moves. Cursor was acquired by SpaceX; its successor positioning is Grok Build. Menlo's 2026 survey suggests multi-homing, not winner-take-all. Sources are collected in the dated landscape document.
+
+Do not infer intentional Human-in-the-loop lock-in from product friction alone. Safety, reliability, permissions, legal accountability and technical limitations are competing explanations.
