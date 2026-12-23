@@ -59,3 +59,19 @@ Audit objective substitution, alternative causal hypotheses, evidence quality, b
 ## Shared semantic commercial engine
 
 [Implementation and limitations](research/12-shared-semantic-commercial-engine.md) · [Canonical shared module](runtime/commercial.mjs) · [Tests](tests/commercial.test.mjs).
+
+
+## AI platform strategy, product friction and Agentic OS
+
+This independent workstream studies the competitive and product-design question of whether AI providers are optimizing model capability and configurable workflows while under-serving a low-friction, persistent general-purpose assistant. It preserves the Founder's thesis, separates hypotheses from verified facts, and defines a reproducible research and benchmark program.
+
+- [Workstream index and research map](research/platform-strategy/README.md)
+- [Founder thesis](research/platform-strategy/00-founder-thesis.md)
+- [Competitive convergence](research/platform-strategy/01-competitive-convergence.md)
+- [Product friction and Thinking access](research/platform-strategy/02-product-friction-and-thinking-access.md)
+- [Agentic OS reference architecture](research/platform-strategy/03-agentic-os-reference-architecture.md)
+- [Market disruption and entrants](research/platform-strategy/04-market-disruption-and-entrants.md)
+- [Benchmark and evidence method](research/platform-strategy/05-benchmark-and-evidence-method.md)
+- [Evidence ledger](research/platform-strategy/06-evidence-ledger.md)
+
+The initial documents preserve Founder-reported experience and hypotheses. Independent market research and controlled comparative results remain future work; no product ranking or causal motive is asserted as established.
