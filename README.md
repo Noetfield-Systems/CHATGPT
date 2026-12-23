@@ -100,3 +100,10 @@ A separate research workstream now examines competitive convergence among AI pro
 - [Evidence ledger](research/platform-strategy/06-evidence-ledger.md)
 
 This workstream begins with Founder-reported theses and a research structure. It does not claim independent validation, current competitor rankings, undisclosed corporate motives, or hosted ChatGPT remediation.
+
+
+## AI platform strategy — expanded research package
+
+The 2026-12-23 branch adds an evidence-based platform strategy and Agentic OS workstream. Start at research/platform-strategy/README.md.
+
+New artifacts include the dated competitor landscape, Muse/Manus entity resolution, market economics and capital intensity, strategic product principles, benchmark specification, strategy recommendations, risk/trust/governance architecture and research roadmap. The analysis distinguishes product announcements from independently measured performance, and Founder-reported concerns from verified market facts.
