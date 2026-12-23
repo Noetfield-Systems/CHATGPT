@@ -92,3 +92,9 @@ This workstream is complete only when:
 - Product recommendations map to measurable acceptance criteria.
 - Contradictory and negative evidence is preserved.
 - No product, company motive, financial figure or capability is presented beyond its evidence.
+
+
+## Product concept artifacts
+
+- [Strategic brainstorm and opportunity map](15-strategic-brainstorm-and-opportunity-map.md) captures Personal Chief of Staff, Founder/Operator OS, Intent Ledger, Persistent Task Runtime, Context Vault, Agent Wallet, Agent-to-Agent Coordination, Skill Exchange and ambient-agent opportunities.
+- [Agentic OS Product Brief v0.1](16-agentic-os-product-brief-v0.1.md) translates the strategy into target users, jobs-to-be-done, four core intents, UX surfaces, non-functional requirements and acceptance criteria.
