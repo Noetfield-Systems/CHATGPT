@@ -26,3 +26,7 @@
 - Added sequenced research roadmap and expanded evidence ledger.
 - Corrected interpretation of ChatGPT's Dec. 14 Chat/Work change: higher reasoning remains available; paid-plan usage is shared with Codex.
 - Hands-on comparative tests, independent replication and implementation mapping remain pending.
+
+
+- Added strategic opportunity brainstorm covering Personal Chief of Staff, Founder/Operator OS, intent ledger, persistent runtime, context vault, agent wallet, agent-to-agent coordination and skills marketplace.
+- Added Agentic OS Product Brief v0.1 with target users, core UX, adaptive reasoning, task lifecycle, acceptance criteria and MVP boundaries.
