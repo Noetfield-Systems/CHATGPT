@@ -82,3 +82,6 @@ The initial documents preserve Founder-reported experience and hypotheses. Indep
 The repository now contains a source-linked research package covering OpenAI, Anthropic, Meta Muse, Manus, Google, Amazon, Cursor/Grok Build, China and European entrants; product friction and Thinking access; market economics; Agentic OS architecture; benchmark design; governance; and a staged research roadmap.
 
 Begin with research/platform-strategy/README.md. The benchmark is specified but has not yet been run. Preserve the distinction between official announcements, public filings, independent reporting, survey estimates, Founder-reported experience, hypotheses and forecasts.
+
+
+For product-concept work, read the [strategic brainstorm](research/platform-strategy/15-strategic-brainstorm-and-opportunity-map.md) and [Agentic OS Product Brief v0.1](research/platform-strategy/16-agentic-os-product-brief-v0.1.md). These are hypotheses and requirements drafts, not implementation claims.
