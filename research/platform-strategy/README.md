@@ -81,3 +81,5 @@ This is desk research and strategic analysis, not a controlled hands-on comparis
 
 | 15 | [Strategic brainstorm and opportunity map](15-strategic-brainstorm-and-opportunity-map.md) | Explore product wedges, defensibility, business models and scenarios | Hypothesis map |
 | 16 | [Agentic OS product brief v0.1](16-agentic-os-product-brief-v0.1.md) | Turn strategy into UX, requirements and acceptance criteria | PRD draft |
+
+| 17 | [Distribution-led disruption and expectation-defying adoption](17-distribution-led-disruption-and-expectation-defying-adoption.md) | Analyze consumer distribution, surprise adoption, developer workflow migration and incumbent risk | Founder thesis + falsifiable hypotheses |
