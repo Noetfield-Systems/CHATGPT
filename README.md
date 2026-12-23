@@ -107,3 +107,6 @@ This workstream begins with Founder-reported theses and a research structure. It
 The 2026-12-23 branch adds an evidence-based platform strategy and Agentic OS workstream. Start at research/platform-strategy/README.md.
 
 New artifacts include the dated competitor landscape, Muse/Manus entity resolution, market economics and capital intensity, strategic product principles, benchmark specification, strategy recommendations, risk/trust/governance architecture and research roadmap. The analysis distinguishes product announcements from independently measured performance, and Founder-reported concerns from verified market facts.
+
+
+The workstream also includes a strategic opportunity brainstorm and an Agentic OS Product Brief v0.1, translating the research into a concrete product concept and testable acceptance criteria.
