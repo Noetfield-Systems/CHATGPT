@@ -78,3 +78,6 @@ The expanded workstream includes a source-linked competitor landscape, product-s
 Key synthesis: consumer AI appears multi-homing rather than winner-take-all; the next contest spans assistant rotation, workflow ownership and persistent orchestration. See the dated landscape, economics and strategic principles documents.
 
 This is desk research and strategic analysis, not a controlled hands-on comparison. Benchmark results remain pending.
+
+| 15 | [Strategic brainstorm and opportunity map](15-strategic-brainstorm-and-opportunity-map.md) | Explore product wedges, defensibility, business models and scenarios | Hypothesis map |
+| 16 | [Agentic OS product brief v0.1](16-agentic-os-product-brief-v0.1.md) | Turn strategy into UX, requirements and acceptance criteria | PRD draft |
