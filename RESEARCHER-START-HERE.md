@@ -75,3 +75,10 @@ This independent workstream studies the competitive and product-design question 
 - [Evidence ledger](research/platform-strategy/06-evidence-ledger.md)
 
 The initial documents preserve Founder-reported experience and hypotheses. Independent market research and controlled comparative results remain future work; no product ranking or causal motive is asserted as established.
+
+
+## New research workstream: AI Platform Strategy / Agentic OS
+
+The repository now contains a source-linked research package covering OpenAI, Anthropic, Meta Muse, Manus, Google, Amazon, Cursor/Grok Build, China and European entrants; product friction and Thinking access; market economics; Agentic OS architecture; benchmark design; governance; and a staged research roadmap.
+
+Begin with research/platform-strategy/README.md. The benchmark is specified but has not yet been run. Preserve the distinction between official announcements, public filings, independent reporting, survey estimates, Founder-reported experience, hypotheses and forecasts.
