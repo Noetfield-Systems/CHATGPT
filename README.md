@@ -1,9 +1,9 @@
-# CHATGPT — Economic Intelligence Failure Research
+# CHATGPT — Product, Agent and Economic Intelligence Research
 
 **Established:** 2026-12-08 (Founder-directed, Noetfield Systems)  
-**Research question:** Can an agent reliably recognize, pursue and protect the legitimate economic interests of its principal, rather than mistake a counterparty's benefit for the principal's opportunity?
+**Scope:** Empirical research into ChatGPT behavior, AI product strategy, agentic platforms, user experience, and principal-aligned execution.
 
-This repository documents observed failures of ChatGPT in Noetfield's commercial workflow, preserves the Founder's critique, and develops an empirically testable alternative. It is not a general allegation of fraud against counterparties, nor a claim about undisclosed model training objectives.
+This repository preserves Founder-directed observations, documents product and agent failures, develops falsifiable hypotheses, and builds reproducible evaluation methods and alternative agent designs. It distinguishes direct experience from independently verified product facts, inferred motives, forecasts and implementation outcomes.
 
 ## Independent researchers
 
@@ -84,3 +84,19 @@ This repository carries the machine-readable ChatGPT policy projection at [FOUND
 
 ## Latest incident
 - [INC-2026-12-12-001 — False-positive email prioritization and Founder-attention waste](incidents/INC-2026-12-12-001.md) · [machine-readable incident](incidents/INC-2026-12-12-001.json) · [Founder Economic Attention ROI policy](policies/FOUNDER-ECONOMIC-ATTENTION-ROI-v1.json) · [tracking issue #2](https://github.com/Noetfield-Systems/CHATGPT/issues/2)
+
+
+## AI platform strategy, product friction and Agentic OS
+
+A separate research workstream now examines competitive convergence among AI providers, the product-friction gap, sustained reasoning access, human-in-the-loop design, market disruption by nontraditional entrants, and the transition toward Personal OS / Company OS.
+
+- [Workstream structure and research index](research/platform-strategy/README.md)
+- [Founder thesis — the Agentic Platform Friction Gap](research/platform-strategy/00-founder-thesis.md)
+- [Competitive convergence framework](research/platform-strategy/01-competitive-convergence.md)
+- [Product friction and Thinking access](research/platform-strategy/02-product-friction-and-thinking-access.md)
+- [Agentic OS reference architecture](research/platform-strategy/03-agentic-os-reference-architecture.md)
+- [Market disruption and entrant scenarios](research/platform-strategy/04-market-disruption-and-entrants.md)
+- [Benchmark and evidence method](research/platform-strategy/05-benchmark-and-evidence-method.md)
+- [Evidence ledger](research/platform-strategy/06-evidence-ledger.md)
+
+This workstream begins with Founder-reported theses and a research structure. It does not claim independent validation, current competitor rankings, undisclosed corporate motives, or hosted ChatGPT remediation.
