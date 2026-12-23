@@ -14,3 +14,15 @@
 - Added a reference architecture, competitor research framework, benchmark protocol draft and evidence ledger.
 - Linked the new workstream from the repository and independent researcher entry points.
 - Initial content is Founder-reported and framework-level; independent market validation and benchmark results are not claimed.
+
+
+## 2026-12-23 — Expanded AI platform strategy research
+
+- Added dated competitor landscape across OpenAI, Anthropic, Meta Muse, Manus, Google, Amazon, Cursor/Grok Build, Chinese platforms and European entrants.
+- Added Muse/Manus entity-resolution note.
+- Added source-linked financial analysis distinguishing cash burn, GAAP net loss, accumulated deficit, operating cash flow and compute commitments.
+- Added strategic thesis and product principles for a low-friction Personal OS / Company OS.
+- Added benchmark specification, strategy recommendations and risk/trust/governance architecture.
+- Added sequenced research roadmap and expanded evidence ledger.
+- Corrected interpretation of ChatGPT's Dec. 14 Chat/Work change: higher reasoning remains available; paid-plan usage is shared with Codex.
+- Hands-on comparative tests, independent replication and implementation mapping remain pending.
