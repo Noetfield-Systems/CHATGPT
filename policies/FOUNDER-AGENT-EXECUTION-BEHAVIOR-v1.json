@@ -409,6 +409,7 @@
       "epistemic_status": "FOUNDER_ENDORSED_WORKING_HYPOTHESIS_NOT_AUTOMATICALLY_ESTABLISHED_CAUSAL_MECHANISM",
       "preserve_fields": [
         "raw_user_report",
+        "unbidden_encounter_quality_if_reported",
         "spontaneity_or_unbidden_quality_if_reported",
         "felt_texture",
         "context",

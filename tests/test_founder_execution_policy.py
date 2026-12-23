@@ -22,7 +22,7 @@ class FounderAgentExecutionPolicyTests(unittest.TestCase):
     def test_nine_operating_laws_are_present(self):
         ids = [rule["id"] for rule in self.policy["laws"]]
         self.assertEqual(len(ids), 9)
-        self.assertEqual(len(set(ids)), 7)
+        self.assertEqual(len(set(ids)), 9)
         self.assertEqual(
             ids,
             [
