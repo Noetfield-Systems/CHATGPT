@@ -132,3 +132,8 @@ Do not confuse:
 - More human approvals with safety.
 
 The product should optimize **delegation quality**, not visible complexity.
+
+
+## Distribution-led disruption
+
+A serious AI competitor need not originate as an AI lab or developer-tools company. Existing consumer distribution can lower discovery and onboarding friction; an unexpectedly smooth first useful outcome can convert a curious user into a repeat user. The key hypothesis is **Distribution × expectation gap × first-session utility × repeatable outcomes**. This is not proof of durable adoption: retention, workflow migration, task quality and economics must be measured. See [17 — Distribution-led disruption](17-distribution-led-disruption-and-expectation-defying-adoption.md).
