@@ -23,9 +23,11 @@ The competitive risk is that a new entrant need not build the strongest foundati
 
 6. **Thinking access and product regression.** The Founder reports that recent ChatGPT product changes, model/effort choices and usage limits have made sustained high-quality reasoning less seamless in their own use. The concern is that a user should not have to repeatedly choose a mode, manage a scarce quota or switch products to preserve reasoning quality. This is a user-reported experience; current plan limits and product behavior require dated verification.
 
-7. **Potential leadership openings.** Google, Amazon, Chinese AI companies and new US or European entrants could still introduce a platform that changes the market. The Founder does not assume that current leaders will remain leaders. The relative probability of these scenarios is open.
+7. **Early signals toward persistent agents.** The Founder views OpenAI's move toward Dots as a positive directional signal that the product category may extend beyond chat. However, the Founder considers the current experience materially short of the persistent, capable, low-friction assistant envisioned here. The product's actual capabilities, availability and limitations should be verified independently.
 
-8. **Strategic destination.** The product category of interest is not merely a chatbot or coding agent. It is a Personal OS and Company OS: an intelligent operating layer that understands goals, maintains continuity, selects tools and methods, executes across domains and escalates only when human judgment or authorization is genuinely needed.
+8. **Potential leadership openings.** Google, Amazon, Chinese AI companies and new US or European entrants could still introduce a platform that changes the market. The Founder does not assume that current leaders will remain leaders. The relative probability of these scenarios is open.
+
+9. **Strategic destination.** The product category of interest is not merely a chatbot or coding agent. It is a Personal OS and Company OS: an intelligent operating layer that understands goals, maintains continuity, selects tools and methods, executes across domains and escalates only when human judgment or authorization is genuinely needed.
 
 ## Central thesis
 
