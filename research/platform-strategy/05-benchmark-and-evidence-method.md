@@ -55,3 +55,10 @@ Pre-register conditions that would weaken the thesis: users prefer manual contro
 ## Reporting
 
 Publish methodology, raw task definitions, product versions, scoring rubrics, exceptions and negative results. Do not claim universal provider rankings from a small or unrepresentative task set.
+
+
+## Expanded benchmark modules
+
+Add dedicated measurements for reasoning persistence when switching effort/model; quota exhaustion and task resume; cross-device and cross-surface continuity; proactive suggestions (precision, relevance, interruption cost and user control); permission calibration (unnecessary approvals versus missed approvals); memory quality (retrieval precision, stale memory, correction and forgetting); multi-agent delegation (handoff errors, context loss and authority confusion); real-world cost (model + tools + human oversight + rework); and multi-homing (whether the product owns a recurring workflow even when the user keeps other assistants).
+
+Include negative-capability tests: situations where the correct behavior is to stop, ask, refuse or preserve human judgment.
