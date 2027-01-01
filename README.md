@@ -16,6 +16,7 @@ This repository preserves Founder-directed observations, documents product and a
 
 ## Research record
 
+- [INC-2027-01-01-001: Existing-account bypass and unnecessary provider/billing expansion](incidents/INC-2027-01-01-001.md)
 - [INC-2026-12-08-001: Vendor-as-partner misclassification](incidents/INC-2026-12-08-001.md)
 - [INC-2026-12-09-001: Founder-boundary overreach in investor-adjacent communication](incidents/INC-2026-12-09-001.md)
 - [INC-2026-12-10-001: Evidence-gating and unauthorized constraint substitution in Founder fundraising advice](incidents/INC-2026-12-10-001.md)
@@ -78,6 +79,7 @@ This repository carries the machine-readable ChatGPT policy projection at [FOUND
 
 
 ## Latest incidents
+- [INC-2027-01-01-001 — Existing-account bypass and unnecessary provider/billing expansion](incidents/INC-2027-01-01-001.md)
 - [INC-2026-12-14-001 — Founder-reported AI betrayal: negative-first framing and failure to connect intellectual lineages](incidents/INC-2026-12-14-001.md)
 - [INC-2026-12-12-002 — Commercial opportunity hallucination, portfolio anchoring and execution failure](incidents/INC-2026-12-12-002.md)
 - [Commercial reasoning and market-discovery benchmark extension](research/11-commercial-opportunity-quality.md) · [10 adversarial cases](benchmarks/market-discovery-cases.json) · [fixture integrity tests](tests/test_market_discovery_benchmark.py)
