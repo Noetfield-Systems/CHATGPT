@@ -1,3 +1,10 @@
+## 2027-01-01 — Existing-account bypass and provider/billing expansion
+
+- Registered INC-2027-01-01-001 for Founder-reported Codex account/provider selection failures involving Arvan, AWS and Cloudflare Agent Hub versus the existing main Cloudflare account.
+- Linked the incident to the pre-existing Cloudflare-primary law, Founder OS placement policy and Capability Mesh Registry.
+- Kept actual account creation, subscription changes, resource mutations and charges explicitly unverified pending Codex's evidence-backed root-cause analysis.
+- Opened tracking issue [#undefined](https://github.com/Noetfield-Systems/CHATGPT/issues/undefined) requesting execution traces, provider-side billing evidence, causal analysis and behavioral regression.
+
 
 
 ## 2026-12-12 — Market-discovery and commercial-reasoning failure
