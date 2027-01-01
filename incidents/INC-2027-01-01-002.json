@@ -104,11 +104,12 @@
     "dot_dossier": "FPI-2027-01-01-001"
   },
   "rollout": {
-    "source_pr": "https://github.com/Noetfield-Systems/CHATGPT/pull/10",
+    "source_pr": "https://github.com/Noetfield-Systems/CHATGPT/pull/12",
     "source_merged": false,
     "hosted_chatgpt_policy_adoption": false,
     "dot_runtime_adoption": false,
-    "reg13_runtime_passed": false
+    "reg13_runtime_passed": false,
+    "superseded_draft_pr": "https://github.com/Noetfield-Systems/CHATGPT/pull/10"
   },
   "evidence": [
     {
