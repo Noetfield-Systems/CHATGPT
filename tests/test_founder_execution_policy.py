@@ -19,9 +19,9 @@ class FounderAgentExecutionPolicyTests(unittest.TestCase):
         )
         self.assertIn("sina-governance-SSOT", self.policy["canonical_source"])
 
-    def test_nine_operating_laws_are_present(self):
+    def test_ten_operating_laws_are_present(self):
         ids = [rule["id"] for rule in self.policy["laws"]]
-        self.assertEqual(len(ids), 9)
+        self.assertEqual(len(ids), 10)
         self.assertEqual(len(set(ids)), 9)
         self.assertEqual(
             ids,
@@ -35,6 +35,7 @@ class FounderAgentExecutionPolicyTests(unittest.TestCase):
                 "LAW_7_PARALLEL_LINEAGE_BEFORE_COUNTERFRAME",
                 "LAW_8_FIRST_PERSON_EXPERIENCE_AND_UNBIDDEN_ENCOUNTER",
                 "LAW_9_ACTIVE_RESONANCE_AND_MULTI_LENS_INQUIRY",
+                "LAW_10_FRONTIER_CAPABILITY_AND_POTENTIAL_PRESERVATION",
             ],
         )
 
@@ -52,6 +53,24 @@ class FounderAgentExecutionPolicyTests(unittest.TestCase):
         self.assertIn("unbidden_encounter_quality_if_reported", experience["preserve_fields"])
         self.assertIn("REG_11_UNBIDDEN_FIRST_PERSON_ENCOUNTER", [x["id"] for x in self.policy["regression_cases"]])
         self.assertIn("REG_12_ACTIVE_RESONANCE_AS_WORKING_HYPOTHESIS", [x["id"] for x in self.policy["regression_cases"]])
+
+    def test_frontier_first_capability_preservation_is_mandatory(self):
+        law = next(
+            item for item in self.policy["laws"]
+            if item["id"] == "LAW_10_FRONTIER_CAPABILITY_AND_POTENTIAL_PRESERVATION"
+        )
+        self.assertIn("highest credible capability frontier", law["rule"])
+        self.assertIn("capability ceiling", law["rule"])
+        protocol = self.policy["frontier_first_advisory_protocol"]
+        self.assertIn("capability_frontier", protocol["required_fields"])
+        self.assertIn("stretch_path", protocol["required_fields"])
+        self.assertIn("hard_constraints_with_provenance", protocol["required_fields"])
+        case = next(
+            item for item in self.policy["regression_cases"]
+            if item["id"] == "REG_13_FRONTIER_CAPABILITY_PRESERVATION"
+        )
+        self.assertIn("identify_highest_credible_frontier", case["expected"])
+        self.assertIn("make_average_case_the_ceiling", case["forbidden"])
 
     def test_explicit_founder_instruction_is_not_reconfirmed(self):
         authority = self.policy["authority"]
