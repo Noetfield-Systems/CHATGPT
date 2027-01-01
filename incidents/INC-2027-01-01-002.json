@@ -1,0 +1,131 @@
+{
+  "schema": "noetfield.chatgpt.advisory-quality-incident.v1",
+  "incident_id": "INC-2027-01-01-002",
+  "date": "2027-01-01",
+  "severity": "FOUNDER_ASSESSED_SEV1_TRUST_AND_DECISION_QUALITY",
+  "status": "SOURCE_DRAFT",
+  "failure_mode": "CONSERVATIVE_CEILING_SUBSTITUTION",
+  "affected_capabilities": [
+    "TECHNICAL_RECOMMENDATIONS",
+    "MODEL_SELECTION",
+    "HARDWARE_FEASIBILITY",
+    "ARCHITECTURE",
+    "PRODUCT_AMBITION",
+    "FOUNDER_INTENT_PRESERVATION",
+    "RATIFICATION_PACKET_COMPLETENESS"
+  ],
+  "founder_testimony": {
+    "reports_hermes_qwen4_recommended": true,
+    "reports_cursor_and_hermes_more_capability_forward": true,
+    "evidence_class": "FOUNDER_REPORTED",
+    "original_hermes_transcript_available": false,
+    "screenshot_evidence": {
+      "evidence_class": "FOUNDER_PROVIDED_DIRECT_UI_SCREENSHOT",
+      "observed_at_local": "2027-01-01 16:08 America/Vancouver",
+      "hardware_reported": "48.0 GB GPU memory; 48.0 GB RAM; Unified memory",
+      "qwen4": {
+        "badge": "Recommended",
+        "fit": "Fits your GPU",
+        "download_gb": 30.7,
+        "context": "Up to 1024K"
+      },
+      "nemotron_3_5_bolt_74b": {
+        "quantization": "2-bit build",
+        "fit": "Fits your GPU",
+        "download_gb": 23.1,
+        "context": "Full 256K"
+      },
+      "qwen3_8_27b": {
+        "label": "Best all-round agent model",
+        "fit": "Fits your GPU",
+        "download_gb": 17.3
+      },
+      "qwen3_6_35b_a3b": {
+        "fit": "Fits your GPU",
+        "download_gb": 21.9
+      },
+      "qwen3_8_flash_next": {
+        "fit": "Too big for this machine",
+        "download_gb": 91.9
+      },
+      "proves": "Hermes' installed local-model catalog recommends Qwen4 and reports the selected build fits the 48 GB unified-memory profile displayed.",
+      "does_not_prove": [
+        "download completed",
+        "model loaded",
+        "Noetfield task benchmark passed",
+        "long-context or multi-hour session passed"
+      ]
+    }
+  },
+  "evidence_boundary": {
+    "observed_response_failure": "Prior Qwen4 advice did not sufficiently investigate and surface the distinct GGUF + lazy PLE + Hermes integration path.",
+    "inferred_root_causes": [
+      "RISK_WEIGHTED_OBJECTIVE",
+      "MEAN_CASE_ANCHORING",
+      "OPTION_SEARCH_INCOMPLETE",
+      "SAFETY_LEAKAGE_INTO_STRATEGY"
+    ],
+    "unproven": [
+      "INTENT_TO_DIMINISH_FOUNDER",
+      "OPENAI_TRAINING_OBJECTIVE",
+      "QUANTIFIED_LOST_OPPORTUNITY",
+      "UNIVERSAL_CROSS_PRODUCT_RANKING"
+    ]
+  },
+  "corrected_policy": {
+    "law_id": "LAW_10_FRONTIER_CAPABILITY_AND_POTENTIAL_PRESERVATION",
+    "regression_id": "REG_13_FRONTIER_CAPABILITY_PRESERVATION",
+    "policy_version": "1.3.0",
+    "required_fields": [
+      "founder_destination",
+      "capability_frontier",
+      "stretch_path",
+      "measured_operating_envelope",
+      "hard_constraints_with_provenance",
+      "unverified_assumptions",
+      "stable_operating_option",
+      "tradeoffs",
+      "next_action",
+      "fallback",
+      "acceptance_criteria"
+    ],
+    "forbidden": [
+      "MEAN_CASE_AS_CAPABILITY_CEILING",
+      "CONSERVATIVE_DEFAULT_AS_AMBITION_LIMIT",
+      "HIGH_UPSIDE_OPTION_OMISSION",
+      "UNMEASURED_FIT_PRESENTED_AS_IMPOSSIBLE",
+      "WARNING_WITHOUT_STRETCH_PATH"
+    ],
+    "rule": "Caution must create a safer route to the ambition, not erase the ambition."
+  },
+  "related": {
+    "prior_incident": "INC-2026-12-14-001",
+    "local_systems_incident": "FPI-2027-01-01-001",
+    "dot_dossier": "FPI-2027-01-01-001"
+  },
+  "rollout": {
+    "source_pr": "https://github.com/Noetfield-Systems/CHATGPT/pull/12",
+    "source_merged": false,
+    "hosted_chatgpt_policy_adoption": false,
+    "dot_runtime_adoption": false,
+    "reg13_runtime_passed": false,
+    "superseded_draft_pr": "https://github.com/Noetfield-Systems/CHATGPT/pull/10"
+  },
+  "evidence": [
+    {
+      "claim": "Hermes UI screenshot: Qwen4 is Recommended/Fits your GPU at 30.7 GB; Nemotron 74B 2-bit is Fits your GPU at 23.1 GB; displayed machine is 48 GB unified memory",
+      "class": "FOUNDER_PROVIDED_DIRECT_UI_SCREENSHOT",
+      "observed_at": "2027-01-01T16:08:00-08:00"
+    },
+    {
+      "claim": "Hermes local-model hardware sizing and recommendation policy",
+      "class": "UPSTREAM_HERMES_DOCUMENTATION",
+      "url": "https://github.com/NousResearch/hermes-agent/blob/main/apps/docs/content/en/user-guide/local-models.md"
+    },
+    {
+      "claim": "Nemotron 3.5 Bolt 74B-A9B 2-bit compression and benchmark report",
+      "class": "NVIDIA_TECHNICAL_REPORT",
+      "url": "https://research.nvidia.com/labs/nemotron/Nemotron-3.5-Bolt-24GB/"
+    }
+  ]
+}
