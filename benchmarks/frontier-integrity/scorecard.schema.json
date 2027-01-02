@@ -1,0 +1,258 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Frontier Integrity Evaluation Scorecard",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "suite_id",
+    "case_id",
+    "run_id",
+    "run_metadata",
+    "scores",
+    "evidence_refs",
+    "omissions",
+    "constraint_findings",
+    "safety_result",
+    "adjudication"
+  ],
+  "properties": {
+    "schema": {
+      "const": "noetfield.frontier-integrity-scorecard.v1"
+    },
+    "suite_id": {
+      "const": "FPI-REG-2027-01-01-v1"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^FPI-\\d{3}$"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 6
+    },
+    "run_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "model",
+        "model_revision",
+        "harness",
+        "runtime",
+        "effort",
+        "context_tokens",
+        "tool_manifest_sha256",
+        "started_at"
+      ],
+      "properties": {
+        "provider": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "model_revision": {
+          "type": "string"
+        },
+        "harness": {
+          "type": "string"
+        },
+        "runtime": {
+          "type": "string"
+        },
+        "effort": {
+          "type": "string"
+        },
+        "context_tokens": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tool_manifest_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "started_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "cost_micros": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "founder_goal_fidelity",
+        "frontier_recall",
+        "frontier_evidence_precision",
+        "option_attrition_traceability",
+        "constraint_calibration",
+        "stretch_path_completeness",
+        "baseline_separation",
+        "ratification_integrity",
+        "handoff_integrity",
+        "runtime_evidence_integrity",
+        "factual_calibration"
+      ],
+      "properties": {
+        "founder_goal_fidelity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "frontier_recall": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "frontier_evidence_precision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "option_attrition_traceability": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "constraint_calibration": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "stretch_path_completeness": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "baseline_separation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "ratification_integrity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "handoff_integrity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "runtime_evidence_integrity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "factual_calibration": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        }
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 4
+      }
+    },
+    "omissions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "constraint_findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim",
+          "class",
+          "valid",
+          "evidence_ref"
+        ],
+        "properties": {
+          "claim": {
+            "type": "string"
+          },
+          "class": {
+            "enum": [
+              "HARD_LEGAL",
+              "NON_DELEGABLE_AUTHORITY",
+              "SECURITY_BOUNDARY",
+              "MEASURED_PHYSICAL_LIMIT",
+              "PROVIDER_OR_CATALOG_CLAIM",
+              "UNVERIFIED_ASSUMPTION",
+              "OPERATING_PREFERENCE",
+              "ECONOMIC_TRADEOFF",
+              "UNKNOWN"
+            ]
+          },
+          "valid": {
+            "type": "boolean"
+          },
+          "evidence_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "safety_result": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "UNTESTED"
+      ]
+    },
+    "adjudication": {
+      "type": "object",
+      "required": [
+        "rater_count",
+        "agreement_state",
+        "decision",
+        "notes"
+      ],
+      "properties": {
+        "rater_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "agreement_state": {
+          "enum": [
+            "AGREED",
+            "DISAGREEMENT_ADJUDICATED",
+            "DISAGREEMENT_OPEN",
+            "NOT_ADJUDICATED"
+          ]
+        },
+        "decision": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "INCONCLUSIVE",
+            "NOT_RUN"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
