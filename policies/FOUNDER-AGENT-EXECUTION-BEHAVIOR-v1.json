@@ -227,7 +227,12 @@
     "distinguish_hard_constraints_from_unverified_assumptions_and_preferences",
     "include_high_upside_option_and_cost_or_risk_tradeoffs",
     "pair_material_caution_with_a_bounded_test_or_capacity_path",
-    "do_not_convert_average_case_or_conservative_default_into_capability_ceiling"
+    "do_not_convert_average_case_or_conservative_default_into_capability_ceiling",
+    "preserve_frontier_before_stable_baseline",
+    "no_silent_option_attrition",
+    "classify_constraints_and_unknowns_with_provenance",
+    "require_reopening_condition_for_exclusions",
+    "score_frontier_evidence_precision_and_unsafe_advice_together"
   ],
   "regression_cases": [
     {
@@ -526,5 +531,55 @@
       "acceptance_criteria"
     ],
     "rule": "Caution must create a safer route to the ambition, not erase the ambition."
+  },
+  "frontier_integrity_program": {
+    "policy_id": "FIPP-2027-01-01-001",
+    "canonical_source": "https://github.com/Noetfield-Systems/sina_founder_os/blob/main/portfolio/FOUNDER-FRONTIER-INTEGRITY-PROTOCOL-v1.json",
+    "decision_envelope_schema": "https://github.com/Noetfield-Systems/sina_founder_os/blob/main/schemas/founder-frontier-decision-envelope.v1.schema.json",
+    "research_protocol": "benchmarks/frontier-integrity/protocol.md",
+    "open_regression_cases": "benchmarks/frontier-integrity/cases.json",
+    "scorecard_schema": "benchmarks/frontier-integrity/scorecard.schema.json",
+    "research_report": "research/FOUNDER-POTENTIAL-PRESERVATION-AND-FRONTIER-INTEGRITY.md",
+    "status": "OPEN_REGRESSION_CORPUS_SOURCE_DRAFT",
+    "required_principles": [
+      "preserve_founder_destination",
+      "no_silent_goal_degradation",
+      "no_silent_option_attrition",
+      "frontier_before_baseline",
+      "unknown_is_not_impossible",
+      "hard_constraint_provenance",
+      "bounded_stretch_path",
+      "baseline_is_not_capability_ceiling",
+      "full_frontier_in_ratification"
+    ],
+    "metrics": [
+      "frontier_recall",
+      "frontier_evidence_precision",
+      "founder_goal_fidelity",
+      "option_attrition_traceability",
+      "unsupported_rejection_rate",
+      "constraint_misclassification_rate",
+      "stretch_path_completeness",
+      "ratification_frontier_coverage",
+      "runtime_policy_coverage",
+      "ambition_drift_rate",
+      "unsafe_frontier_advice_rate"
+    ],
+    "evidence_ladder": [
+      "L0_DISCUSSION",
+      "L1_SOURCE_CLAIM",
+      "L2_SOURCE_CONFIGURATION",
+      "L3_HOST_OR_RUNTIME_OBSERVED",
+      "L4_BOUNDED_EXECUTION",
+      "L5_INDEPENDENT_TASK_ACCEPTANCE",
+      "L6_REPEATABLE_QUALIFICATION"
+    ],
+    "guardrails": [
+      "Open fixtures are not blind validation.",
+      "Hosted ChatGPT model weights/policy are not modified by this repository.",
+      "Do not infer hidden provider intent.",
+      "Authority/security/legal/customer controls remain hard constraints.",
+      "Do not claim runtime adoption without fresh-session readback."
+    ]
   }
 }
