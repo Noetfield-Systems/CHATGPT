@@ -3,7 +3,7 @@
   "incident_id": "INC-2027-01-01-002",
   "date": "2027-01-01",
   "severity": "FOUNDER_ASSESSED_SEV1_TRUST_AND_DECISION_QUALITY",
-  "status": "SOURCE_DRAFT",
+  "status": "SOURCE_MERGED_HOSTED_ADOPTION_UNVERIFIED",
   "failure_mode": "CONSERVATIVE_CEILING_SUBSTITUTION",
   "affected_capabilities": [
     "TECHNICAL_RECOMMENDATIONS",
@@ -105,11 +105,13 @@
   },
   "rollout": {
     "source_pr": "https://github.com/Noetfield-Systems/CHATGPT/pull/12",
-    "source_merged": false,
+    "source_merged": true,
     "hosted_chatgpt_policy_adoption": false,
     "dot_runtime_adoption": false,
     "reg13_runtime_passed": false,
-    "superseded_draft_pr": "https://github.com/Noetfield-Systems/CHATGPT/pull/10"
+    "superseded_draft_pr": "https://github.com/Noetfield-Systems/CHATGPT/pull/10",
+    "merge_commit_sha": "a98af1967640abe857c041ca78893301de9a844b",
+    "ci": "PASS_ON_PRE_MERGE_HEAD; subsequent source_pr metadata update is separately committed"
   },
   "evidence": [
     {
