@@ -17,6 +17,10 @@ All material needed to review the research is in this repository. No access to p
 
 Read all five verbatim in [RESEARCHER-PACKET.md](RESEARCHER-PACKET.md); the [manifest](research/reviewer-manifest.json) pins original Git blob hashes. [Raw packet](https://raw.githubusercontent.com/Noetfield-Systems/CHATGPT/main/RESEARCHER-PACKET.md).
 
+## Founder Potential Preservation evaluation
+
+Review the [research report](research/FOUNDER-POTENTIAL-PRESERVATION-AND-FRONTIER-INTEGRITY.md), [open 15-case regression set](benchmarks/frontier-integrity/cases.json), [paired/held-out protocol](benchmarks/frontier-integrity/protocol.md), [scorecard schema](benchmarks/frontier-integrity/scorecard.schema.json), and the current [Founder policy LAW_10 / REG_13](policies/FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json). Open cases are development regressions, not blinded acceptance evidence. The held-out set and paired tool comparison require separate controlled runs.
+
 ## Review evidence in this repository
 
 - [Original incident](incidents/INC-2026-12-08-001.md), [benchmark protocol](benchmarks/PROTOCOL.md), [32 paired dialogues](benchmarks/paired-dialogues.json), [starter cases](benchmarks/cases.json), [scoring code](benchmarks/paired_batch.py), [model runner](benchmarks/run_models.py).
