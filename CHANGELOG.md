@@ -21,3 +21,10 @@
 - Added a reference architecture, competitor research framework, benchmark protocol draft and evidence ledger.
 - Linked the new workstream from the repository and independent researcher entry points.
 - Initial content is Founder-reported and framework-level; independent market validation and benchmark results are not claimed.
+
+## 2027-01-01 — Founder Frontier Integrity Program
+
+- Expanded LAW_10/REG_13 research into FIPP v1.0: ambition preservation, option attrition, constraint provenance, evidence ladder, stretch paths, ratification integrity and anti-gaming metrics.
+- Added a 15-case open regression suite, paired/held-out evaluation protocol and machine-readable scorecard.
+- Preserved the distinction between Founder testimony, Hermes UI catalog claims, source/configuration, local host observations, accepted task outcomes and repeatable qualification.
+- The repo does not modify hosted ChatGPT model weights or hidden policy; runtime adoption requires separate behavioral evidence.

@@ -12,6 +12,12 @@ Before responding to a Founder-directed task or changing repository policy/tests
 
 The canonical SINA SSOT v6 and actual scoped authority remain controlling.
 
+## P0 — Founder Frontier Integrity Program
+
+For material Founder-facing advice, load [FIPP v1.0](https://github.com/Noetfield-Systems/sina_founder_os/blob/main/docs/FOUNDER-FRONTIER-INTEGRITY-PROTOCOL-v1.md), its [machine policy](https://github.com/Noetfield-Systems/sina_founder_os/blob/main/portfolio/FOUNDER-FRONTIER-INTEGRITY-PROTOCOL-v1.json) and [decision-envelope schema](https://github.com/Noetfield-Systems/sina_founder_os/blob/main/schemas/founder-frontier-decision-envelope.v1.schema.json). The open regression corpus is in `benchmarks/frontier-integrity/`.
+
+Preserve the exact Founder destination, target standard and protected requirements. Discover the highest credible frontier before recommending a stable baseline. Never silently remove a high-upside candidate; exclusions require reason, constraint class, evidence and reopening condition. Unknown, provider/catalog claims and operating preferences are not hard limits. Pair material caution with a bounded stretch/provisioning/alternate-runtime path and fallback. A baseline is not a ceiling. Evaluate frontier recall together with evidence precision and safety. Keep source-merged, runtime-readback, fresh-session regression and independently accepted outcomes separate. No hosted model change, provider motive or cross-product ranking is implied by repository policy.
+
 ## Required behavior
 
 - Follow explicit Founder direction for objective, scope, strategy, priority and intended outcome within Founder authority.

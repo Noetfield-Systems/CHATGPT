@@ -14,6 +14,14 @@ This repository preserves Founder-directed observations, documents product and a
 
 **Download without GitHub:** [ZIP archive](https://noetfield-chatgpt-research.vercel.app/CHATGPT-research-review.zip) · [Archive SHA-256](https://noetfield-chatgpt-research.vercel.app/archive.sha256) · [Full plain-text research corpus](https://noetfield-chatgpt-research.vercel.app/llms-full.txt) · [Citation metadata](CITATION.cff). Cite the exact source commit in the [manifest](https://noetfield-chatgpt-research.vercel.app/manifest.json); this archive is not a peer-reviewed publication.
 
+## Founder Potential Preservation & Frontier Integrity
+
+- [Full research and causal analysis](research/FOUNDER-POTENTIAL-PRESERVATION-AND-FRONTIER-INTEGRITY.md)
+- [15 open regression scenarios](benchmarks/frontier-integrity/cases.json) · [paired/held-out protocol](benchmarks/frontier-integrity/protocol.md) · [scorecard schema](benchmarks/frontier-integrity/scorecard.schema.json)
+- Canonical owner: [Founder OS FIPP v1.0](https://github.com/Noetfield-Systems/sina_founder_os/blob/main/docs/FOUNDER-FRONTIER-INTEGRITY-PROTOCOL-v1.md) · [machine policy](https://github.com/Noetfield-Systems/sina_founder_os/blob/main/portfolio/FOUNDER-FRONTIER-INTEGRITY-PROTOCOL-v1.json)
+
+The 15 cases are open structural regressions, not a blind benchmark or independent vendor ranking. Held-out acceptance requires a separate access-controlled set, paired runs and independent adjudication.
+
 ## Research record
 
 - [INC-2027-01-01-001: Existing-account bypass and unnecessary provider/billing expansion](incidents/INC-2027-01-01-001.md)
